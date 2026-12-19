@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swad Desh — Sector 4/F, Bokaro</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,"Times New Roman",serif;background:#fdf6e0;color:#232a5e;line-height:1.6}
+  .tiles{height:26px;background:
+    repeating-linear-gradient(45deg,#232a5e 0 13px,#f2b705 13px 26px),
+    repeating-linear-gradient(-45deg,#232a5e 0 13px,#f2b705 13px 26px);
+    background-blend-mode:multiply;opacity:.9}
+  header{background:#232a5e;color:#fdf6e0;text-align:center;padding:48px 20px 40px;position:relative}
+  header .kicker{letter-spacing:5px;text-transform:uppercase;font-size:13px;color:#f2b705;font-family:Arial,sans-serif;font-weight:bold}
+  header h1{font-size:clamp(46px,11vw,80px);margin:10px 0 4px;color:#f2b705;line-height:1.05}
+  header .tag{font-style:italic;font-size:19px}
+  header .where{display:inline-block;margin-top:16px;border:2px solid #f2b705;color:#fdf6e0;padding:6px 18px;border-radius:999px;font-family:Arial,sans-serif;font-size:14px;letter-spacing:1px}
+  main{max-width:900px;margin:0 auto;padding:30px 18px 8px}
+  h2{text-align:center;font-size:30px;color:#232a5e;margin:30px 0 6px}
+  .sub{text-align:center;color:#8a6d00;font-style:italic;margin-bottom:22px}
+  .thali-wrap{display:flex;justify-content:center;padding:10px 0 4px}
+  .thali{width:min(92vw,480px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 42%,#fffbe9 0 58%,#f7e3a1 59% 72%,#d9a521 73% 82%,#b8860b 83% 100%);border:6px solid #8a6d00;position:relative;box-shadow:0 14px 30px rgba(35,42,94,.25)}
+  .katori{position:absolute;width:27%;aspect-ratio:1;border-radius:50%;background:#fffdf4;border:3px solid #d9a521;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px;font-family:Arial,sans-serif}
+  .katori .emo{font-size:clamp(20px,6vw,30px);line-height:1}
+  .katori b{font-size:clamp(11px,3.2vw,14px);color:#232a5e;line-height:1.2;margin-top:2px}
+  .katori span{font-size:clamp(10px,3vw,13px);color:#8a6d00;font-weight:bold}
+  .k1{top:6%;left:36.5%}
+  .k2{top:30%;left:5%}
+  .k3{top:30%;right:5%}
+  .k4{bottom:8%;left:14%}
+  .k5{bottom:8%;right:14%}
+  .center-dish{position:absolute;top:38%;left:35%;width:30%;aspect-ratio:1;border-radius:50%;background:#232a5e;color:#f2b705;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Arial,sans-serif;border:3px dashed #f2b705;padding:6px}
+  .center-dish b{font-size:clamp(13px,3.6vw,17px);line-height:1.15}
+  .center-dish span{font-size:clamp(12px,3.4vw,16px);font-weight:bold;color:#fff}
+  .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .plate{background:#fffdf4;border:2px solid #e8d48a;border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(35,42,94,.08)}
+  .plate h3{color:#8a6d00;font-size:21px;border-bottom:2px dashed #e8d48a;padding-bottom:8px;margin-bottom:12px}
+  .item{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dotted #e8d48a;font-size:16px}
+  .item:last-child{border-bottom:none}
+  .item small{display:block;font-size:13px;color:#6b6f8f;font-style:italic}
+  .item .price{font-weight:bold;color:#232a5e;white-space:nowrap;font-family:Arial,sans-serif}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:#232a5e;color:#fdf6e0;border-radius:16px;padding:22px;text-align:center}
+  .card .ico{font-size:34px}
+  .card h3{color:#f2b705;margin:8px 0 6px;font-size:19px}
+  .card p{font-size:15px}
+  .cta{background:#f2b705;text-align:center;padding:36px 20px;margin-top:36px}
+  .cta h2{color:#232a5e;margin:0 0 8px}
+  .cta p{margin-bottom:18px;font-size:17px;color:#3a3405}
+  .btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;padding:16px 30px;border-radius:999px;font-size:17px;box-shadow:0 5px 14px rgba(0,0,0,.25)}
+  footer{background:#232a5e;color:#cfd2ee;text-align:center;padding:24px 18px;font-size:13px;font-family:Arial,sans-serif}
+  footer strong{color:#f2b705}
+  .float{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;padding:14px 20px;border-radius:999px;box-shadow:0 5px 14px rgba(0,0,0,.3);z-index:10}
+</style>
+</head>
+<body>
+
+<div class="tiles"></div>
+<header>
+  <div class="kicker">Restaurant • Bokaro</div>
+  <h1>Swad Desh</h1>
+  <p class="tag">Desi swad, har thali mein — ghar jaisa khana, restaurant wali shaan.</p>
+  <div class="where">📍 Sector 4/F, Bokaro</div>
+</header>
+<div class="tiles"></div>
+
+<main>
+  <h2>🍽️ Hamari Khaas Thali</h2>
+  <p class="sub">Ek thali, poora desi swad — dal, sabzi, roti, chawal aur meetha.</p>
+  <div class="thali-wrap">
+    <div class="thali">
+      <div class="katori k1"><div class="emo">🍲</div><b>Dal Tadka</b><span>thali mein</span></div>
+      <div class="katori k2"><div class="emo">🥘</div><b>Seasonal Sabzi</b><span>thali mein</span></div>
+      <div class="katori k3"><div class="emo">🧀</div><b>Paneer Sabzi</b><span>thali mein</span></div>
+      <div class="katori k4"><div class="emo">🍚</div><b>Jeera Rice</b><span>thali mein</span></div>
+      <div class="katori k5"><div class="emo">🍮</div><b>Meetha</b><span>thali mein</span></div>
+      <div class="center-dish"><b>Special Thali</b><span>₹199</span></div>
+    </div>
+  </div>
+  <p class="sub" style="margin-top:14px">Saath mein garam tawa roti / butter naan, salad, papad aur achaar.</p>
+
+  <h2>📜 Menu</h2>
+  <p class="sub">Thali se lekar main course tak — sab kuch desi andaz mein.</p>
+  <div class="menu">
+    <div class="plate">
+      <h3>🍽️ Thali Specials</h3>
+      <div class="item"><div>Regular Veg Thali<small>Dal, 2 sabzi, roti, chawal, salad</small></div><div class="price">₹149</div></div>
+      <div class="item"><div>Special Thali<small>Dal, paneer, 2 sabzi, naan, jeera rice, meetha</small></div><div class="price">₹199</div></div>
+      <div class="item"><div>Family Thali (4 log)<small>Sabke liye bharpoor, share karne ke liye</small></div><div class="price">₹699</div></div>
+    </div>
+    <div class="plate">
+      <h3>🥘 Main Course</h3>
+      <div class="item"><div>Paneer Butter Masala<small>Creamy tamatar gravy mein</small></div><div class="price">₹220</div></div>
+      <div class="item"><div>Dal Tadka<small>Desi ghee ke tadke ke saath</small></div><div class="price">₹160</div></div>
+      <div class="item"><div>Mix Veg<small>Roz ki taazi sabziyon se</small></div><div class="price">₹170</div></div>
+      <div class="item"><div>Malai Kofta<small>Shahi gravy, khaas mauke ke liye</small></div><div class="price">₹210</div></div>
+      <div class="item"><div>Chole Masala<small>Amritsari style, chatpate</small></div><div class="price">₹170</div></div>
+    </div>
+    <div class="plate">
+      <h3>🫓 Roti, Naan &amp; Rice</h3>
+      <div class="item"><div>Tawa Roti (2 pc)</div><div class="price">₹30</div></div>
+      <div class="item"><div>Butter Naan</div><div class="price">₹50</div></div>
+      <div class="item"><div>Garlic Naan</div><div class="price">₹70</div></div>
+      <div class="item"><div>Jeera Rice</div><div class="price">₹130</div></div>
+      <div class="item"><div>Veg Biryani<small>Raita ke saath</small></div><div class="price">₹180</div></div>
+    </div>
+    <div class="plate">
+      <h3>🍮 Meetha &amp; Peya</h3>
+      <div class="item"><div>Gulab Jamun (2 pc)</div><div class="price">₹60</div></div>
+      <div class="item"><div>Kheer</div><div class="price">₹70</div></div>
+      <div class="item"><div>Sweet Lassi</div><div class="price">₹80</div></div>
+      <div class="item"><div>Chaas / Buttermilk</div><div class="price">₹50</div></div>
+    </div>
+  </div>
+
+  <h2>⭐ Swad Desh Kyun?</h2>
+  <p class="sub">Sector 4/F, Bokaro mein family ke saath khane ki apni jagah.</p>
+  <div class="cards">
+    <div class="card"><div class="ico">🏠</div><h3>Ghar Jaisa Swad</h3><p>Halke masale, taazi sabzi — roz kha sakne wala khana.</p></div>
+    <div class="card"><div class="ico">👨‍👩‍👧‍👦</div><h3>Family Dining</h3><p>Poori family ke saath aaram se baith kar khayein.</p></div>
+    <div class="card"><div class="ico">🍽️</div><h3>Bharpoor Thali</h3><p>Ek thali mein poora khana — pet bhi bhare, mann bhi.</p></div>
+    <div class="card"><div class="ico">🛵</div><h3>Takeaway Ready</h3><p>WhatsApp par order karein, khana taiyaar milega.</p></div>
+  </div>
+</main>
+
+<section class="cta">
+  <h2>Order / Table Enquiry</h2>
+  <p>Thali order karni hai ya family ke liye table? WhatsApp par message karein — Swad Desh, Sector 4/F, Bokaro.</p>
+  <a class="btn" href="https://wa.me/917859046111?text=Namaste%20Swad%20Desh!%20Mujhe%20order%20%2F%20table%20enquiry%20karni%20hai.%20Kripya%20menu%20aur%20timing%20batayein.">💬 WhatsApp Par Order Karein</a>
+</section>
+
+<footer>
+  <p><strong>Swad Desh</strong> • Sector 4/F, Bokaro</p>
+  <p style="margin-top:8px">Ye ek demo website hai. Upar diye gaye prices indicative (sample) hain — final website mein aapka asli menu, asli prices aur asli photos lagenge.</p>
+</footer>
+
+<a class="float" href="https://wa.me/917859046111?text=Namaste%20Swad%20Desh!%20Mujhe%20order%20%2F%20enquiry%20karni%20hai.">💬 WhatsApp</a>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaon Family Restaurant — Namkum, Ranchi | Family Thali &amp; Dhaba-Style Khana</title>
+<meta name="description" content="Gaon Family Restaurant, Namkum, Ranchi — ghar jaisa khana, family thali, dhaba-style main course and family combos. Book a table on WhatsApp.">
+<style>
+  :root{
+    --mitti:#b4552d; --mitti-dark:#8a3d1e; --hara:#3e6b34; --hara-dark:#2c4f25;
+    --haldi:#e0a32e; --wall:#f3e3c8; --wall2:#ecd9b4; --ink:#3a2a1c; --muted:#7a6550;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",Verdana,Geneva,sans-serif;color:var(--ink);line-height:1.65;
+    background:
+      radial-gradient(ellipse 600px 300px at 15% 0%, rgba(224,163,46,.18), transparent 60%),
+      radial-gradient(ellipse 700px 400px at 90% 30%, rgba(180,85,45,.14), transparent 60%),
+      radial-gradient(ellipse 500px 350px at 10% 80%, rgba(62,107,52,.12), transparent 60%),
+      linear-gradient(180deg,var(--wall),var(--wall2))}
+  a{color:inherit;text-decoration:none}
+  /* haath-paint ki hui border — warli-style band */
+  .paint-band{height:34px;background:var(--mitti);color:#f7e8cf;display:flex;align-items:center;
+    justify-content:center;gap:18px;font-size:17px;letter-spacing:6px;overflow:hidden;white-space:nowrap;
+    border-top:3px dashed rgba(247,232,207,.55);border-bottom:3px dashed rgba(247,232,207,.55)}
+  .paint-band.green{background:var(--hara)}
+  header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;
+    max-width:1020px;margin:0 auto;padding:16px 20px}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:700;color:var(--mitti-dark)}
+  .brand small{display:block;font-family:"Segoe UI",Verdana,sans-serif;font-size:11px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--hara);font-weight:700}
+  header nav{font-size:13.5px;font-weight:700}
+  header nav a{margin-left:16px;color:var(--hara-dark)}
+  header nav a:hover{color:var(--mitti);text-decoration:underline;text-underline-offset:4px}
+  .hero{max-width:1020px;margin:0 auto;padding:34px 20px 48px;text-align:center}
+  .sun{font-size:52px;line-height:1}
+  .hero .kicker{letter-spacing:.34em;text-transform:uppercase;font-size:11.5px;font-weight:700;color:var(--hara);margin-top:10px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,62px);line-height:1.08;
+    color:var(--mitti-dark);margin:8px 0 4px}
+  h1 .green{color:var(--hara)}
+  .hero p.lead{max-width:600px;margin:14px auto 0;font-size:17px;color:#5c4632}
+  .hero .place{display:inline-block;margin-top:18px;background:rgba(255,251,240,.75);
+    border:2px dashed var(--mitti);border-radius:999px;padding:7px 20px;font-weight:700;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mitti-dark)}
+  .cta{display:inline-block;margin-top:26px;background:var(--hara);color:#fff8ea;padding:15px 32px;
+    border-radius:999px;font-weight:700;font-size:15px;box-shadow:0 5px 0 var(--hara-dark)}
+  .cta:hover{background:var(--hara-dark)}
+  .cta.alt{background:var(--mitti);box-shadow:0 5px 0 var(--mitti-dark);margin-left:10px}
+  .cta.alt:hover{background:var(--mitti-dark)}
+  section{max-width:1020px;margin:0 auto;padding:46px 20px}
+  h2{font-family:Georgia,"Times New Roman",serif;text-align:center;font-size:clamp(27px,5vw,36px);color:var(--mitti-dark)}
+  h2 .green{color:var(--hara)}
+  .sub{text-align:center;color:var(--muted);margin:6px auto 28px;max-width:560px}
+  /* thali cards */
+  .thalis{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .thali{background:#fffaf0;border:2px solid #e3cda3;border-radius:18px;padding:26px 22px;text-align:center;
+    box-shadow:0 8px 20px rgba(138,61,30,.12);position:relative}
+  .thali.featured{border-color:var(--mitti);transform:translateY(-8px)}
+  .thali .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--haldi);
+    color:#4a3205;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    padding:4px 14px;border-radius:999px;white-space:nowrap}
+  .thali .plate{font-size:54px;line-height:1.15}
+  .thali h3{font-family:Georgia,serif;color:var(--hara-dark);font-size:21px;margin:8px 0 6px}
+  .thali p{color:var(--muted);font-size:14.5px}
+  .thali .price{margin-top:14px;font-size:22px;font-weight:800;color:var(--mitti)}
+  .thali .price small{font-size:12.5px;color:var(--muted);font-weight:600}
+  /* dhaba menu board */
+  .board{background:var(--hara-dark);color:#f2ecd8;border-radius:16px;padding:34px 30px;
+    border:6px solid #6b4a2a;box-shadow:inset 0 0 0 2px rgba(242,236,216,.25),0 12px 26px rgba(44,79,37,.3)}
+  .board h3{text-align:center;font-family:Georgia,serif;font-size:24px;color:var(--haldi);letter-spacing:.06em}
+  .board .board-sub{text-align:center;color:#cfe0c4;font-size:13.5px;margin:4px 0 22px}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 44px}
+  .dish{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px dashed rgba(242,236,216,.28)}
+  .dish .dname{font-size:15.5px}
+  .dish .dname small{display:block;color:#b9cfa9;font-size:12.5px}
+  .dish .dprice{margin-left:auto;font-weight:800;color:var(--haldi);white-space:nowrap}
+  .board .note{text-align:center;color:#b9cfa9;font-size:13px;margin-top:20px}
+  /* family combo strip */
+  .combo{background:linear-gradient(120deg,var(--mitti),#c96a3a);color:#fff6e6;border-radius:18px;
+    padding:34px 30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;
+    box-shadow:0 12px 26px rgba(138,61,30,.28)}
+  .combo h3{font-family:Georgia,serif;font-size:26px}
+  .combo p{color:#ffe3c4;max-width:520px;margin-top:6px;font-size:15px}
+  .combo .combo-price{font-size:34px;font-weight:800;color:#fff}
+  .combo .combo-price small{display:block;font-size:12.5px;font-weight:600;color:#ffe3c4;letter-spacing:.1em;text-transform:uppercase}
+  .combo .cta{background:#fff6e6;color:var(--mitti-dark);box-shadow:0 5px 0 rgba(0,0,0,.22);margin-top:14px}
+  /* why us */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+  .why .card{background:rgba(255,250,240,.8);border:2px dashed #d9bd8d;border-radius:16px;padding:26px 20px}
+  .why .ico{font-size:38px}
+  .why h3{font-family:Georgia,serif;color:var(--mitti-dark);margin:10px 0 6px;font-size:19px}
+  .why p{color:var(--muted);font-size:14.5px}
+  .visit{text-align:center;padding:50px 20px 54px}
+  .visit p{color:#5c4632;max-width:540px;margin:8px auto 0}
+  .visit .addr{margin-top:16px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--hara-dark)}
+  footer{text-align:center;padding:24px 20px 96px;color:var(--muted);font-size:13px}
+  footer .fname{font-family:Georgia,serif;color:var(--mitti-dark);font-size:16px;margin-bottom:6px}
+  .wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#1faa55;color:#fff;
+    padding:13px 20px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+  @media(max-width:720px){
+    .thalis,.why{grid-template-columns:1fr}
+    .thali.featured{transform:none}
+    .menu-grid{grid-template-columns:1fr}
+    .cta.alt{margin-left:0;margin-top:12px}
+    header{justify-content:center;text-align:center}
+    header nav a{margin:0 8px}
+    .combo{justify-content:center;text-align:center}
+    .combo p{margin-left:auto;margin-right:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="paint-band">&#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806;</div>
+
+<header>
+  <div class="brand">Gaon Family Restaurant<small>Namkum &middot; Ranchi</small></div>
+  <nav>
+    <a href="#thali">Thali</a>
+    <a href="#menu">Menu</a>
+    <a href="#combo">Family Combo</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="sun">&#127774;</div>
+  <div class="kicker">Ghar Jaisa Khana, Gaon Jaisa Swaad</div>
+  <h1>Gaon <span class="green">Family</span><br>Restaurant</h1>
+  <p class="lead">Mitti ki khushboo, garam roti aur bharpet thali — poori family ke saath baith kar khane wali jagah, Namkum mein.</p>
+  <div><span class="place">&#128205; Namkum, Ranchi</span></div>
+  <a class="cta" href="https://wa.me/919334079594?text=Namaste%20Gaon%20Family%20Restaurant!%20Mujhe%20table%20book%20karna%20hai%20%2F%20khana%20order%20karna%20hai.%20Kripya%20details%20bataiye." target="_blank" rel="noopener">WhatsApp Par Table Book Karein</a>
+  <a class="cta alt" href="#thali">Thali Dekhein</a>
+</div>
+
+<div class="paint-band green">&#127793; &#10022; &#127793; &#10022; &#127793; &#10022; &#127793; &#10022; &#127793; &#10022; &#127793; &#10022; &#127793; &#10022; &#127793;</div>
+
+<section id="thali">
+  <h2>Hamari <span class="green">Family Thali</span></h2>
+  <p class="sub">Ek thali, poora khana — dal, sabzi, roti, chawal, salad aur meetha. Pet bhi bhare, mann bhi.</p>
+  <div class="thalis">
+    <div class="thali">
+      <div class="plate">&#127834;</div>
+      <h3>Gaon Veg Thali</h3>
+      <p>Dal tadka, mausami sabzi, 4 roti, jeera chawal, salad, papad aur gulab jamun.</p>
+      <div class="price">&#8377;149 <small>/ person onwards</small></div>
+    </div>
+    <div class="thali featured">
+      <div class="tag">Family Favourite</div>
+      <div class="plate">&#127869;</div>
+      <h3>Special Family Thali</h3>
+      <p>Paneer sabzi, dal makhani, mix veg, butter roti, pulao, raita, salad aur meetha — 2&ndash;3 logon ke liye bharpoor.</p>
+      <div class="price">&#8377;399 <small>/ thali onwards</small></div>
+    </div>
+    <div class="thali">
+      <div class="plate">&#127831;</div>
+      <h3>Non-Veg Thali</h3>
+      <p>Chicken curry, dal, sabzi, roti, chawal, salad aur meetha — dhaba-style masale ke saath.</p>
+      <div class="price">&#8377;249 <small>/ person onwards</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Dhaba-Style <span class="green">Main Course</span></h2>
+  <p class="sub">Chulhe par bane masale, garam-garam parosa gaya khana.</p>
+  <div class="board">
+    <h3>&#127859; Aaj Ka Menu &#127859;</h3>
+    <p class="board-sub">Gaon Family Restaurant &middot; Namkum, Ranchi</p>
+    <div class="menu-grid">
+      <div class="dish"><span class="dname">Dal Tadka<small>ghee ka tadka, lehsun ke saath</small></span><span class="dprice">&#8377;160</span></div>
+      <div class="dish"><span class="dname">Paneer Butter Masala<small>creamy tomato gravy</small></span><span class="dprice">&#8377;240</span></div>
+      <div class="dish"><span class="dname">Mix Veg Handi<small>mausami sabziyan</small></span><span class="dprice">&#8377;180</span></div>
+      <div class="dish"><span class="dname">Chicken Curry (Dhaba Style)<small>desi masala, rassa wala</small></span><span class="dprice">&#8377;280</span></div>
+      <div class="dish"><span class="dname">Egg Curry<small>anda masala gravy</small></span><span class="dprice">&#8377;170</span></div>
+      <div class="dish"><span class="dname">Veg Biryani + Raita<small>dum style, mirchi salad ke saath</small></span><span class="dprice">&#8377;190</span></div>
+      <div class="dish"><span class="dname">Chicken Biryani + Raita<small>family size bhi uplabdh</small></span><span class="dprice">&#8377;260</span></div>
+      <div class="dish"><span class="dname">Butter Roti / Tandoori Roti<small>garam tawa se seedha thali mein</small></span><span class="dprice">&#8377;15</span></div>
+      <div class="dish"><span class="dname">Jeera Rice</span><span class="dprice">&#8377;130</span></div>
+      <div class="dish"><span class="dname">Lassi / Chhaas<small>khane ke baad thanda meetha</small></span><span class="dprice">&#8377;60</span></div>
+    </div>
+    <p class="note">Prices are indicative for this demo. The final website will carry the restaurant's actual menu and prices.</p>
+  </div>
+</section>
+
+<section id="combo">
+  <div class="combo">
+    <div>
+      <h3>&#128106; Sunday Family Combo</h3>
+      <p>4 logon ke liye: 2 sabzi, dal makhani, 12 butter roti, jeera rice, salad, papad aur 4 gulab jamun. Ghar par mehmaan aaye hon ya family outing ho — ek message mein khana tayyar.</p>
+      <a class="cta" href="https://wa.me/919334079594?text=Namaste%20Gaon%20Family%20Restaurant!%20Mujhe%20table%20book%20karna%20hai%20%2F%20khana%20order%20karna%20hai.%20Kripya%20details%20bataiye." target="_blank" rel="noopener">Combo Order Karein</a>
+    </div>
+    <div class="combo-price">&#8377;799<small>onwards &middot; 4 log</small></div>
+  </div>
+</section>
+
+<section>
+  <h2>Kyun <span class="green">Gaon</span> Hi?</h2>
+  <p class="sub">Sheher mein rehte hue bhi gaon ke khane ki yaad aaye, toh yahin aaiye.</p>
+  <div class="why">
+    <div class="card"><div class="ico">&#127968;</div><h3>Ghar Jaisa Swaad</h3>
+      <p>Halke masale, taazi sabzi aur roz ka bana khana — bilkul jaise ghar par banta hai.</p></div>
+    <div class="card"><div class="ico">&#128106;</div><h3>Family Ke Liye Jagah</h3>
+      <p>Bacchon se buzurgon tak, sabke baithne aur aaram se khane ki vyavastha.</p></div>
+    <div class="card"><div class="ico">&#128176;</div><h3>Jeb-Par-Bhaari Nahi</h3>
+      <p>Thali aur combo aise daam par ki poori family bina soche kha sake.</p></div>
+  </div>
+</section>
+
+<div class="paint-band">&#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806; &#9728; &#127806;</div>
+
+<div class="visit" id="visit">
+  <h2>Aaiye, <span class="green">Baithiye, Khaiye</span></h2>
+  <p>Table pehle se book kar lein taaki aate hi garam khana mile — ya ghar ke liye parcel order karein.</p>
+  <div class="addr">Gaon Family Restaurant &middot; Namkum, Ranchi</div>
+  <a class="cta" href="https://wa.me/919334079594?text=Namaste%20Gaon%20Family%20Restaurant!%20Mujhe%20table%20book%20karna%20hai%20%2F%20khana%20order%20karna%20hai.%20Kripya%20details%20bataiye." target="_blank" rel="noopener">WhatsApp Par Sampark Karein</a>
+</div>
+
+<footer>
+  <div class="fname">Gaon Family Restaurant &middot; Namkum, Ranchi</div>
+  <p>This is a demo website prepared to show how Gaon Family Restaurant could look online. Prices shown are indicative only; the final website will include the restaurant's real menu, photos and confirmed prices.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919334079594?text=Namaste%20Gaon%20Family%20Restaurant!%20Mujhe%20table%20book%20karna%20hai%20%2F%20khana%20order%20karna%20hai.%20Kripya%20details%20bataiye." target="_blank" rel="noopener">&#128172; WhatsApp Order</a>
+
+</body>
+</html>
