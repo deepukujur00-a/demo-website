@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wenger's Bakers — Dhanbad | Fresh Cakes & Bakes</title>
+<meta name="description" content="Wenger's Bakers, Dhanbad. Fresh cakes, pastries, breads and snacks. Order on WhatsApp.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--mint:#dff3e4;--teal:#0d5c4d;--coral:#e4572e;--ink:#17352e;--paper:#fffdf6}
+  body{font-family:'Trebuchet MS',Verdana,sans-serif;background:var(--mint);color:var(--ink);line-height:1.55}
+  a{text-decoration:none}
+  /* top ticker */
+  .ticker{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;padding:8px 0;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+  .ticker span{display:inline-block;padding-right:48px;animation:slide 22s linear infinite}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  /* hero: split with vertical label */
+  .hero{display:grid;grid-template-columns:52px 1fr;min-height:88vh}
+  .rail{background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:center}
+  .rail b{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.35em;font-size:.85rem;text-transform:uppercase}
+  .hero-main{padding:48px 6vw 40px;display:flex;flex-direction:column;justify-content:center;background:
+    radial-gradient(circle at 88% 12%, rgba(228,87,46,.18) 0 90px, transparent 91px),
+    radial-gradient(circle at 70% 88%, rgba(13,92,77,.16) 0 130px, transparent 131px),var(--mint)}
+  .est{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:.8rem;font-weight:700;letter-spacing:.08em;width:fit-content;box-shadow:3px 3px 0 var(--ink)}
+  h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.6rem,8vw,5.2rem);line-height:.98;margin:20px 0 6px;color:var(--teal)}
+  h1 em{color:var(--coral);font-style:italic}
+  .tag{font-size:clamp(1rem,2.6vw,1.25rem);max-width:560px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:14px;font-weight:800;border:2px solid var(--ink);transition:transform .15s}
+  .btn:hover{transform:translate(-2px,-2px)}
+  .btn-order{background:var(--coral);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+  .btn-menu{background:#fff;color:var(--teal);box-shadow:5px 5px 0 var(--teal)}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .badges div{background:var(--paper);border:1.5px dashed var(--teal);border-radius:12px;padding:10px 16px;font-size:.9rem}
+  .badges b{color:var(--coral);font-size:1.15rem}
+  /* menu as ticket stubs */
+  section{padding:64px 6vw}
+  .sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+  .sec-head h2{font-family:Georgia,serif;font-size:clamp(1.9rem,5vw,3rem);color:var(--teal)}
+  .sec-head p{color:#3c5a52}
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .ticket{background:var(--paper);border-radius:18px;padding:24px;position:relative;border:2px solid var(--ink)}
+  .ticket:nth-child(odd){transform:rotate(-1deg)}
+  .ticket:nth-child(even){transform:rotate(1deg)}
+  .ticket::before,.ticket::after{content:"";position:absolute;width:22px;height:22px;background:var(--mint);border:2px solid var(--ink);border-radius:50%;top:50%;margin-top:-11px}
+  .ticket::before{left:-13px}.ticket::after{right:-13px}
+  .ticket .cat{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--coral);font-weight:800}
+  .ticket h3{font-family:Georgia,serif;font-size:1.35rem;margin:6px 0 4px}
+  .ticket p{font-size:.94rem;color:#3c5a52}
+  .price{margin-top:14px;border-top:2px dashed #b9d6c2;padding-top:12px;display:flex;justify-content:space-between;align-items:center}
+  .price b{font-size:1.3rem;color:var(--teal)}
+  .price a{background:var(--teal);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700;font-size:.88rem}
+  /* steps strip */
+  .steps{background:var(--teal);color:#eafaf0;border-radius:28px;margin:0 4vw;padding:48px 6vw}
+  .steps h2{font-family:Georgia,serif;font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:28px}
+  .steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px}
+  .step .num{font-family:Georgia,serif;font-size:3rem;color:var(--coral);-webkit-text-stroke:1px #ffd9cc;line-height:1}
+  .step h3{margin:8px 0 4px}
+  .step p{font-size:.94rem;opacity:.9}
+  /* visit */
+  .visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:26px;box-shadow:6px 6px 0 rgba(13,92,77,.25)}
+  .card h3{font-family:Georgia,serif;color:var(--teal);margin-bottom:8px;font-size:1.25rem}
+  .card a{color:var(--coral);font-weight:800}
+  footer{background:var(--ink);color:#cfe6d8;text-align:center;padding:34px 6vw 90px;font-size:.9rem}
+  footer .logo{font-family:Georgia,serif;font-size:1.5rem;color:#fff;margin-bottom:8px}
+  .float-wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);z-index:10}
+  @media(max-width:560px){.hero{grid-template-columns:38px 1fr}.ticket:nth-child(n){transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ticker"><span>Fresh from the oven &nbsp;•&nbsp; Custom birthday cakes &nbsp;•&nbsp; Dhanbad &nbsp;•&nbsp; Order on WhatsApp &nbsp;•&nbsp; Fresh from the oven &nbsp;•&nbsp; Custom birthday cakes &nbsp;•&nbsp; Dhanbad &nbsp;•&nbsp; Order on WhatsApp &nbsp;•&nbsp;</span></div>
+
+<header class="hero">
+  <div class="rail"><b>Wenger's Bakers • Dhanbad</b></div>
+  <div class="hero-main">
+    <span class="est">DHANBAD'S FRESH BAKE STOP</span>
+    <h1>Baked fresh.<br><em>Served warm.</em></h1>
+    <p class="tag">Wenger's Bakers brings Dhanbad soft cakes, flaky pastries, fresh breads and evening snacks — baked through the day, ready when you are.</p>
+    <div class="hero-cta">
+      <a class="btn btn-order" href="https://wa.me/919835597071?text=Namaste%20Wenger%27s%20Bakers!%20Mujhe%20cake%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp Par Order Karo</a>
+      <a class="btn btn-menu" href="#menu">Menu Dekho</a>
+    </div>
+    <div class="badges">
+      <div><b>Daily</b> fresh baking</div>
+      <div><b>Custom</b> birthday cakes</div>
+      <div><b>1-Tap</b> WhatsApp order</div>
+    </div>
+  </div>
+</header>
+
+<section id="menu">
+  <div class="sec-head"><h2>Today's Counter</h2><p>Indicative prices — final rate shop par confirm hoga.</p></div>
+  <div class="menu-grid">
+    <div class="ticket"><div class="cat">Signature Cake</div><h3>Black Forest Cake</h3><p>Chocolate sponge, fresh cream, cherries — sabka favourite.</p><div class="price"><b>₹449<span style="font-size:.8rem"> /500g</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Black%20Forest%20Cake%20order%20karna%20hai." target="_blank" rel="noopener">Order</a></div></div>
+    <div class="ticket"><div class="cat">Signature Cake</div><h3>Butterscotch Crunch</h3><p>Caramel cream aur crunchy praline ke saath.</p><div class="price"><b>₹479<span style="font-size:.8rem"> /500g</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Butterscotch%20Cake%20order%20karna%20hai." target="_blank" rel="noopener">Order</a></div></div>
+    <div class="ticket"><div class="cat">Custom</div><h3>Designer Birthday Cake</h3><p>Photo cake, theme cake, naam ke saath — order pehle din de dein.</p><div class="price"><b>₹699<span style="font-size:.8rem"> se shuru</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Designer%20birthday%20cake%20banwana%20hai." target="_blank" rel="noopener">Order</a></div></div>
+    <div class="ticket"><div class="cat">Pastries</div><h3>Fresh Pastries</h3><p>Pineapple, chocolate, red velvet — roz fresh batch.</p><div class="price"><b>₹60<span style="font-size:.8rem"> se shuru</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Pastries%20order%20karni%20hain." target="_blank" rel="noopener">Order</a></div></div>
+    <div class="ticket"><div class="cat">Breads &amp; Buns</div><h3>Fresh Bread &amp; Pav</h3><p>Subah ki fresh bread, burger bun aur pav.</p><div class="price"><b>₹35<span style="font-size:.8rem"> se shuru</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Fresh%20bread%20order%20karni%20hai." target="_blank" rel="noopener">Order</a></div></div>
+    <div class="ticket"><div class="cat">Snacks</div><h3>Patties &amp; Namkeen</h3><p>Shaam ki chai ke saath garam patties aur namkeen.</p><div class="price"><b>₹25<span style="font-size:.8rem"> se shuru</span></b><a href="https://wa.me/919835597071?text=Namaste!%20Patties%20order%20karni%20hain." target="_blank" rel="noopener">Order</a></div></div>
+  </div>
+</section>
+
+<div class="steps">
+  <h2>Cake order, teen step mein</h2>
+  <div class="steps-grid">
+    <div class="step"><div class="num">1</div><h3>WhatsApp karo</h3><p>Flavour, size aur date batao — photo cake ho toh photo bhej do.</p></div>
+    <div class="step"><div class="num">2</div><h3>Confirm karo</h3><p>Hum price aur pickup time confirm kar denge.</p></div>
+    <div class="step"><div class="num">3</div><h3>Fresh le jao</h3><p>Time par fresh cake ready milega, Dhanbad store se pickup.</p></div>
+  </div>
+</div>
+
+<section>
+  <div class="sec-head"><h2>Visit Us</h2></div>
+  <div class="visit">
+    <div class="card"><h3>Address</h3><p>Wenger's Bakers<br>Dhanbad, Jharkhand</p></div>
+    <div class="card"><h3>Order / Enquiry</h3><p>Call ya WhatsApp:<br><a href="tel:+919835597071">+91 98355 97071</a></p></div>
+    <div class="card"><h3>Timing</h3><p>Roz subah se raat tak<br>Custom cake ke liye 1 din pehle order karein.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">Wenger's Bakers</div>
+  <p>Dhanbad, Jharkhand &nbsp;•&nbsp; +91 98355 97071</p>
+  <p style="margin-top:14px;opacity:.75">Ye ek demo website hai. Prices indicative hain — final website mein asli menu, photos aur price honge.</p>
+</footer>
+
+<a class="float-wa" href="https://wa.me/919835597071?text=Namaste%20Wenger%27s%20Bakers!%20Mujhe%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp Order</a>
+
+</body>
+</html>

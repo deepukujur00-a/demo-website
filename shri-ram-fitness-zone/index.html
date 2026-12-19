@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shri Ram Fitness Zone — Kanadia Road, Bengali Chowk, Indore</title>
+<meta name="description" content="Shri Ram Fitness Zone, Kanadia Main Road near Bengali Chowk, Indore. Family-friendly gym for strength, cardio and weight management.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--forest:#17452e;--forest2:#1f5c3d;--amber:#f59e0b;--cream:#fffaf0;--ink:#1e2b22;--muted:#5f7263}
+  body{font-family:"Segoe UI",Verdana,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  header{background:var(--forest);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:4px solid var(--amber)}
+  .logo{font-weight:800;font-size:1.05rem;line-height:1.25}
+  .logo small{display:block;font-weight:600;color:#fcd34d;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase}
+  header a{background:var(--amber);color:#3a2400;font-weight:800;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.9rem;white-space:nowrap}
+  .hero{background:linear-gradient(160deg,var(--forest2),var(--forest) 65%);color:#fff;text-align:center;padding:52px 20px 58px;border-radius:0 0 36px 36px}
+  .hero .sun{font-size:2.4rem}
+  h1{font-size:clamp(2.2rem,9vw,3.8rem);line-height:1.12;margin:10px 0}
+  h1 span{color:var(--amber)}
+  .hero p{max-width:540px;margin:0 auto;color:#d9ecdd;font-size:1.05rem}
+  .hero .btn{display:inline-block;margin-top:26px;background:#25d366;color:#06351a;font-weight:800;text-decoration:none;padding:15px 30px;border-radius:999px;box-shadow:0 5px 0 #128c4a}
+  .chips{max-width:860px;margin:-26px auto 0;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative}
+  .chip{background:#fff;border-radius:18px;padding:16px 8px;text-align:center;box-shadow:0 6px 18px rgba(23,69,46,.14)}
+  .chip b{display:block;font-size:1.35rem;color:var(--forest)}
+  .chip span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  section{max-width:860px;margin:0 auto;padding:40px 20px 8px}
+  h2{text-align:center;font-size:clamp(1.6rem,6vw,2.2rem);color:var(--forest)}
+  h2 span{color:var(--amber)}
+  .sub{text-align:center;color:var(--muted);margin:8px auto 26px;max-width:520px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:#fff;border-radius:22px;padding:24px;border:2px solid #e7f0e4}
+  .card .ico{width:54px;height:54px;border-radius:50%;background:#fef3c7;display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+  .card h3{color:var(--forest);margin:12px 0 5px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .plan{background:#fff;border-radius:24px;padding:26px 22px;text-align:center;border:2px solid #e7f0e4}
+  .plan.hot{border-color:var(--amber);background:#fffbeb;box-shadow:0 10px 24px rgba(245,158,11,.2)}
+  .plan .flag{display:inline-block;background:var(--amber);color:#3a2400;font-size:.72rem;font-weight:800;letter-spacing:.1em;padding:4px 14px;border-radius:999px;text-transform:uppercase}
+  .plan h3{margin-top:10px;color:var(--forest);text-transform:uppercase;letter-spacing:.12em;font-size:.92rem}
+  .plan .amt{font-size:2.4rem;font-weight:800;color:var(--forest);margin:6px 0 0}
+  .plan .per{color:var(--muted);font-size:.9rem}
+  .plan ul{list-style:none;margin:16px 0 20px;text-align:left}
+  .plan li{padding:5px 0 5px 26px;position:relative;color:#41544a}
+  .plan li::before{content:"🌿";position:absolute;left:0;font-size:.85rem}
+  .plan a{display:block;background:var(--forest);color:#fff;font-weight:800;text-decoration:none;padding:13px;border-radius:999px}
+  .plan.hot a{background:var(--amber);color:#3a2400}
+  .routine{background:#fff;border-radius:24px;border:2px solid #e7f0e4;padding:8px 24px}
+  .slot{display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-bottom:1px dashed #cfe0cb;flex-wrap:wrap}
+  .slot:last-child{border-bottom:none}
+  .slot b{color:var(--forest)}
+  .slot span{color:var(--muted)}
+  .visit{background:var(--forest);color:#fff;border-radius:28px;padding:36px 24px;text-align:center;margin-bottom:8px}
+  .visit h2{color:#fcd34d}
+  .visit p{color:#d9ecdd;margin-top:10px}
+  .visit .btn{display:inline-block;margin-top:20px;background:#25d366;color:#06351a;font-weight:800;text-decoration:none;padding:15px 30px;border-radius:999px}
+  .visit .call{display:block;margin-top:14px;color:#fcd34d}
+  footer{text-align:center;padding:22px 18px 100px;color:#8aa08e;font-size:.85rem}
+  .float{position:fixed;left:14px;right:14px;bottom:14px;background:#25d366;color:#06351a;text-align:center;font-weight:800;text-decoration:none;padding:15px;border-radius:999px;box-shadow:0 6px 18px rgba(23,69,46,.35);z-index:9}
+  @media(min-width:640px){.float{left:auto;right:22px;padding:15px 26px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Shri Ram Fitness Zone<small>Kanadia Road · Indore</small></div>
+  <a href="https://wa.me/917000136484?text=Namaste%20Shri%20Ram%20Fitness%20Zone%2C%20mujhe%20membership%20ki%20jaankari%20chahiye.">Join Karein</a>
+</header>
+
+<div class="hero">
+  <div class="sun">🌅</div>
+  <h1>Sehat hi <span>asli sampatti</span> hai</h1>
+  <p>Bengali Chowk, Kanadia Road par aapke mohalle ka apna fitness zone — jahan poora parivaar araam se, bina jhijhak workout kar sakta hai.</p>
+  <a class="btn" href="https://wa.me/917000136484?text=Namaste%20Shri%20Ram%20Fitness%20Zone%2C%20mujhe%20trial%20%2F%20membership%20ki%20jaankari%20chahiye.">💬 WhatsApp par Jaankari Lein</a>
+</div>
+
+<div class="chips">
+  <div class="chip"><b>3.9★</b><span>Rating</span></div>
+  <div class="chip"><b>140</b><span>Reviews</span></div>
+  <div class="chip"><b>5:30 AM</b><span>Se Open*</span></div>
+</div>
+
+<section>
+  <h2>Har umar, har goal ke liye <span>fitness</span></h2>
+  <p class="sub">Wajan kam karna ho, taakat badhani ho ya bas fit rehna ho — trainer aapke hisaab se plan banayenge.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">🏋️</div><h3>Strength Training</h3><p>Weights aur machines ke saath dheere-dheere taakat aur muscle badhayein.</p></div>
+    <div class="card"><div class="ico">🚶</div><h3>Cardio &amp; Weight Loss</h3><p>Treadmill aur cycle ke saath wajan kam karne ka safe, regular routine.</p></div>
+    <div class="card"><div class="ico">👨‍👩‍👧</div><h3>Parivaar ke Liye</h3><p>Mahilaon aur bado ke liye bhi comfortable mahaul — sabka swagat hai.</p></div>
+    <div class="card"><div class="ico">🥗</div><h3>Diet Salah</h3><p>Ghar ke khane par based simple diet guidance, bina mehnge supplement ke.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Membership <span>Plans</span></h2>
+  <p class="sub">Mohalle ke hisaab se sahi daam. Family ke 2+ members par khaas offer — WhatsApp par poochhein.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Monthly</h3><div class="amt">₹700*</div><p class="per">per month</p>
+      <ul><li>Full gym access</li><li>Cardio + weights</li><li>Trainer guidance</li></ul>
+      <a href="https://wa.me/917000136484?text=Namaste%2C%20mujhe%20Monthly%20plan%20ki%20jaankari%20chahiye.">Monthly Lein</a>
+    </div>
+    <div class="plan hot">
+      <span class="flag">Sabse Zyada Liya Jaata Hai</span>
+      <h3>Quarterly</h3><div class="amt">₹1,800*</div><p class="per">3 months</p>
+      <ul><li>Full gym access</li><li>Diet chart shamil</li><li>Progress check</li></ul>
+      <a href="https://wa.me/917000136484?text=Namaste%2C%20mujhe%20Quarterly%20plan%20ki%20jaankari%20chahiye.">Quarterly Lein</a>
+    </div>
+    <div class="plan">
+      <h3>Yearly</h3><div class="amt">₹6,000*</div><p class="per">per year</p>
+      <ul><li>Full gym access</li><li>Diet + workout plan</li><li>Sabse zyada bachat</li></ul>
+      <a href="https://wa.me/917000136484?text=Namaste%2C%20mujhe%20Yearly%20plan%20ki%20jaankari%20chahiye.">Yearly Lein</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Roz ka <span>Samay</span></h2>
+  <p class="sub">Subah ki taazi hawa mein ya shaam ko kaam ke baad — jab samay mile, aa jaiye.</p>
+  <div class="routine">
+    <div class="slot"><b>🌅 Subah</b><span>5:30 AM – 10:00 AM*</span></div>
+    <div class="slot"><b>🌇 Shaam</b><span>4:00 PM – 10:00 PM*</span></div>
+    <div class="slot"><b>📅 Ravivaar</b><span>Subah sirf*</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="visit">
+    <h2>Aaiye, miliye, shuru kariye</h2>
+    <p>Shri Ram Fitness Zone, Kanadia Main Road, Bengali Chowk ke paas, Indore</p>
+    <a class="btn" href="https://wa.me/917000136484?text=Namaste%20Shri%20Ram%20Fitness%20Zone%2C%20mujhe%20membership%20ki%20jaankari%20chahiye.">💬 WhatsApp Karein</a>
+    <a class="call" href="tel:+917000136484">📞 Call: +91 70001 36484</a>
+  </div>
+</section>
+
+<footer>
+  <p>* Demo website hai — prices, photos aur timings indicative hain; final website mein business ki asal jaankari aur photos lagengi.</p>
+  <p style="margin-top:6px">Shri Ram Fitness Zone · Kanadia Road, Bengali Chowk, Indore</p>
+</footer>
+<a class="float" href="https://wa.me/917000136484?text=Namaste%20Shri%20Ram%20Fitness%20Zone%2C%20mujhe%20membership%20ki%20jaankari%20chahiye.">💬 WhatsApp Karein</a>
+</body>
+</html>
