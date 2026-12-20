@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lockup Restaurant — PTC Chowk, Hazaribagh</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Arial Narrow',Arial,Helvetica,sans-serif;background:#111;color:#eee}
+.hazard{height:18px;background:repeating-linear-gradient(45deg,#ffd400 0 22px,#111 22px 44px)}
+.hero{padding:56px 20px 48px;text-align:center;background:radial-gradient(ellipse at center,#2b2b2b 0%,#111 75%);position:relative;overflow:hidden}
+.bars{display:flex;justify-content:center;gap:26px;opacity:.28;margin-bottom:6px}
+.bars span{display:block;width:7px;height:64px;background:linear-gradient(#888,#444);border-radius:4px}
+.lock{font-size:44px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:#ffd400;font-weight:bold;margin:10px 0}
+.hero h1{font-size:clamp(52px,14vw,104px);line-height:.95;text-transform:uppercase;letter-spacing:2px;font-weight:900;color:#fff}
+.hero h1 span{color:#ffd400}
+.hero p{max-width:580px;margin:18px auto 0;font-size:17px;line-height:1.65;color:#ccc;font-family:Arial,sans-serif}
+.badge{display:inline-block;margin-top:18px;background:#ffd400;color:#111;font-weight:bold;padding:7px 18px;letter-spacing:1px;transform:rotate(-1.5deg);font-size:15px}
+.btn{display:inline-block;margin-top:26px;background:#25d366;color:#fff;padding:15px 32px;text-decoration:none;font-weight:bold;font-size:17px;text-transform:uppercase;letter-spacing:1px;box-shadow:5px 5px 0 #ffd400}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 #ffd400}
+.wrap{max-width:1000px;margin:0 auto;padding:46px 18px}
+h2{text-align:center;font-size:clamp(30px,7vw,46px);text-transform:uppercase;letter-spacing:2px;font-weight:900}
+h2 span{color:#ffd400}
+.sub{text-align:center;color:#999;letter-spacing:3px;text-transform:uppercase;font-size:12px;margin:8px 0 30px;font-family:Arial,sans-serif}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cell{background:#1c1c1c;border:2px solid #333;padding:0 0 18px;position:relative}
+.cell:before{content:"";display:block;height:12px;background:repeating-linear-gradient(45deg,#ffd400 0 14px,#111 14px 28px)}
+.cell .no{position:absolute;top:20px;right:14px;color:#555;font-weight:900;font-size:15px;letter-spacing:1px}
+.cell h3{padding:16px 18px 4px;font-size:21px;text-transform:uppercase;letter-spacing:1px;color:#fff}
+.cell p{padding:0 18px;font-size:14px;line-height:1.55;color:#aaa;font-family:Arial,sans-serif;min-height:44px}
+.cell .price{padding:10px 18px 0;color:#ffd400;font-size:24px;font-weight:900}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{background:#ffd400;color:#111;padding:24px 18px;text-align:center}
+.feat .ico{font-size:30px}.feat h3{text-transform:uppercase;letter-spacing:1px;margin:8px 0 6px;font-size:19px}
+.feat p{font-size:14px;line-height:1.55;font-family:Arial,sans-serif}
+.info{text-align:center;line-height:1.9;font-size:16px;font-family:Arial,sans-serif}
+.info a{color:#ffd400}
+.float{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;padding:14px 22px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 6px 18px rgba(0,0,0,.5);z-index:10;font-family:Arial,sans-serif}
+footer{text-align:center;padding:28px 20px 90px;font-size:13px;color:#888;line-height:1.7;font-family:Arial,sans-serif;border-top:2px solid #333}
+@media(max-width:760px){.cells{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr}}
+@media(max-width:480px){.cells{grid-template-columns:1fr}}
+.nav2{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:8px;padding:12px;background:rgba(0,0,0,.88);font-family:Arial,sans-serif}.nav2 a{color:#fff;text-decoration:none;font-weight:bold;padding:8px 22px;border-radius:50px;font-size:15px}.nav2 a.active{background:#25d366}.menubtn2{display:block;text-align:center;margin:26px auto;max-width:360px;background:#25d366;color:#fff!important;padding:15px 24px;border-radius:50px;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.25)}</style></head><body><nav class="nav2"><a class="active" href="index.html">🏠 Home</a><a href="menu.html">📋 Menu</a></nav>
+<div class="hazard"></div>
+<section class="hero">
+<div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="lock">🔒</div>
+<div class="eyebrow">PTC Chowk · Hazaribagh · Est. for Food Lovers</div>
+<h1>Lockup<br><span>Restaurant</span></h1>
+<p>Naam Lockup, swaad full azaad! Jail-theme mahol mein dhamakedaar khana — tandoor, biryani, Chinese aur doston ke saath lambi baithak. Saza sirf ek hai: pet bhar ke khana.</p>
+<div><span class="badge">★ 3.8 &nbsp;·&nbsp; 1,715 reviews</span></div>
+<br><a class="btn" href="https://wa.me/917050845333?text=Namaste%20Lockup%20Restaurant%2C%20mujhe%20table%20booking%20%2F%20order%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par Order Karo</a>
+</section>
+<div class="hazard"></div>
+
+<div class="wrap">
+<h2>Cell Block <span>Menu</span></h2><div class="sub">Har Cell Mein Ek Dhamaka · Indicative Prices</div>
+<div class="cells">
+<div class="cell"><span class="no">CELL 01</span><h3>Chicken Biryani</h3><p>Dum biryani, raita aur mirchi salan ke saath. Sabse zyada farmaish wala.</p><div class="price">₹279</div></div>
+<div class="cell"><span class="no">CELL 02</span><h3>Paneer Tikka</h3><p>Tandoor mein bhuna paneer, shimla mirch, pudina chutney.</p><div class="price">₹249</div></div>
+<div class="cell"><span class="no">CELL 03</span><h3>Butter Chicken</h3><p>Creamy gravy, butter naan ke saath jodi number one.</p><div class="price">₹329</div></div>
+
+
+
+
+
+
+</div>
+</div>
+
+<div class="wrap" style="padding-top:0">
+<h2>Lockup <span>Rules</span></h2><div class="sub">Teen Simple Rules</div>
+<div class="features">
+<div class="feat"><div class="ico">🍗</div><h3>Rule 1: Bhooke Aao</h3><p>Veg, non-veg, Chinese, tandoor — menu lamba hai, bhookh bhi lambi lao.</p></div>
+<div class="feat"><div class="ico">📸</div><h3>Rule 2: Photo Lo</h3><p>Jail-theme corner doston ke saath photos ke liye ekdum perfect hai.</p></div>
+<div class="feat"><div class="ico">📱</div><h3>Rule 3: WhatsApp Karo</h3><p>Table ya parcel — ek message, kaam khatm. Line mein khada nahi hona.</p></div>
+</div>
+</div>
+
+<a class="menubtn2" href="menu.html">📋 Poora Menu aur Price Dekhein →</a><div class="wrap info" style="padding-top:0">
+<h2>Report <span>Karo</span></h2><div class="sub">Location &amp; Contact</div>
+<p>📍 Lockup Restaurant, PTC Chowk, Hazaribagh<br>
+📞 <a href="tel:+917050845333">+91 70508 45333</a><br>
+🕐 Roz khula — lunch aur dinner</p>
+<a class="btn" href="https://wa.me/917050845333?text=Namaste%20Lockup%20Restaurant%2C%20mujhe%20aaj%20ke%20liye%20table%20book%20karna%20hai.">Table Book Karo</a>
+</div>
+
+<div class="hazard"></div>
+<a class="float" href="https://wa.me/917050845333?text=Namaste%20Lockup%20Restaurant%2C%20mujhe%20order%20karna%20hai.">💬 WhatsApp</a>
+<footer>Ye ek demo website hai. Upar diye gaye prices sirf indicative hain — final website mein restaurant ka asli menu, asli prices aur asli photos honge.<br>© Lockup Restaurant, PTC Chowk, Hazaribagh</footer>
+</body></html>
