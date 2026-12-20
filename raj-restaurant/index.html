@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raj Restaurant — Bara Bazaar, Hazaribagh</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:#1a0b2e;color:#f5e6c8}
+.hero{padding:72px 20px 54px;text-align:center;background:radial-gradient(ellipse at top,#4a148c 0%,#2a0a4a 55%,#1a0b2e 100%);border-bottom:3px double #c9a227}
+.crown{font-size:40px;color:#e8c547}
+.eyebrow{letter-spacing:5px;text-transform:uppercase;font-size:12px;color:#e8c547;margin:12px 0}
+.hero h1{font-size:clamp(44px,11vw,84px);line-height:1.05;font-weight:normal;color:#fff8e1}
+.hero h1 em{color:#e8c547;font-style:italic}
+.rule{width:120px;height:2px;background:#c9a227;margin:22px auto;position:relative}
+.rule:after{content:"◆";position:absolute;left:50%;top:-11px;transform:translateX(-50%);background:#2a0a4a;padding:0 8px;color:#e8c547}
+.hero p{max-width:600px;margin:0 auto;font-size:17px;line-height:1.7;color:#e6d5a8}
+.badge{display:inline-block;margin-top:18px;border:1px solid #c9a227;color:#e8c547;padding:7px 18px;border-radius:40px;font-size:14px;letter-spacing:1px}
+.btn{display:inline-block;margin-top:24px;background:#25d366;color:#fff;padding:15px 32px;border-radius:4px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:16px}
+.btn:hover{background:#1eb856}
+.wrap{max-width:980px;margin:0 auto;padding:48px 20px}
+h2{text-align:center;font-size:clamp(28px,6vw,40px);font-weight:normal;color:#fff8e1}
+.sub{text-align:center;color:#c9a227;letter-spacing:3px;text-transform:uppercase;font-size:12px;margin:8px 0 32px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.item{display:flex;align-items:baseline;gap:10px;padding:16px 4px;border-bottom:1px dotted #6a4a1f}
+.item .name{font-size:18px;color:#fff8e1}
+.item .desc{display:block;font-size:13px;color:#b8a67a;margin-top:3px;font-style:italic}
+.item .dots{flex:1;border-bottom:1px dotted #6a4a1f;min-width:20px}
+.item .price{color:#e8c547;font-size:18px;white-space:nowrap}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.feat{border:1px solid #4a2a7a;background:#241040;padding:26px 18px;text-align:center;border-radius:6px}
+.feat .ico{font-size:30px}.feat h3{color:#e8c547;font-weight:normal;margin:10px 0 6px}.feat p{font-size:14px;line-height:1.6;color:#d8c69a}
+.info{text-align:center;line-height:1.9;font-size:16px}
+.info a{color:#e8c547}
+.float{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;padding:14px 22px;border-radius:50px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:10}
+footer{text-align:center;padding:28px 20px 90px;font-size:13px;color:#9a8a66;line-height:1.7;border-top:1px solid #3a2060}
+@media(max-width:640px){.menu{grid-template-columns:1fr}.features{grid-template-columns:1fr}}
+</style></head><body>
+<section class="hero">
+<div class="crown">♛</div>
+<div class="eyebrow">Bara Bazaar · Hazaribagh</div>
+<h1>Raj <em>Restaurant</em></h1>
+<div class="rule"></div>
+<p>Shahi swaad, raj-si mehman-nawazi. Bara Bazaar ke dil mein parivaar aur doston ke saath baith kar khane ki jagah — garam tandoor, dum biryani aur classic North Indian thali.</p>
+<div><span class="badge">★ 3.8 &nbsp;·&nbsp; 1,821 reviews</span></div>
+<br><a class="btn" href="https://wa.me/919470940700?text=Namaste%20Raj%20Restaurant%2C%20mujhe%20table%20booking%20%2F%20order%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par Booking Karein</a>
+</section>
+
+<div class="wrap">
+<h2>Shahi Menu</h2><div class="sub">Indicative Prices</div>
+<div class="menu">
+<div class="item"><span class="name">Paneer Butter Masala<span class="desc">Creamy tomato gravy, kasuri methi</span></span><span class="dots"></span><span class="price">₹249</span></div>
+<div class="item"><span class="name">Chicken Biryani<span class="desc">Dum style, raita ke saath</span></span><span class="dots"></span><span class="price">₹279</span></div>
+<div class="item"><span class="name">Dal Tadka<span class="desc">Ghee tadka, lehsun</span></span><span class="dots"></span><span class="price">₹179</span></div>
+<div class="item"><span class="name">Butter Chicken<span class="desc">Old Delhi style gravy</span></span><span class="dots"></span><span class="price">₹329</span></div>
+<div class="item"><span class="name">Veg Biryani<span class="desc">Sabzi, kesar, mirchi salan</span></span><span class="dots"></span><span class="price">₹199</span></div>
+<div class="item"><span class="name">Mutton Rogan Josh<span class="desc">Slow-cooked, garam masala</span></span><span class="dots"></span><span class="price">₹399</span></div>
+<div class="item"><span class="name">Kadhai Paneer<span class="desc">Shimla mirch, khada masala</span></span><span class="dots"></span><span class="price">₹259</span></div>
+<div class="item"><span class="name">Chicken Tikka (8 pc)<span class="desc">Tandoor roasted, pudina chutney</span></span><span class="dots"></span><span class="price">₹299</span></div>
+<div class="item"><span class="name">Butter Naan<span class="desc">Tandoor fresh</span></span><span class="dots"></span><span class="price">₹49</span></div>
+<div class="item"><span class="name">Raj Special Thali<span class="desc">Dal, sabzi, paneer, rice, roti, sweet</span></span><span class="dots"></span><span class="price">₹299</span></div>
+<div class="item"><span class="name">Hakka Noodles Veg<span class="desc">Chinese counter special</span></span><span class="dots"></span><span class="price">₹169</span></div>
+<div class="item"><span class="name">Gulab Jamun (2 pc)<span class="desc">Garam, elaichi syrup</span></span><span class="dots"></span><span class="price">₹69</span></div>
+</div>
+</div>
+
+<div class="wrap" style="padding-top:0">
+<h2>Kyun Raj?</h2><div class="sub">Family Dining</div>
+<div class="features">
+<div class="feat"><div class="ico">🍛</div><h3>Full Family Menu</h3><p>Veg, non-veg, tandoor aur Chinese — sabke liye kuch na kuch, ek hi table par.</p></div>
+<div class="feat"><div class="ico">👑</div><h3>Shahi Mahol</h3><p>Bara Bazaar mein aaramdayak baithne ki jagah, parivaar ke khane ke liye perfect.</p></div>
+<div class="feat"><div class="ico">📱</div><h3>WhatsApp Order</h3><p>Table booking ya parcel order — ek message mein, bina wait kiye.</p></div>
+</div>
+</div>
+
+<div class="wrap info" style="padding-top:0">
+<h2>Visit Karein</h2><div class="sub">Location &amp; Contact</div>
+<p>📍 Raj Restaurant, Bara Bazaar, Hazaribagh<br>
+📞 <a href="tel:+919470940700">+91 94709 40700</a><br>
+🕐 Roz khula — lunch aur dinner</p>
+<a class="btn" href="https://wa.me/919470940700?text=Namaste%20Raj%20Restaurant%2C%20mujhe%20aaj%20ke%20liye%20table%20book%20karna%20hai.">Aaj ki Table Book Karein</a>
+</div>
+
+<a class="float" href="https://wa.me/919470940700?text=Namaste%20Raj%20Restaurant%2C%20mujhe%20order%20karna%20hai.">💬 WhatsApp</a>
+<footer>Ye ek demo website hai. Upar diye gaye prices sirf indicative hain — final website mein restaurant ka asli menu, asli prices aur asli photos honge.<br>© Raj Restaurant, Bara Bazaar, Hazaribagh</footer>
+</body></html>
