@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TARSHILA TANDOOR EXPRESS — Mughlai Restaurant, Itki Road, Ranchi</title>
+<meta name="description" content="Tarshila Tandoor Express, Gutuwa, Itki Road, Ranchi. Mughlai & tandoor specials — Chicken Roll, Tandoori Chicken, Biryani. Rated 4.6. Open daily 10:30 AM – 11 PM.">
+<style>
+:root{
+  --ink:#17100d; --coal:#211512; --coal2:#2c1b15;
+  --red:#c0271b; --red2:#8f1a10; --amber:#e8a33d; --gold:#f3c96b;
+  --cream:#fdf6ec; --sand:#f3e4cf; --muted:#cbb49c; --line:rgba(243,201,107,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--ink);color:var(--cream);line-height:1.6}
+h1,h2,h3,.serif{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ---------- Sticky Nav ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(23,16,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.flame{width:42px;height:42px;border-radius:50%;flex:0 0 42px;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 78%,#ffd98a 0 18%,#f08a24 34%,#c0271b 62%,#6e120a 100%);
+  box-shadow:0 0 0 2px rgba(243,201,107,.45),0 6px 18px rgba(192,39,27,.45)}
+.flame svg{width:20px;height:20px;fill:#fff3d6}
+.brand b{font-family:Georgia,serif;font-size:1.02rem;letter-spacing:.06em;display:block;line-height:1.15}
+.brand small{color:var(--amber);letter-spacing:.28em;font-size:.62rem;text-transform:uppercase}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 16px;border-radius:999px;font-size:.92rem;color:var(--sand);transition:.2s}
+.links a:hover{background:rgba(243,201,107,.12);color:#fff}
+.links a.active{background:var(--red);color:#fff;font-weight:600}
+.links a.order{background:linear-gradient(135deg,#25d366,#128c4a);color:#fff;font-weight:700}
+@media(max-width:560px){.brand b{font-size:.86rem}.links a{padding:7px 11px;font-size:.85rem}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 480px at 85% -10%,rgba(232,163,61,.28),transparent 60%),
+  radial-gradient(700px 520px at -10% 110%,rgba(192,39,27,.4),transparent 60%),
+  linear-gradient(160deg,#2c1b15 0%,#1d110d 55%,#140c09 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(243,201,107,.16) 1px,transparent 1.4px);background-size:26px 26px}
+.hero-in{position:relative;z-index:1;padding:74px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero-in{grid-template-columns:1fr;padding:52px 20px 48px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);letter-spacing:.3em;font-size:.7rem;text-transform:uppercase;font-weight:700}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--amber)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.04;margin:16px 0 6px;font-weight:700}
+.hero h1 .hindi{display:block;font-size:clamp(1.15rem,2.6vw,1.6rem);color:var(--amber);font-weight:400;letter-spacing:.04em;margin-top:10px}
+.hero h1 em{font-style:normal;color:transparent;background:linear-gradient(92deg,var(--gold),#f08a24 55%,var(--red));-webkit-background-clip:text;background-clip:text}
+.hero p.lead{color:var(--sand);font-size:1.08rem;max-width:34rem;margin:14px 0 26px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(253,246,236,.07);border:1px solid var(--line);
+  padding:8px 14px;border-radius:999px;font-size:.88rem;color:var(--cream)}
+.badge .star{color:var(--gold);font-size:1rem}
+.badge b{color:var(--gold)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:1rem;transition:.2s}
+.btn-wa{background:linear-gradient(135deg,#25d366,#0f7a3e);color:#fff;box-shadow:0 12px 28px rgba(18,140,74,.35)}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--amber);color:var(--gold)}
+.btn-ghost:hover{background:rgba(232,163,61,.12)}
+
+/* Hero plate visual */
+.plate-stage{position:relative;display:grid;place-items:center;min-height:340px}
+.ring{position:absolute;border-radius:50%;border:1px dashed rgba(243,201,107,.35)}
+.ring.r1{width:340px;height:340px}.ring.r2{width:430px;height:430px;opacity:.55}
+.plate{width:300px;height:300px;border-radius:50%;position:relative;
+  background:radial-gradient(circle at 50% 42%,#fff8ec 0 52%,#f0ddba 68%,#d9bd8d 100%);
+  box-shadow:0 34px 60px rgba(0,0,0,.55),inset 0 0 0 10px rgba(192,39,27,.12)}
+.plate::before{content:"";position:absolute;inset:34px;border-radius:50%;
+  background:
+    radial-gradient(circle at 38% 34%,#f7c873 0 12%,transparent 13%),
+    radial-gradient(circle at 62% 40%,#b33a1e 0 14%,transparent 15%),
+    radial-gradient(circle at 48% 60%,#8f1a10 0 16%,transparent 17%),
+    radial-gradient(circle at 66% 66%,#e8a33d 0 10%,transparent 11%),
+    radial-gradient(circle at 34% 64%,#5c7a2e 0 8%,transparent 9%),
+    radial-gradient(circle at 50% 50%,#e9b558,#c97b26 78%)}
+.plate::after{content:"";position:absolute;inset:34px;border-radius:50%;
+  background:radial-gradient(circle at 36% 28%,rgba(255,255,255,.5),transparent 42%)}
+.chip{position:absolute;background:rgba(33,21,18,.94);border:1px solid var(--line);border-radius:14px;
+  padding:10px 16px;font-size:.85rem;box-shadow:0 14px 30px rgba(0,0,0,.45);z-index:2}
+.chip b{color:var(--gold);display:block;font-size:.98rem}
+.chip.c1{top:6%;left:0}.chip.c2{bottom:4%;right:0}
+@media(max-width:480px){.plate{width:240px;height:240px}.ring.r1{width:280px;height:280px}.ring.r2{display:none}}
+
+/* ---------- Marquee ---------- */
+.marquee{background:var(--red);overflow:hidden;padding:11px 0;border-block:1px solid rgba(0,0,0,.25)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
+.marquee span{font-family:Georgia,serif;letter-spacing:.22em;text-transform:uppercase;font-size:.82rem;color:#ffe9c9;padding:0 26px;white-space:nowrap}
+.marquee span::after{content:"◆";margin-left:52px;color:var(--gold);font-size:.6rem;vertical-align:2px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section{padding:74px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.sec-head .eyebrow{justify-content:center}
+.sec-head .eyebrow::after{content:"";width:34px;height:1px;background:var(--amber)}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:12px 0 10px}
+.sec-head p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,#1e130e,#17100d)}
+
+/* Dish tiles */
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.dishes{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.dishes{grid-template-columns:1fr}}
+.dish{background:var(--coal);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.dish:hover{transform:translateY(-5px);border-color:rgba(243,201,107,.5);box-shadow:0 22px 40px rgba(0,0,0,.45)}
+.tile{height:190px;position:relative;display:grid;place-items:center;overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0;opacity:.35;
+  background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.5px);background-size:20px 20px}
+.tile .mini-plate{width:132px;height:132px;border-radius:50%;position:relative;z-index:1;
+  background:radial-gradient(circle at 50% 42%,#fff8ec 0 54%,#ecd7ae 72%,#d3b57e 100%);
+  box-shadow:0 18px 34px rgba(0,0,0,.5)}
+.tile .mini-plate::before{content:"";position:absolute;inset:18px;border-radius:50%}
+.t-roll{background:linear-gradient(140deg,#7a1408,#c0271b 55%,#e86a2a)}
+.t-roll .mini-plate::before{background:radial-gradient(circle at 42% 38%,#f3c96b 0 16%,transparent 17%),radial-gradient(circle at 60% 58%,#a52a12 0 20%,transparent 21%),radial-gradient(circle at 50% 50%,#e0a24a,#b96a1e 80%)}
+.t-tandoori{background:linear-gradient(140deg,#3a0d06,#8f1a10 55%,#d94f1e)}
+.t-tandoori .mini-plate::before{background:radial-gradient(circle at 40% 42%,#e4572e 0 18%,transparent 19%),radial-gradient(circle at 62% 60%,#7a1408 0 18%,transparent 19%),radial-gradient(circle at 50% 50%,#c93a17,#7a1e0c 80%)}
+.t-paneer{background:linear-gradient(140deg,#8a4b12,#d98a26 55%,#f3c96b)}
+.t-paneer .mini-plate::before{background:radial-gradient(circle at 40% 40%,#fff3d6 0 14%,transparent 15%),radial-gradient(circle at 62% 58%,#fff3d6 0 12%,transparent 13%),radial-gradient(circle at 50% 50%,#e89b3c,#c46a14 80%)}
+.t-butter{background:linear-gradient(140deg,#5c1a08,#b33a1e 55%,#e8a33d)}
+.t-butter .mini-plate::before{background:radial-gradient(circle at 46% 40%,#f7d774 0 13%,transparent 14%),radial-gradient(circle at 60% 62%,#8f1a10 0 16%,transparent 17%),radial-gradient(circle at 50% 50%,#d97c2b,#a34a10 80%)}
+.t-biryani{background:linear-gradient(140deg,#4a2c07,#a86a14 55%,#e8b84b)}
+.t-biryani .mini-plate::before{background:radial-gradient(circle at 38% 38%,#fff0c2 0 15%,transparent 16%),radial-gradient(circle at 63% 56%,#b33a1e 0 14%,transparent 15%),radial-gradient(circle at 50% 50%,#eec25e,#c98d22 80%)}
+.t-naan{background:linear-gradient(140deg,#6b3d10,#c98d3a 55%,#f0d49a)}
+.t-naan .mini-plate::before{background:radial-gradient(circle at 44% 40%,#fdf0d2 0 20%,transparent 21%),radial-gradient(circle at 62% 62%,#d9a34a 0 14%,transparent 15%),radial-gradient(circle at 50% 50%,#f3ddae,#d9ab5e 80%)}
+.tag{position:absolute;top:14px;left:14px;z-index:2;background:var(--gold);color:#3a2405;font-size:.7rem;font-weight:800;
+  letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.dish-body{padding:20px 22px 24px}
+.dish-body h3{font-size:1.22rem;margin-bottom:6px}
+.dish-body p{color:var(--muted);font-size:.94rem;min-height:3em}
+.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.price{font-family:Georgia,serif;font-size:1.3rem;color:var(--gold)}
+.price small{font-size:.75rem;color:var(--muted);font-family:inherit}
+.mini-order{background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.5);color:#5eeaa0;
+  padding:8px 16px;border-radius:999px;font-size:.86rem;font-weight:700;transition:.2s}
+.mini-order:hover{background:#128c4a;color:#fff}
+
+/* Why us */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+.why-card{background:linear-gradient(165deg,var(--coal2),var(--coal));border:1px solid var(--line);
+  border-radius:20px;padding:32px 28px;text-align:center}
+.why-ico{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 30%,rgba(243,201,107,.35),rgba(192,39,27,.25));border:1px solid var(--line)}
+.why-ico svg{width:30px;height:30px;fill:var(--gold)}
+.why-card h3{font-size:1.25rem;margin-bottom:8px}
+.why-card p{color:var(--muted);font-size:.95rem}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:860px){.reviews{grid-template-columns:1fr}}
+.review{background:var(--cream);color:#33241a;border-radius:20px;padding:28px;position:relative}
+.review .stars{color:#e08a00;letter-spacing:3px;font-size:1.05rem;margin-bottom:12px}
+.review p{font-size:1rem}
+.review .who{margin-top:16px;font-size:.85rem;color:#8a6f55;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.rating-strip{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:40px;text-align:center}
+.rating-strip .big{font-family:Georgia,serif;font-size:3.2rem;color:var(--gold);line-height:1}
+.rating-strip .stars{color:var(--gold);letter-spacing:4px;font-size:1.3rem}
+.rating-strip small{color:var(--muted);display:block}
+
+/* Visit band */
+.visit{background:linear-gradient(135deg,var(--red2),var(--red) 55%,#d94f1e);border-radius:26px;
+  padding:46px;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+@media(max-width:860px){.visit{grid-template-columns:1fr;padding:34px 26px}}
+.visit h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:10px}
+.visit p{color:#ffe3cf}
+.visit-info{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:24px}
+.visit-info div{padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.3);font-size:.96rem}
+.visit-info div:last-child{border-bottom:none}
+.visit-info b{color:var(--gold);display:block;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:2px}
+
+footer{border-top:1px solid var(--line);padding:38px 0 110px;text-align:center;color:var(--muted);font-size:.9rem}
+footer .serif{color:var(--cream);font-size:1.1rem;letter-spacing:.08em}
+footer .demo-note{margin-top:14px;font-size:.78rem;color:#8d7760}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;
+  background:linear-gradient(135deg,#25d366,#0f7a3e);display:grid;place-items:center;
+  box-shadow:0 14px 32px rgba(0,0,0,.5);transition:.2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <span class="flame"><svg viewBox="0 0 24 24"><path d="M12 2c1 4-3.5 5.6-3.5 9a3.5 3.5 0 0 0 7 0c0-1.2-.5-2.2-1.2-3C16.6 9.6 18 11.4 18 14a6 6 0 1 1-12 0c0-5 4.6-7.4 6-12z"/></svg></span>
+      <span><b>TARSHILA TANDOOR EXPRESS</b><small>Mughlai • Tandoor • Ranchi</small></span>
+    </a>
+    <div class="links">
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a class="order" href="https://wa.me/918539004685?text=Namaste%20Tarshila%20Tandoor%20Express%2C%20mujhe%20order%20karna%20hai">Order Karein</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">Gutuwa • Itki Road • Ranchi</span>
+      <h1>Asli <em>Tandoor</em> ka swaad, har bite mein
+        <span class="hindi">तारशिला तंदूर एक्सप्रेस</span>
+      </h1>
+      <p class="lead">Mughlai khaane ki khushboo, garam tandoor se seedha aapki plate tak. Chicken Roll se lekar Butter Chicken aur Biryani tak — swaad bada, daam sahi.</p>
+      <div class="badges">
+        <span class="badge"><span class="star">★</span><b>4.6</b>&nbsp;rating • 24 reviews</span>
+        <span class="badge">Roz khula: <b>10:30 AM – 11:00 PM</b></span>
+        <span class="badge">Mughlai Restaurant</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-wa" href="https://wa.me/918539004685?text=Namaste%20Tarshila%20Tandoor%20Express%2C%20mujhe%20order%20karna%20hai">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          WhatsApp par Order
+        </a>
+        <a class="btn btn-ghost" href="menu.html">Poora Menu Dekhein</a>
+      </div>
+    </div>
+    <div class="plate-stage" aria-hidden="true">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      <div class="plate"></div>
+      <div class="chip c1"><b>Chicken Roll</b>Customers ka favourite</div>
+      <div class="chip c2"><b>★ 4.6 / 5</b>24 Google reviews</div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Chicken Roll</span><span>Tandoori Chicken</span><span>Butter Chicken</span><span>Chicken Biryani</span><span>Paneer Tikka</span><span>Butter Naan</span><span>Dal Makhani</span><span>Chicken Tikka</span>
+    <span>Chicken Roll</span><span>Tandoori Chicken</span><span>Butter Chicken</span><span>Chicken Biryani</span><span>Paneer Tikka</span><span>Butter Naan</span><span>Dal Makhani</span><span>Chicken Tikka</span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Khaas Dishes</span>
+      <h2>Jo sabse zyada pasand aata hai</h2>
+      <p>Tandoor ki aanch, Mughlai masale aur taaza samagri — ye dishes hamari pehchan hain.</p>
+    </div>
+    <div class="dishes">
+      <article class="dish">
+        <div class="tile t-roll"><span class="tag">Sabse Khaas</span><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Chicken Roll</h3>
+          <p>Reviews mein sabse zyada tareef isi ki — juicy chicken, khasta paratha aur khaas chutney.</p>
+          <div class="price-row"><span class="price">₹120 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Chicken%20Roll%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="tile t-tandoori"><span class="tag">Tandoor Special</span><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Tandoori Chicken</h3>
+          <p>Dahi-masale mein marinate karke mitti ke tandoor mein bhuna hua, dhuaandaar swaad.</p>
+          <div class="price-row"><span class="price">₹320 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Tandoori%20Chicken%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="tile t-butter"><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Butter Chicken</h3>
+          <p>Makkhan aur cream wali rich gravy mein naram chicken — naan ke saath perfect jodi.</p>
+          <div class="price-row"><span class="price">₹280 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Butter%20Chicken%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="tile t-biryani"><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Chicken Biryani</h3>
+          <p>Khushboodar basmati, kesar aur poore masale — dum par paki hui shahi biryani.</p>
+          <div class="price-row"><span class="price">₹220 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Chicken%20Biryani%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="tile t-paneer"><span class="tag">Veg Favourite</span><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Paneer Tikka</h3>
+          <p>Angaaron par sekha naram paneer, shimla mirch aur pyaaz ke saath — shuruaat ke liye best.</p>
+          <div class="price-row"><span class="price">₹220 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Paneer%20Tikka%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+      <article class="dish">
+        <div class="tile t-naan"><div class="mini-plate"></div></div>
+        <div class="dish-body">
+          <h3>Butter Naan</h3>
+          <p>Tandoor se seedha, makkhan laga garam naan — har gravy dish ka saathi.</p>
+          <div class="price-row"><span class="price">₹50 <small>indicative</small></span>
+          <a class="mini-order" href="https://wa.me/918539004685?text=Namaste%2C%20mujhe%20Butter%20Naan%20order%20karna%20hai">Order</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Kyun Hum</span>
+      <h2>Swaad, daam aur seva — teeno sahi</h2>
+      <p>Hamare customers reviews mein yahi teen baatein baar-baar kehte hain.</p>
+    </div>
+    <div class="why">
+      <div class="why-card">
+        <div class="why-ico"><svg viewBox="0 0 24 24"><path d="M12 2c1 4-3.5 5.6-3.5 9a3.5 3.5 0 0 0 7 0c0-1.2-.5-2.2-1.2-3C16.6 9.6 18 11.4 18 14a6 6 0 1 1-12 0c0-5 4.6-7.4 6-12z"/></svg></div>
+        <h3>Badhiya Taste</h3>
+        <p>Taaza masale, garam tandoor aur har dish mein wohi asli Mughlai swaad jiske liye log wapas aate hain.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-1c-1.7-.3-3-1.4-3-3h2c0 .8.9 1.5 2 1.5s2-.6 2-1.4c0-.8-.6-1.2-2.2-1.6C9.9 10.9 8 10 8 8c0-1.6 1.3-2.7 3-3V4h2v1c1.7.3 3 1.4 3 3h-2c0-.8-.9-1.5-2-1.5S10 7.1 10 7.9c0 .8.7 1.1 2.2 1.5 1.9.5 3.8 1.3 3.8 3.2 0 1.6-1.3 2.8-3 3.1V17z"/></svg></div>
+        <h3>Reasonable Price</h3>
+        <p>Pet bhar khaana, jeb par halka. Parivar ke saath khaayein ya doston ke saath — daam hamesha sahi.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-9.7-9A5.4 5.4 0 0 1 12 6.3 5.4 5.4 0 0 1 21.7 12C19.5 16.3 12 21 12 21z"/></svg></div>
+        <h3>Achhi Service</h3>
+        <p>Staff ka vyavhaar aur seva customers ko khaas pasand aati hai — muskurahat ke saath garam khaana.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>Log kya kehte hain</h2>
+    </div>
+    <div class="rating-strip">
+      <span class="big">4.6</span>
+      <span><span class="stars">★★★★★</span><small>24 Google reviews par aadharit</small></span>
+    </div>
+    <div class="reviews">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Chicken roll bahut hi achha hai, swaad ekdum badhiya. Ek baar khaaya toh baar-baar mann karta hai.”</p>
+        <div class="who">Customer Review</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Price ke hisaab se khaana bahut sahi hai. Taste aur quantity dono mein paisa vasool.”</p>
+        <div class="who">Customer Review</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>“Service aur staff ka behaviour bahut achha hai. Saaf-suthri jagah, parivar ke saath baith kar khaane layak.”</p>
+        <div class="who">Customer Review</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" style="padding-top:0">
+  <div class="wrap">
+    <div class="visit">
+      <div>
+        <h2>Aaj hi aaiye, ya ghar baithe order kijiye</h2>
+        <p>Itki Road par, Lalgutwa ke paas — aaram se baith kar khaayein, ya WhatsApp par order karke garam khaana mangwayein.</p>
+        <div class="cta" style="margin-top:24px">
+          <a class="btn btn-wa" href="https://wa.me/918539004685?text=Namaste%20Tarshila%20Tandoor%20Express%2C%20mujhe%20order%20karna%20hai">WhatsApp Order</a>
+          <a class="btn btn-ghost" href="tel:+918539004685" style="border-color:#fff;color:#fff">Call: +91 85390 04685</a>
+        </div>
+      </div>
+      <div class="visit-info">
+        <div><b>Address</b>Gutuwa, Itki Road, near Lalgutwa, Ranchi, Jharkhand 835303</div>
+        <div><b>Samay</b>Roz subah 10:30 – raat 11:00</div>
+        <div><b>Phone / WhatsApp</b>+91 85390 04685</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="serif">TARSHILA TANDOOR EXPRESS</div>
+    <p>तारशिला तंदूर एक्सप्रेस • Gutuwa, Itki Road, Ranchi • +91 85390 04685</p>
+    <p class="demo-note">Ye ek demo website hai. Menu price indicative hain — final menu aur daam dukaan par confirm karein.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918539004685?text=Namaste%20Tarshila%20Tandoor%20Express%2C%20mujhe%20order%20karna%20hai" aria-label="WhatsApp par order karein">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+</body>
+</html>
