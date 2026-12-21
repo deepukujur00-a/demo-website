@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About & Contact — Lavish Beauty Salon, Kathal More, Ranchi</title>
+<meta name="description" content="Lavish Beauty Salon ki kahani — owner Mamta Singh, internationally certified makeup artist, 10+ saal experience. Kathal More Chowk, Ranchi. Booking: +91 93041 04829">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --plum:#3d0f2e; --maroon:#5c1538; --rose:#8e2a5c; --gold:#d4af37; --gold2:#f3d27a;
+    --cream:#fff8f0; --ink:#2b1220; --muted:#7a5a6b;
+  }
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+  h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+  a{text-decoration:none;color:inherit}
+  nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;
+      padding:12px 5%;background:rgba(61,15,46,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(212,175,55,.35)}
+  .logo{color:#fff;font-family:Georgia,serif;font-size:1.25rem;letter-spacing:.5px}
+  .logo span{color:var(--gold2)}
+  .logo small{display:block;font-family:'Segoe UI',sans-serif;font-size:.62rem;letter-spacing:3px;color:#e9c9d8;text-transform:uppercase}
+  .navlinks{display:flex;gap:22px;align-items:center}
+  .navlinks a{color:#f6e3ee;font-size:.95rem;font-weight:600}
+  .navlinks a.active{color:var(--gold2);border-bottom:2px solid var(--gold);padding-bottom:2px}
+  .book-btn{background:linear-gradient(135deg,#25d366,#128c4b);color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700;box-shadow:0 4px 14px rgba(37,211,102,.35)}
+  .page-hero{background:
+      radial-gradient(600px 320px at 88% -20%,rgba(212,175,55,.35),transparent 60%),
+      linear-gradient(150deg,var(--plum),var(--maroon) 60%,#7a1e4e);
+      color:#fff;text-align:center;padding:58px 5% 66px}
+  .eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:.72rem;color:var(--gold2);font-weight:700}
+  .page-hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:12px 0 10px}
+  .page-hero h1 .grad{background:linear-gradient(90deg,var(--gold2),#fff2cf,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .page-hero p{color:#f3dce9;max-width:640px;margin:0 auto}
+  section{padding:60px 5%}
+  .wrap{max-width:1150px;margin:0 auto}
+  /* Story */
+  .story{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .owner-card{border-radius:26px;padding:10px;background:linear-gradient(160deg,rgba(212,175,55,.9),rgba(142,42,92,.9));box-shadow:0 30px 60px rgba(92,21,56,.35);transform:rotate(-2deg)}
+  .owner-inner{border-radius:18px;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:#fff;text-align:center;
+      background:
+      radial-gradient(300px 220px at 50% 16%,rgba(255,224,238,.9),transparent 65%),
+      radial-gradient(440px 320px at 50% 118%,#a51c5e 0%,#6d1b4d 55%,#3d0f2e 100%)}
+  .owner-inner .crown{font-size:3rem;margin-bottom:auto;padding-top:30px}
+  .owner-inner h3{font-size:1.7rem}
+  .owner-inner p{color:#ffe3ef;font-size:.95rem}
+  .owner-inner .tag{display:inline-block;margin:12px auto 0;background:rgba(255,255,255,.16);border:1px solid rgba(212,175,55,.6);
+      padding:6px 16px;border-radius:999px;font-size:.82rem;font-weight:700;color:#ffe9b8}
+  .story-text .eyebrow{color:var(--rose)}
+  .story-text h2{font-size:clamp(1.8rem,4vw,2.5rem);color:var(--maroon);margin:10px 0 18px;line-height:1.2}
+  .story-text p{color:#4c2b3d;margin-bottom:16px}
+  .story-text p b{color:var(--maroon)}
+  .ticks{list-style:none;margin:20px 0 6px}
+  .ticks li{padding:7px 0 7px 32px;position:relative;color:#4c2b3d;font-weight:600}
+  .ticks li::before{content:"✓";position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;
+      background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3d0f2e;font-weight:800;font-size:.8rem;
+      display:flex;align-items:center;justify-content:center}
+  /* Stats */
+  .stats{background:linear-gradient(160deg,var(--plum),var(--maroon));color:#fff;padding:52px 5%}
+  .stats-grid{max-width:1050px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:26px;text-align:center}
+  .stat .num{font-family:Georgia,serif;font-size:2.7rem;color:var(--gold2);line-height:1.1}
+  .stat .lbl{color:#eccfdd;font-size:.92rem;margin-top:4px}
+  .stat .stars{color:#f5a623;letter-spacing:3px;font-size:1.1rem}
+  /* Gallery */
+  .sec-head{text-align:center;margin-bottom:38px}
+  .sec-head .eyebrow{color:var(--rose)}
+  .sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem);color:var(--maroon);margin-top:8px}
+  .sec-head p{color:var(--muted);max-width:600px;margin:10px auto 0}
+  .rule{width:74px;height:3px;background:linear-gradient(90deg,var(--gold),var(--rose));border-radius:3px;margin:16px auto 0}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .g-tile{border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(92,21,56,.18);transition:transform .2s}
+  .g-tile:hover{transform:translateY(-5px)}
+  .g-art{height:210px;display:flex;align-items:center;justify-content:center;font-size:3.6rem;color:#fff}
+  .g1{background:radial-gradient(260px 180px at 50% 20%,rgba(255,214,232,.8),transparent 65%),linear-gradient(150deg,#c2185b,#5c1538)}
+  .g2{background:radial-gradient(260px 180px at 50% 20%,rgba(255,240,200,.75),transparent 65%),linear-gradient(150deg,#8e2a5c,#3d0f2e)}
+  .g3{background:radial-gradient(260px 180px at 50% 20%,rgba(220,255,225,.7),transparent 65%),linear-gradient(150deg,#2e7d4f,#14402a)}
+  .g4{background:radial-gradient(260px 180px at 50% 20%,rgba(255,224,238,.8),transparent 65%),linear-gradient(150deg,#b03a6e,#4a1030)}
+  .g-cap{background:#fff;padding:16px 20px}
+  .g-cap h3{color:var(--maroon);font-size:1.05rem}
+  .g-cap p{color:var(--muted);font-size:.9rem}
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .c-card{background:#fff;border-radius:20px;box-shadow:0 12px 32px rgba(92,21,56,.12);padding:32px}
+  .c-card h3{color:var(--maroon);font-size:1.35rem;margin-bottom:18px}
+  .c-row{display:flex;gap:14px;padding:13px 0;border-bottom:1px dashed #eed9e4;align-items:flex-start}
+  .c-row:last-child{border-bottom:none}
+  .c-row .ic{font-size:1.35rem;flex:none}
+  .c-row b{display:block;color:var(--maroon)}
+  .c-row span{color:var(--muted)}
+  .c-row a{color:var(--rose);font-weight:700}
+  .map-card{background:linear-gradient(155deg,var(--maroon),var(--plum));color:#fff;border-radius:20px;padding:32px;
+      box-shadow:0 12px 32px rgba(92,21,56,.3);display:flex;flex-direction:column;justify-content:center;text-align:center}
+  .map-card .pin{font-size:3rem;margin-bottom:12px}
+  .map-card h3{font-size:1.4rem;margin-bottom:10px}
+  .map-card p{color:#f3dce9;margin-bottom:24px}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#3d0f2e;box-shadow:0 8px 24px rgba(212,175,55,.4)}
+  .btn-wa{background:linear-gradient(135deg,#25d366,#128c4b);color:#fff;box-shadow:0 8px 24px rgba(37,211,102,.35)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  footer{background:#240818;color:#cfa9be;text-align:center;padding:34px 5% 96px;font-size:.9rem}
+  footer .serif{color:#fff;font-size:1.15rem;margin-bottom:8px}
+  footer a{color:var(--gold2)}
+  .disclaimer{margin-top:14px;font-size:.78rem;color:#9c7489}
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;
+      background:linear-gradient(135deg,#25d366,#128c4b);display:flex;align-items:center;justify-content:center;
+      box-shadow:0 10px 28px rgba(18,140,75,.5)}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  @media(max-width:860px){
+    .story{grid-template-columns:1fr}
+    .contact{grid-template-columns:1fr}
+    .navlinks{gap:14px}
+    .navlinks a{font-size:.88rem}
+    .book-btn{padding:8px 13px}
+    .logo{font-size:1.05rem}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Lavish <span>Beauty Salon</span><small>Kathal More • Ranchi</small></a>
+  <div class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Services</a>
+    <a href="about.html" class="active">About</a>
+    <a class="book-btn" href="https://wa.me/919304104829?text=Namaste%2C%20mujhe%20Lavish%20Beauty%20Salon%20mein%20booking%20karni%20hai." target="_blank" rel="noopener">Book Now</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="eyebrow">About Us</div>
+  <h1>Hamari <span class="grad">Kahani</span></h1>
+  <p>Kathal More, Ranchi ka bharosemand beauty salon — jahan har dulhan aur har customer ko milta hai khaas wala ehsaas.</p>
+</header>
+
+<section>
+  <div class="wrap story">
+    <div class="owner-card">
+      <div class="owner-inner">
+        <div class="crown">👑</div>
+        <h3>Mamta Singh</h3>
+        <p>Owner &amp; Makeup Artist<br>Lavish Beauty Salon</p>
+        <span class="tag">Internationally Certified • 10+ Saal Experience</span>
+      </div>
+    </div>
+    <div class="story-text">
+      <div class="eyebrow">Owner Se Miliye</div>
+      <h2>Mamta Singh — jinke haathon mein hai aapka glow</h2>
+      <p><b>Lavish Beauty Salon</b> ek women-owned salon hai, jise <b>Mamta Singh</b> chalati hain — internationally certified makeup artist, jinke paas <b>10+ saal ka experience</b> hai. Unka maanna hai ki makeup ka kaam sirf chehra sajana nahi, balki har ladki ko uske khaas din par sabse zyada confident mehsoos karana hai.</p>
+      <p>Isi liye yahan sirf branded products istemal hote hain — <b>Lakmé, L'Oréal, MAC aur Kryolan</b> — aur har look customer ki pasand, outfit aur occasion ke hisaab se taiyaar kiya jata hai. Salon ke andar styling chairs, bade mirrors aur hari grass wall par "Lavish Salon &amp; Academy" ka sign aapka swagat karta hai.</p>
+      <p>86 reviews mein <b>4.8 rating</b> is baat ka saboot hai — customers yahan ke reasonable price, polite staff aur fast service ko dil se pasand karte hain.</p>
+      <ul class="ticks">
+        <li>Internationally certified makeup artist</li>
+        <li>10+ saal ka bridal &amp; beauty experience</li>
+        <li>Branded products — Lakmé, L'Oréal, MAC, Kryolan</li>
+        <li>Women-owned, polite staff, fast service</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="num">4.8</div>
+      <div class="stars">★★★★★</div>
+      <div class="lbl">Google Rating</div>
+    </div>
+    <div class="stat">
+      <div class="num">86</div>
+      <div class="lbl">Khush Customers ke Reviews</div>
+    </div>
+    <div class="stat">
+      <div class="num">10+</div>
+      <div class="lbl">Saal ka Experience</div>
+    </div>
+    <div class="stat">
+      <div class="num">10–8</div>
+      <div class="lbl">Roz Subah 10 se Raat 8 Khula</div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Salon Ki Jhalak</div>
+      <h2>Andar ka mahaul, bahar ka glow</h2>
+      <p>Dulhan ke laal-gulabi lehenga look se lekar aaramdayak styling chairs tak — har kone mein khoobsurati ka ehsaas.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="gallery">
+      <div class="g-tile">
+        <div class="g-art g1">👰</div>
+        <div class="g-cap">
+          <h3>Bridal Look</h3>
+          <p>Laal-gulabi lehenga ke saath dulhan ka shandaar makeup — hamari sabse khaas pehchan.</p>
+        </div>
+      </div>
+      <div class="g-tile">
+        <div class="g-art g2">💺</div>
+        <div class="g-cap">
+          <h3>Styling Area</h3>
+          <p>Aaramdayak styling chairs aur bade mirrors — haircut aur styling ke liye perfect jagah.</p>
+        </div>
+      </div>
+      <div class="g-tile">
+        <div class="g-art g3">🌿</div>
+        <div class="g-cap">
+          <h3>Lavish Salon &amp; Academy</h3>
+          <p>Hari grass wall par chamakta hamara sign — photo ke liye sabse pasandeeda kone.</p>
+        </div>
+      </div>
+      <div class="g-tile">
+        <div class="g-art g4">💅</div>
+        <div class="g-cap">
+          <h3>Nails &amp; Glow Corner</h3>
+          <p>Acrylic nails, manicure-pedicure aur facial — sir se paon tak poori dekhbhal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Sampark Karein</div>
+      <h2>Humse milne aaiye</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="contact">
+      <div class="c-card">
+        <h3>Lavish Beauty Salon</h3>
+        <div class="c-row">
+          <div class="ic">📍</div>
+          <div><b>Address</b><span>Sadanand Shahdeo Complex, Kathal More Chowk, Opp. Rajdhani Tiles, Ranchi, Jharkhand 835303</span></div>
+        </div>
+        <div class="c-row">
+          <div class="ic">🕙</div>
+          <div><b>Khulne ka Samay</b><span>Roz subah 10:00 – raat 8:00</span></div>
+        </div>
+        <div class="c-row">
+          <div class="ic">📞</div>
+          <div><b>Phone / WhatsApp</b><a href="tel:+919304104829">+91 93041 04829</a></div>
+        </div>
+        <div class="c-row">
+          <div class="ic">★</div>
+          <div><b>Rating</b><span>4.8 stars • 86 Google reviews</span></div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="pin">📍</div>
+        <h3>Rasta Asaan Hai</h3>
+        <p>Kathal More Chowk par, Rajdhani Tiles ke bilkul saamne — Google Maps par seedha rasta dekhein aur booking ke liye WhatsApp karein.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="https://maps.app.goo.gl/XKqzwBENksaGbfNk6" target="_blank" rel="noopener">Google Maps par Dekhein</a>
+          <a class="btn btn-wa" href="https://wa.me/919304104829?text=Namaste%2C%20mujhe%20Lavish%20Beauty%20Salon%20mein%20booking%20karni%20hai." target="_blank" rel="noopener">WhatsApp Booking</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="serif">Lavish Beauty Salon</div>
+  <div>Sadanand Shahdeo Complex, Kathal More Chowk, Ranchi — <a href="tel:+919304104829">+91 93041 04829</a></div>
+  <div style="margin-top:10px"><a href="index.html">Home</a> · <a href="menu.html">Services</a> · <a href="about.html">About</a></div>
+  <div class="disclaimer">Ye ek demo website hai. Price indicative hain, booking ke samay confirm karein.</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919304104829?text=Namaste%2C%20mujhe%20Lavish%20Beauty%20Salon%20mein%20booking%20karni%20hai." target="_blank" rel="noopener" aria-label="WhatsApp par booking karein">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7.1L4.9 28l6.2-1.5c1.5.8 3.2 1.2 4.9 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.3.8.9-3.2-.2-.3c-.9-1.4-1.4-3-1.4-4.7C7.2 10.6 11.1 6.7 16 6.7s8.8 3.9 8.8 8.7-3.9 9.3-8.8 9.3zm4.8-6.9c-.3-.1-1.6-.8-1.8-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-2.6-1.3-4.3-3.6-4.8-4.2-.1-.2 0-.3.1-.5l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.1-.2 3.9 1.1 2.3 2.6 4.1 4.7 5.4 1.8 1.1 2.5 1.2 3.4 1 .6-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+</body>
+</html>
