@@ -8,14 +8,23 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#faf6ef;color:#4a3428;line-height:1.6}
 h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:#5c2e1f;font-weight:500}
-nav{position:sticky;top:0;z-index:10;background:#faf6ef;border-bottom:1px solid #e6d9bd;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
-nav .brand{font-family:Georgia,serif;font-size:19px;letter-spacing:1px;color:#5c2e1f;text-decoration:none}
-nav .links a{color:#555;text-decoration:none;margin-left:18px;font-weight:600;font-size:15px}
-nav .links a:hover{color:#5c2e1f}
-.hero{text-align:center;padding:84px 22px 76px;border-bottom:1px solid #e6d9bd}
-.hero .rule{width:64px;height:1px;background:#c9a227;margin:0 auto 26px}
-.hero h1{font-size:clamp(38px,7vw,64px);margin:0 0 14px;letter-spacing:.5px}
-.hero .tag{font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#a07c2c;margin:0 0 30px}
+nav{position:sticky;top:0;z-index:10;background:#faf6ef;border-bottom:1px solid #e6d9bd;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:10px}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+nav .logo{width:42px;height:42px;flex:0 0 auto}
+nav .bname{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;letter-spacing:1.5px;color:#7b1e1e;line-height:1.05;white-space:nowrap}
+nav .bname small{display:block;font-size:10px;font-weight:600;letter-spacing:5px;color:#a07c2c;margin-top:3px}
+nav .links{margin-left:auto;white-space:nowrap}
+nav .links a{color:#555;text-decoration:none;margin-left:20px;font-weight:600;font-size:15px}
+nav .links a:hover{color:#7b1e1e}
+@media(max-width:560px){nav{padding:8px 12px}nav .logo{width:34px;height:34px}nav .bname{font-size:15px;letter-spacing:.5px}nav .bname small{font-size:8px;letter-spacing:3.5px}nav .links a{margin-left:12px;font-size:13px}}
+.hero{text-align:center;padding:64px 18px 64px;border-bottom:1px solid #e6d9bd}
+.hero-frame{position:relative;max-width:780px;margin:0 auto;padding:52px 30px 46px;border:1.5px solid #c9a227;background:#fffdf7}
+.hero-frame:before{content:"";position:absolute;inset:7px;border:1px solid #e0c98a;pointer-events:none}
+.hero-frame .corner{position:absolute;width:11px;height:11px;background:#faf6ef;border:1.5px solid #c9a227;transform:rotate(45deg)}
+.hero-frame .c1{top:-7px;left:-7px}.hero-frame .c2{top:-7px;right:-7px}.hero-frame .c3{bottom:-7px;left:-7px}.hero-frame .c4{bottom:-7px;right:-7px}
+.hero .rule{width:64px;height:1px;background:#c9a227;margin:0 auto 22px}
+.hero h1{font-size:clamp(36px,7vw,62px);margin:0 0 14px;letter-spacing:1px;color:#7b1e1e}
+.hero .tag{font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#a07c2c;margin:0 0 28px;line-height:1.9}
 .btn{display:inline-block;background:#5c2e1f;color:#fff;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:700}
 .wrap{max-width:920px;margin:auto;padding:64px 22px 8px}
 .wrap h2{font-size:clamp(28px,4.5vw,38px);margin:0 0 6px}
@@ -47,16 +56,16 @@ footer{border-top:1px solid #e6d9bd;color:#777;text-align:center;padding:34px 20
 </head>
 <body>
 
-<nav>
-  <a class="brand" href="index.html">Puja Mithai and Rasoi</a>
-  <span class="links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a></span>
-</nav>
+<nav><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#7b1e1e"/><circle cx="24" cy="24" r="20.5" fill="none" stroke="#c9a227" stroke-width="1.6"/><circle cx="24" cy="24" r="17.5" fill="none" stroke="#e6cf8f" stroke-width=".8"/><path d="M12 30a12 12 0 0 1 24 0z" fill="#f3dfae"/><rect x="10" y="31.5" width="28" height="2.4" rx="1.2" fill="#c9a227"/><circle cx="24" cy="16.5" r="2.2" fill="#c9a227"/><path d="M17 36.5h14" stroke="#f3dfae" stroke-width="1.6" stroke-linecap="round"/></svg><span class="bname">Puja Mithai<small>AND RASOI</small></span></a><span class="links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a></span></nav>
 
 <div class="hero">
-  <div class="rule"></div>
-  <h1>Puja Mithai and Rasoi</h1>
-  <p class="tag">Mithai &middot; Dosa &middot; Chaat &middot; Pure Veg Restaurant — Agrico, Jamshedpur</p>
-  <a class="btn" href="https://wa.me/919031200000">WhatsApp Par Order Karein</a>
+  <div class="hero-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="rule"></div>
+    <h1>Puja Mithai and Rasoi</h1>
+    <p class="tag">Mithai &middot; Dosa &middot; Chaat &middot; Pure Veg Restaurant — Agrico, Jamshedpur</p>
+    <a class="btn" href="https://wa.me/919031200000">WhatsApp Par Order Karein</a>
+  </div>
 </div>
 
 <div class="wrap" id="menu">
