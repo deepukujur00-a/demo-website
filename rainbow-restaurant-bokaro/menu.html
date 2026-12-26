@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Rainbow Restaurant, Bokaro</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',Arial,sans-serif;background:#ffffff;color:#23404a;line-height:1.65}
+.strip{height:8px;background:linear-gradient(90deg,#ef476f,#f78c6b,#ffd166,#06d6a0,#118ab2,#7b6fd6)}
+nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;border-bottom:1px solid #e3eef0}
+.logo{font-size:1.45rem;font-weight:800;color:#0e7c7b}.logo small{display:block;font-size:.65rem;letter-spacing:3px;color:#6b8a93;font-weight:600}
+nav .links a{color:#23404a;text-decoration:none;margin-left:24px;font-weight:600}nav .links a:hover{color:#0e7c7b}
+.hero{text-align:center;padding:64px 6% 54px;background:linear-gradient(180deg,#f4fbfb,#fff)}
+.hero h1{font-size:clamp(2.4rem,6vw,3.8rem);color:#0b5f5e}
+.hero p{max-width:620px;margin:14px auto;color:#4a6a73}
+.veg{display:inline-block;border:2px solid #1a9e4b;color:#1a9e4b;padding:6px 20px;border-radius:30px;font-weight:800;letter-spacing:1px}
+.btn{display:inline-block;background:#0e7c7b;color:#fff;padding:13px 32px;border-radius:30px;text-decoration:none;font-weight:700;margin:22px 6px 0}
+.btn.alt{background:#fff;color:#0e7c7b;border:2px solid #0e7c7b}
+section{padding:54px 6%;max-width:1120px;margin:auto}h2{text-align:center;font-size:2rem;color:#0b5f5e}
+.sub{text-align:center;color:#6b8a93;margin:6px 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:20px}
+.card{background:#fbfdfe;border:1px solid #e3eef0;border-top:5px solid #0e7c7b;border-radius:14px;padding:26px 20px;text-align:center}
+.card:nth-child(2){border-top-color:#ef476f}.card:nth-child(3){border-top-color:#ffd166}.card:nth-child(4){border-top-color:#118ab2}
+.card h3{color:#0b5f5e;margin-bottom:8px}.price{color:#0e7c7b;font-weight:800;margin-top:10px}
+.note{text-align:center;font-size:.85rem;color:#6b8a93;margin-top:22px;font-style:italic}
+.rating{background:#0b5f5e;color:#e6f4f4;text-align:center;padding:50px 6%}.rating .big{font-size:3.6rem;font-weight:800;color:#ffd166}.rating h2{color:#fff}
+.loc{text-align:center}footer{background:#17333b;color:#bcd6dc;text-align:center;padding:30px 6%;font-size:.88rem}footer a{color:#ffd166}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:40px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:60}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e3eef0;border-radius:14px;overflow:hidden}
+th{background:#0e7c7b;color:#fff;padding:14px;text-align:left}td{padding:13px 14px;border-bottom:1px solid #eef5f6}
+td:last-child{text-align:right;font-weight:700;color:#0e7c7b;white-space:nowrap}
+h3.cat{color:#0b5f5e;margin:34px 0 14px;font-size:1.35rem}
+@media(max-width:600px){nav{flex-direction:column;gap:8px}nav .links a{margin:0 12px}}
+</style></head><body><div class="strip"></div><nav><div class="logo">Rainbow Restaurant<small>Pure Vegetarian</small></div><div class="links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="index.html#location">Location</a></div></nav>
+<header class="hero" style="padding:46px 6%"><span class="veg">100% Pure Vegetarian</span><h1 style="font-size:2.5rem">Menu</h1><p>North Indian &middot; South Indian &middot; Chinese</p></header>
+<section><h2>Menu</h2><p class="sub">Family pack aur bulk order ke liye WhatsApp karein</p>
+<h3 class="cat">North Indian</h3><table><tr><th>Item</th><th>Detail</th><th>Price *</th></tr><tr><td>Dal Makhani</td><td>half / full</td><td>₹180 / ₹260</td></tr><tr><td>Paneer Butter Masala</td><td>half / full</td><td>₹210 / ₹310</td></tr><tr><td>Mix Veg / Seasonal Sabzi</td><td>half / full</td><td>₹160 / ₹230</td></tr><tr><td>Butter Naan / Tandoori Roti</td><td>per pc</td><td>₹50 / ₹25</td></tr><tr><td>Veg Biryani + Raita</td><td>plate</td><td>₹190</td></tr><tr><td>Special Veg Thali</td><td>dal, 2 sabzi, roti, chawal, sweet</td><td>₹240</td></tr></table>
+<h3 class="cat">South Indian &amp; Chinese</h3><table><tr><th>Item</th><th>Detail</th><th>Price *</th></tr><tr><td>Masala Dosa</td><td>sambhar + chutney</td><td>₹120</td></tr><tr><td>Idli Sambhar (4 pc)</td><td>plate</td><td>₹90</td></tr><tr><td>Veg Hakka Noodles</td><td>plate</td><td>₹150</td></tr><tr><td>Veg Manchurian + Fried Rice</td><td>combo</td><td>₹210</td></tr><tr><td>Chilli Paneer</td><td>plate</td><td>₹230</td></tr></table>
+<p class="note">* Indicative prices — confirm at restaurant.</p>
+<div style="text-align:center"><a class="btn" href="https://wa.me/917563853398?text=Namaste%2C%20mujhe%20Rainbow%20Restaurant%20mein%20table%20/%20khana%20order%20karna%20hai." target="_blank">WhatsApp par Order Karein</a></div></section>
+<div class="rating"><h2>Customer Rating</h2><div class="big">★ 3.8</div><p>1,527 reviews</p></div>
+<section class="loc" id="location"><h2>Location</h2><p class="sub">B-23, City Centre, Sector 4, Bokaro</p><p>Phone: <a href="tel:+917563853398">+91 75638 53398</a></p></section>
+<div class="strip"></div><footer><p>Rainbow Restaurant (Pure Vegetarian) &middot; City Centre, Sector 4, Bokaro &middot; <a href="tel:+917563853398">Call karein</a></p><p style="margin-top:8px">Demo website — final website mein aapki asli photos aur details aayengi.</p></footer><a class="wa" href="https://wa.me/917563853398?text=Namaste%2C%20mujhe%20Rainbow%20Restaurant%20mein%20table%20/%20khana%20order%20karna%20hai." target="_blank">WhatsApp</a></body></html>

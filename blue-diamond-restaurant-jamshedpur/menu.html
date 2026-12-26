@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Blue Diamond Restaurant</title><meta name="description" content="Menu | Blue Diamond Restaurant — demo website">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fd;color:#10233f;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:#071d4d;color:#fff;box-shadow:0 4px 20px rgba(7,29,77,.25)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1120px;margin:auto;gap:16px}
+.logo{font-weight:900;letter-spacing:1px;font-size:20px}.logo span{color:#9fc2ff}.logo small{display:block;font-weight:400;font-size:11px;letter-spacing:3px;color:#c7d8f5}
+.links{display:flex;gap:24px;font-weight:700}.links a.active,.links a:hover{color:#9fc2ff}
+.hero{background:linear-gradient(120deg,#071d4d 0%,#0b3b9e 58%,#2f6fe4 100%);color:#fff;padding:76px 0;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:280px;height:280px;border:2px solid rgba(255,255,255,.25);transform:rotate(45deg);right:-90px;top:-90px}
+.hero:after{width:180px;height:180px;right:90px;top:auto;bottom:-110px}
+.diamond{width:54px;height:54px;background:linear-gradient(135deg,#fff,#9fc2ff);clip-path:polygon(50% 0,100% 38%,50% 100%,0 38%);margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 16px}h2{font-size:clamp(28px,4vw,40px);margin:0 0 12px;color:#071d4d}
+.lead{font-size:18px;color:#dbe8ff;max-width:680px;position:relative;z-index:1}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;position:relative;z-index:1}
+.btn{background:#fff;color:#071d4d;padding:13px 24px;border-radius:6px;font-weight:800}.btn.blue{background:#0b3b9e;color:#fff}.btn.ghost{background:transparent;color:#fff;border:2px solid #9fc2ff}
+section{padding:62px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px}
+.card{background:#fff;border-top:5px solid #0b3b9e;padding:26px;box-shadow:0 10px 30px rgba(11,59,158,.10);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%)}
+.card p{color:#4a5d7a}.rating{background:#071d4d;color:#fff;text-align:center}.big{font-size:74px;font-weight:900;line-height:1}.stars{color:#ffd54d;letter-spacing:6px;font-size:24px}
+.menurow{display:flex;justify-content:space-between;gap:18px;background:#fff;padding:16px 18px;margin:10px 0;border-left:5px solid #2f6fe4;box-shadow:0 6px 18px rgba(11,59,158,.08)}
+.price{color:#0b3b9e;font-weight:900;white-space:nowrap}.note{font-size:13px;color:#63748f}
+footer{background:#e7eefb;padding:38px 0 90px}.foot{display:grid;grid-template-columns:1fr 1fr;gap:28px}.small{font-size:13px;color:#63748f}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25d366;color:#062b16;padding:14px 18px;border-radius:999px;font-weight:800;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+@media(max-width:680px){.nav{flex-direction:column;align-items:flex-start}.foot{grid-template-columns:1fr}}
+</style></head><body><nav><div class="nav"><a class="logo" href="index.html">BLUE <span>DIAMOND</span><small>Restaurant · Sakchi</small></a><div class="links"><a class="" href="index.html">Home</a><a class="active" href="menu.html">Menu</a></div></div></nav><section><div class="wrap"><h1 style="color:#071d4d;font-size:clamp(34px,5vw,52px)">Menu</h1><p>North Indian, biryani, noodles aur South Indian — har mood ke liye kuch.</p><div class="menurow"><div><strong>Paneer Butter Masala</strong><br><span style="color:#4a5d7a">Creamy gravy, soft paneer</span></div><div class="price">₹270*</div></div><div class="menurow"><div><strong>Dal Tadka + Jeera Rice</strong><br><span style="color:#4a5d7a">Ghee tadka dal ke saath</span></div><div class="price">₹240*</div></div><div class="menurow"><div><strong>Chicken Biryani</strong><br><span style="color:#4a5d7a">Dum-style, raita ke saath</span></div><div class="price">₹300*</div></div><div class="menurow"><div><strong>Veg Hakka Noodles</strong><br><span style="color:#4a5d7a">Wok-tossed sabziyan</span></div><div class="price">₹190*</div></div><div class="menurow"><div><strong>Tandoori Chicken (Half)</strong><br><span style="color:#4a5d7a">Masaledar, smoky swaad</span></div><div class="price">₹320*</div></div><div class="menurow"><div><strong>Butter Naan</strong><br><span style="color:#4a5d7a">Tandoor se garam</span></div><div class="price">₹55*</div></div><div class="menurow"><div><strong>Masala Dosa</strong><br><span style="color:#4a5d7a">Crispy dosa, sambar-chutney</span></div><div class="price">₹150*</div></div><div class="menurow"><div><strong>Cold Drink / Fresh Lime</strong><br><span style="color:#4a5d7a">Khane ke saath thanda saath</span></div><div class="price">₹60*</div></div>
+<p class="note">*Indicative prices — confirm at shop. Asli menu final website mein restaurant ki list se update hoga.</p>
+<div class="btns"><a class="btn blue" href="https://wa.me/918235043861?text=Namaste%20Blue%20Diamond%20Restaurant%2C%20mujhe%20khana%20order%20karna%20hai.">WhatsApp par Order</a><a class="btn blue" href="index.html">Home</a></div></div></section>
+<footer><div class="wrap foot"><div><strong>Blue Diamond Restaurant</strong><p>12 New Kalimati Road, Block 8, Sakchi, Jamshedpur</p><p>Call: +91 82350 43861</p></div>
+<div><p>Demo website — final website mein aapki asli photos aur details aayengi.</p><p class="small">*Indicative prices — confirm at shop. Prices and availability may change.</p></div></div></footer><a class="wa" href="https://wa.me/918235043861?text=Namaste%20Blue%20Diamond%20Restaurant%2C%20mujhe%20khana%20order%20karna%20hai." target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp par order karein</a></body></html>
