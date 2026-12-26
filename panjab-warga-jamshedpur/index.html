@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panjab Warga — Restro Bar, Kadma, Jamshedpur</title>
+<meta name="description" content="Panjab Warga, New Rani Kudar, Kadma, Jamshedpur — North Indian, Mughlai, Chinese, kebab aur tandoor. Roz 11 AM–11 PM.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#123c2b;--deep:#0b2a1e;--mustard:#e7a928;--cream:#fff6df;--paper:#fffaf0;--red:#b43a24;--ink:#211a12;--muted:#6f6252}
+html{scroll-behavior:smooth}body{font-family:Verdana,Geneva,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--mustard);color:#251a05;text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,42,30,.97);color:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px clamp(18px,5vw,64px);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border:2px solid var(--mustard);border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--mustard);transform:rotate(-6deg)}
+.brand strong{display:block;font-family:Georgia,serif;font-size:1.28rem;letter-spacing:.03em}.brand small{display:block;color:#d8c9a6;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase}
+.links{display:flex;align-items:center;gap:22px;font-size:.9rem;font-weight:700}.links a{padding:7px 0;border-bottom:2px solid transparent}.links a:hover,.links a.active{color:var(--mustard);border-color:var(--mustard)}
+.call{background:var(--mustard);color:#241806!important;padding:10px 16px!important;border-radius:999px;border:0!important}
+.hero{background:radial-gradient(circle at 82% 18%,rgba(231,169,40,.34),transparent 28%),linear-gradient(135deg,var(--deep),var(--green) 58%,#1d5a3d);color:var(--cream);overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;padding:clamp(54px,8vw,96px) clamp(20px,5vw,64px) 70px;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.eyebrow{color:var(--mustard);font-size:.78rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.2rem,8vw,6.8rem);line-height:.9;letter-spacing:-.035em;text-transform:uppercase}
+h1 span{display:block;color:var(--mustard);font-style:italic;text-transform:none;letter-spacing:-.02em}
+.hero p{max-width:620px;color:#f2e7cb;font-size:1.05rem;margin:24px 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:700}.btn-gold{background:var(--mustard);color:#241806}.btn-line{border:1px solid rgba(255,246,223,.65);color:var(--cream)}
+.ticket{background:var(--cream);color:var(--ink);border-radius:8px;padding:28px;transform:rotate(2deg);box-shadow:22px 24px 0 rgba(0,0,0,.2);position:relative}
+.ticket:before,.ticket:after{content:"";position:absolute;width:28px;height:28px;background:#174b35;border-radius:50%;top:50%}.ticket:before{left:-15px}.ticket:after{right:-15px}
+.ticket h2{font-family:Georgia,serif;font-size:1.7rem;color:var(--green);margin-bottom:16px}.ticket li{list-style:none;display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px dashed #cbbd9d}.ticket li:last-child{border:0}.ticket b{color:var(--red)}
+.stats{max-width:1180px;margin:-34px auto 0;padding:0 clamp(20px,5vw,64px);position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:#fff;border:1px solid #eadfc8;border-top:5px solid var(--mustard);padding:20px;box-shadow:0 14px 32px rgba(62,42,12,.1)}.stat strong{display:block;font-family:Georgia,serif;font-size:1.65rem;color:var(--green)}.stat span{font-size:.82rem;color:var(--muted)}
+section{max-width:1180px;margin:auto;padding:78px clamp(20px,5vw,64px)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:34px}.section-head h2{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1;color:var(--green)}.section-head p{max-width:430px;color:var(--muted)}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dish{background:#fff;border:1px solid #eadfc8;padding:26px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.dish:before{content:"";position:absolute;inset:0 0 auto;height:7px;background:repeating-linear-gradient(90deg,var(--red) 0 18px,var(--mustard) 18px 36px,var(--green) 36px 54px)}
+.dish small{color:var(--red);font-weight:700;letter-spacing:.16em;text-transform:uppercase}.dish h3{font-family:Georgia,serif;font-size:1.55rem;color:var(--green);margin:10px 0}.dish p{color:var(--muted);font-size:.92rem}.price{font-family:Georgia,serif;font-size:1.45rem;font-weight:700;color:var(--red);margin-top:20px}
+.cuisines{background:var(--green);color:var(--cream);max-width:none}.cuisines .inner{max-width:1180px;margin:auto}.cuisines h2{color:var(--cream)}.cuisines .section-head p{color:#d8c9a6}
+.cuisine-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cuisine{border:1px solid rgba(255,246,223,.28);padding:24px;min-height:170px}.cuisine b{font-family:Georgia,serif;font-size:1.45rem;color:var(--mustard);display:block;margin-bottom:10px}.cuisine p{color:#eadfc8;font-size:.92rem}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}.visit h2{font-family:Georgia,serif;font-size:clamp(2.2rem,5vw,3.6rem);color:var(--green);line-height:1.05;margin-bottom:18px}.visit p{color:var(--muted);margin-bottom:14px}
+.info{background:#fff;border-left:7px solid var(--mustard);padding:28px;box-shadow:0 16px 36px rgba(62,42,12,.1)}.info div{padding:13px 0;border-bottom:1px solid #eee2cb}.info div:last-child{border:0}.info small{display:block;color:var(--red);font-weight:700;letter-spacing:.14em;text-transform:uppercase}.info strong{font-size:1.03rem}
+.note{font-size:.82rem;color:var(--muted);margin-top:18px}
+footer{background:var(--deep);color:#d8c9a6;text-align:center;padding:34px 20px 96px}.footer-brand{font-family:Georgia,serif;color:var(--cream);font-size:1.5rem;margin-bottom:8px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#1faa55;color:#fff;font-weight:700;padding:14px 20px;border-radius:999px;box-shadow:0 14px 32px rgba(0,0,0,.28)}
+@media(max-width:850px){.hero-inner,.visit{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.dishes{grid-template-columns:1fr}.cuisine-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:14px}.brand small{display:none}.links{gap:14px}.call{display:none}}
+@media(max-width:520px){nav{padding:12px 16px}.brand strong{font-size:1.05rem}.mark{width:40px;height:40px}.links{font-size:.82rem}.stats,.cuisine-grid{grid-template-columns:1fr}.ticket{transform:none}.hero-inner{padding-top:48px}}
+</style>
+</head>
+<body>
+<div class="topbar">Kadma, Jamshedpur · Roz 11 AM–11 PM · Dine-in aur online order</div>
+<nav>
+  <a class="brand" href="index.html"><span class="mark">P</span><span><strong>Panjab Warga</strong><small>Family Restro Bar</small></span></a>
+  <div class="links"><a class="active" href="index.html">Home</a><a href="menu.html">Menu</a><a class="call" href="tel:+917368083339">Call Karein</a></div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Swaad bilkul Punjab warga</div>
+      <h1>Panjab <span>Warga</span></h1>
+      <p>New Rani Kudar, Kadma mein North Indian, Mughlai, Chinese, kebab aur tandoor ka bharpur swaad — family dinner, doston ki mehfil aur online order ke liye.</p>
+      <div class="actions"><a class="btn btn-gold" href="menu.html">Menu Dekhein</a><a class="btn btn-line" href="https://wa.me/917368083339?text=Namaste%2C%20mujhe%20Panjab%20Warga%20mein%20table%20book%20karni%20hai." target="_blank" rel="noopener">WhatsApp Par Book Karein</a></div>
+    </div>
+    <aside class="ticket" aria-label="Restaurant ki jankari">
+      <h2>Aaj ki mehfil</h2>
+      <ul>
+        <li><span>Timing</span><b>11 AM–11 PM</b></li>
+        <li><span>Do logon ka kharcha</span><b>₹750 approx.</b></li>
+        <li><span>Rating</span><b>★ 4.2</b></li>
+        <li><span>Reviews</span><b>1,213</b></li>
+        <li><span>Order</span><b>Zomato / Swiggy</b></li>
+      </ul>
+    </aside>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><strong>★ 4.2</strong><span>Customer rating</span></div>
+  <div class="stat"><strong>1,213</strong><span>Reviews</span></div>
+  <div class="stat"><strong>11–11</strong><span>Roz khula</span></div>
+  <div class="stat"><strong>₹750</strong><span>Do logon ke liye approx.</span></div>
+</div>
+
+<section>
+  <div class="section-head"><h2>Plate mein<br>khaas kya hai?</h2><p>Listing mein mile kuch pasandeeda item aur unke daam. Poora menu dekhne ke liye Menu page kholein.</p></div>
+  <div class="dishes">
+    <article class="dish"><div><small>House special</small><h3>Panjab Warga Special Meat</h3><p>Restaurant ke naam wala khaas main course.</p></div><div class="price">₹510</div></article>
+    <article class="dish"><div><small>Tandoor starter</small><h3>Murg Malai Tikka</h3><p>Cream marinade ke saath naram, smoky chicken tikka.</p></div><div class="price">₹310</div></article>
+    <article class="dish"><div><small>Main course</small><h3>Paneer Tikka Butter Masala</h3><p>Rich gravy mein paneer tikka — naan ke saath best.</p></div><div class="price">₹330</div></article>
+    <article class="dish"><div><small>Chinese</small><h3>Garlic Bell Pepper Chicken</h3><p>Garlic aur bell pepper ke saath tez Chinese swaad.</p></div><div class="price">₹320</div></article>
+    <article class="dish"><div><small>Punjabi classic</small><h3>Dal Makhani</h3><p>Dheere paki kaali dal, makhan wali gravy ke saath.</p></div><div class="price">₹225</div></article>
+    <article class="dish"><div><small>Thanda saath</small><h3>Panjabi Lassi</h3><p>Masaledar khane ke baad thandi, ghani lassi.</p></div><div class="price">₹150</div></article>
+  </div>
+  <p class="note">* Daam online listing se liye gaye hain; restaurant mein final daam confirm kar lein.</p>
+</section>
+
+<section class="cuisines">
+  <div class="inner">
+    <div class="section-head"><h2>Ek table,<br>kai swaad</h2><p>Har mood ke liye kuch na kuch — Punjabi gravy se lekar Chinese starter aur tandoori roti tak.</p></div>
+    <div class="cuisine-grid">
+      <div class="cuisine"><b>North Indian</b><p>Dal makhani, paneer, dum aloo aur bharpur main course.</p></div>
+      <div class="cuisine"><b>Mughlai &amp; Kebab</b><p>Tikka, tandoori item aur meat specialities.</p></div>
+      <div class="cuisine"><b>Chinese</b><p>Noodles, chilli item, soups aur crispy starters.</p></div>
+      <div class="cuisine"><b>Tandoor</b><p>Amritsari naan, kulcha, roti aur garam breads.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit">
+  <div>
+    <h2>Kadma mein<br>milte hain.</h2>
+    <p>Family ke saath dinner ho ya doston ke saath lambi baithak, table ke liye call ya WhatsApp kar dein. Ghar baithe order karna ho toh Zomato aur Swiggy par bhi uplabdh hai.</p>
+    <div class="actions"><a class="btn btn-gold" href="tel:+917368083339">+91 73680 83339</a><a class="btn" style="border:1px solid #123c2b;color:#123c2b" href="https://www.google.com/maps/search/?api=1&amp;query=Panjab+Warga+New+Rani+Kudar+Kadma+Jamshedpur" target="_blank" rel="noopener">Directions Dekhein</a></div>
+  </div>
+  <div class="info">
+    <div><small>Address</small><strong>Balbir Tower, T3 Gym ke bagal mein, Hind Club Durga Puja Maidan ke paas, New Rani Kudar, Kadma, Jamshedpur — 831005</strong></div>
+    <div><small>Timing</small><strong>Roz subah 11:00 – raat 11:00</strong></div>
+    <div><small>Phone / WhatsApp</small><strong>+91 73680 83339</strong></div>
+    <div><small>Rating</small><strong>★ 4.2 · 1,213 reviews</strong></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">Panjab Warga</div>
+  <p>Family Restro Bar · Kadma, Jamshedpur</p>
+  <p style="margin-top:14px;font-size:.8rem">Ye ek demo website hai. Menu aur daam restaurant se confirm karein.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/917368083339?text=Namaste%2C%20mujhe%20Panjab%20Warga%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" rel="noopener">WhatsApp Karein</a>
+</body>
+</html>
