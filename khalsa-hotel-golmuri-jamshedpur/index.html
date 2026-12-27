@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khalsa Hotel — Golmuri, Jamshedpur | Punjabi, North Indian, Chinese & South Indian</title>
+<meta name="description" content="Khalsa Hotel, Masjid Road, Golmuri, Jamshedpur. Punjabi, North Indian, Chinese and South Indian family restaurant. Rated 4.0 with 2,062 reviews.">
+<style>
+:root{--wine:#5b1f24;--wine2:#7a2b31;--cream:#fdf6ec;--paper:#fffdf8;--brass:#c08a2d;--ink:#2b2118;--muted:#7a6a5c;--line:#ecdcc4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink)}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--wine);color:#f3e2c7;text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;font-family:Arial,sans-serif}
+nav{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px solid var(--brass);display:flex;align-items:center;justify-content:space-between;padding:12px 5vw;box-shadow:0 2px 14px rgba(91,31,36,.08)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:50%;background:var(--wine);color:#f3e2c7;display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid var(--brass)}
+.brand b{font-size:22px;color:var(--wine);letter-spacing:.02em;display:block;line-height:1}
+.brand span{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--brass);font-family:Arial,sans-serif}
+.links{display:flex;align-items:center;gap:26px;font-family:Arial,sans-serif;font-size:15px}
+.links a{color:var(--ink);padding:6px 2px}
+.links a.active{color:var(--wine);border-bottom:2px solid var(--brass);font-weight:bold}
+.wa-btn{background:#1faa55;color:#fff!important;padding:10px 18px;border-radius:999px;font-weight:bold}
+.hero{padding:56px 5vw 44px;text-align:center;background:radial-gradient(circle at 50% 0,#f7e8cf 0,var(--cream) 62%)}
+.frame{max-width:860px;margin:0 auto;border:2px solid var(--brass);outline:6px double var(--line);outline-offset:-14px;border-radius:180px 180px 18px 18px;padding:52px 28px 40px;background:var(--paper)}
+.kicker{font-family:Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:12px;color:var(--brass)}
+h1{font-size:clamp(38px,7vw,64px);color:var(--wine);margin:12px 0 6px;line-height:1.05}
+.tag{font-style:italic;color:var(--muted);font-size:18px}
+.stars{margin:18px 0 4px;color:var(--brass);font-size:20px;letter-spacing:3px}
+.rating{font-family:Arial,sans-serif;font-size:14px;color:var(--muted)}
+.hero-cta{margin-top:26px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.btn{background:var(--wine);color:#fdf6ec;padding:14px 28px;border-radius:999px;font-weight:bold}
+.btn.ghost{background:transparent;color:var(--wine);border:2px solid var(--wine)}
+.strip{display:flex;justify-content:center;gap:0;flex-wrap:wrap;max-width:980px;margin:8px auto 0;padding:0 5vw}
+.strip div{flex:1 1 200px;text-align:center;padding:20px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip b{display:block;font-size:24px;color:var(--wine)}
+.strip span{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+section{max-width:1080px;margin:0 auto;padding:52px 5vw 8px}
+h2{font-size:32px;color:var(--wine);text-align:center}
+.sub{text-align:center;color:var(--muted);font-style:italic;margin:8px 0 30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--brass);border-radius:14px;padding:26px 22px}
+.card h3{color:var(--wine);font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);line-height:1.55;font-size:15px}
+.card .price{margin-top:14px;font-family:Arial,sans-serif;font-weight:bold;color:var(--wine2)}
+.menu-list{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 30px}
+.row{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:none}
+.row .name{font-size:17px}
+.row .desc{display:block;font-size:13px;color:var(--muted);font-style:italic;margin-top:2px}
+.dots{flex:1;border-bottom:2px dotted #d9c39a;transform:translateY(-4px)}
+.row .amt{font-family:Arial,sans-serif;font-weight:bold;color:var(--wine)}
+.note{font-family:Arial,sans-serif;font-size:12.5px;color:var(--muted);text-align:center;margin:16px 0 0}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding-bottom:56px}
+.visit .card{text-align:center}
+.big-rating{font-size:56px;color:var(--wine);line-height:1}
+footer{background:var(--wine);color:#e9d5b5;text-align:center;padding:34px 5vw 96px;font-family:Arial,sans-serif;font-size:13.5px;line-height:1.7}
+footer b{color:#fff;font-family:Georgia,serif;font-size:19px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#1faa55;color:#fff;font-family:Arial,sans-serif;font-weight:bold;padding:15px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(max-width:640px){.links{gap:14px;font-size:14px}.brand b{font-size:18px}.frame{border-radius:120px 120px 16px 16px;padding:40px 18px 32px}}
+</style>
+</head>
+<body>
+<div class="topbar">Punjabi &bull; North Indian &bull; Chinese &bull; South Indian</div>
+<nav>
+  <a class="brand" href="index.html"><span class="logo">K</span><span><b>Khalsa Hotel</b><span>Golmuri &middot; Jamshedpur</span></span></a>
+  <div class="links">
+    <a href="index.html" class="active">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a class="wa-btn" href="https://wa.me/919334624487?text=Namaste%2C%20mujhe%20Khalsa%20Hotel%20mein%20table%20book%20karni%20hai.">WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="frame">
+    <div class="kicker">Taste of Punjab in Golmuri</div>
+    <h1>Khalsa Hotel</h1>
+    <p class="tag">Family restaurant serving Punjabi, North Indian, Chinese &amp; South Indian favourites</p>
+    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+    <p class="rating"><b>4.0</b> rated &middot; 2,062 reviews &middot; &#8377;300&ndash;350 for two</p>
+    <div class="hero-cta">
+      <a class="btn" href="menu.html">See Full Menu</a>
+      <a class="btn ghost" href="https://wa.me/919334624487?text=Namaste%2C%20mujhe%20khana%20order%20karna%20hai.">Order on WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div><b>4.0 &#9733;</b><span>2,062 Reviews</span></div>
+  <div><b>8:30 AM</b><span>Open Every Day</span></div>
+  <div><b>&#8377;300&ndash;350</b><span>Meal for Two</span></div>
+  <div><b>4 Cuisines</b><span>One Family Table</span></div>
+</div>
+
+<section>
+  <h2>House Specialities</h2>
+  <p class="sub">The dishes Golmuri keeps coming back for</p>
+  <div class="cards">
+    <div class="card"><h3>Khalsa Special Chicken</h3><p>Our signature boneless chicken preparation, rich and full of Punjabi spice.</p><p class="price">&#8377;540</p></div>
+    <div class="card"><h3>Chicken Tandoori</h3><p>Smoky tandoor-roasted chicken, served hot with onion and lemon.</p><p class="price">&#8377;280</p></div>
+    <div class="card"><h3>Paneer Tikka Butter Masala</h3><p>Charred paneer tikka folded into a creamy tomato-butter gravy.</p><p class="price">&#8377;280</p></div>
+    <div class="card"><h3>Mutton Biryani</h3><p>Fragrant layered rice with tender mutton, a complete meal on its own.</p><p class="price">&#8377;300</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>From the Menu</h2>
+  <p class="sub">A taste of the full menu &mdash; see the Menu page for everything</p>
+  <div class="menu-list">
+    <div class="row"><span class="name">Butter Chicken<span class="desc">House favourite, best with garlic naan</span></span><span class="dots"></span><span class="amt">&#8377;320*</span></div>
+    <div class="row"><span class="name">Paneer Tikka Butter Masala<span class="desc">6 pieces</span></span><span class="dots"></span><span class="amt">&#8377;280</span></div>
+    <div class="row"><span class="name">Dal Tadka<span class="desc">Ghee-tempered yellow dal</span></span><span class="dots"></span><span class="amt">&#8377;170*</span></div>
+    <div class="row"><span class="name">Paneer Hakka Chowmein<span class="desc">Wok-tossed noodles</span></span><span class="dots"></span><span class="amt">&#8377;170</span></div>
+    <div class="row"><span class="name">Paneer Sada Dosa<span class="desc">Crisp dosa with sambar &amp; chutney</span></span><span class="dots"></span><span class="amt">&#8377;145</span></div>
+    <div class="row"><span class="name">Lehsuni Naan<span class="desc">Garlic naan from the tandoor</span></span><span class="dots"></span><span class="amt">&#8377;70</span></div>
+  </div>
+  <p class="note">* Indicative price &mdash; please confirm at the restaurant. Other prices are from our online listing.</p>
+</section>
+
+<section>
+  <h2>Visit Us</h2>
+  <p class="sub">Family seating, takeaway and home delivery</p>
+  <div class="visit">
+    <div class="card"><h3>Location</h3><p>Masjid Road, near State Bank of India,<br>Hindu Basti, Golmuri,<br>Jamshedpur &ndash; 831003</p></div>
+    <div class="card"><h3>Timings</h3><p>Open all 7 days<br><b>8:30 AM &ndash; 10:45 PM</b><br><br>Call / WhatsApp<br><b>+91 93346 24487</b></p></div>
+    <div class="card"><div class="big-rating">4.0</div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p>2,062 reviews<br>Thank you, Jamshedpur</p></div>
+  </div>
+</section>
+
+<footer>
+  <b>Khalsa Hotel</b><br>
+  Masjid Road, Golmuri, Jamshedpur &ndash; 831003 &middot; +91 93346 24487<br>
+  Demo website &mdash; details shown are for preview; please confirm prices and timings with the restaurant.
+</footer>
+<a class="float-wa" href="https://wa.me/919334624487?text=Namaste%2C%20mujhe%20khana%20order%20karna%20hai.">WhatsApp Order</a>
+</body>
+</html>
