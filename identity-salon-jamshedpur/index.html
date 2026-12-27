@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identity Salon — Sakchi, Jamshedpur | Hair, Skin & Bridal Makeup</title>
+<meta name="description" content="Identity Salon, Moonka Complex, New Kalimati Road, Sakchi, Jamshedpur. Unisex salon for hair styling, hair spa, facial, bridal makeup and home services. Open daily 10 AM – 9 PM.">
+<style>
+:root{--ink:#241a17;--paper:#faf5ef;--copper:#b06a3b;--copper2:#8a4f27;--sand:#efe3d3;--line:#e0cdb2;--wa:#1faa55}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:50;background:var(--ink);color:#f5ead9;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;flex-wrap:wrap;gap:8px}
+.brand{display:flex;align-items:center;gap:12px}
+.mono{width:42px;height:42px;border:2px solid var(--copper);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#e8b07d;font-style:italic}
+.brand b{font-size:20px;letter-spacing:3px;text-transform:uppercase}
+.brand small{display:block;font-size:11px;letter-spacing:2px;color:#cdb894;text-transform:uppercase}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:15px;letter-spacing:1px;text-transform:uppercase}
+.navlinks a:hover{color:#e8b07d}
+.bookbtn{background:var(--wa);color:#fff;padding:8px 16px;border-radius:30px;text-transform:none;letter-spacing:0;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+.hero{max-width:1080px;margin:0 auto;padding:56px 20px 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.kicker{letter-spacing:4px;text-transform:uppercase;color:var(--copper2);font-size:13px;font-family:Arial,sans-serif}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.1;margin:12px 0}
+h1 em{color:var(--copper);font-style:italic}
+.hero p{font-size:18px;color:#55463c;max-width:540px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;font-family:Arial,sans-serif;font-size:13px}
+.chips span{border:1px solid var(--line);background:#fff;padding:6px 14px;border-radius:30px}
+.frame{border:1px solid var(--copper);outline:6px double var(--line);outline-offset:8px;background:linear-gradient(160deg,#2c201b,#4a3125);color:#f5ead9;padding:38px 30px;text-align:center}
+.frame .big{font-size:56px;color:#e8b07d}
+.frame h2{letter-spacing:3px;text-transform:uppercase;font-size:20px;margin:8px 0}
+.frame p{color:#d8c4a5;font-size:15px}
+section{max-width:1080px;margin:0 auto;padding:34px 20px}
+h2.sec{font-size:32px;margin-bottom:6px}
+h2.sec em{color:var(--copper)}
+.sub{color:#6b584a;margin-bottom:24px;font-family:Arial,sans-serif;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--copper);padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:#5d4c40;font-size:15px}
+.card .price{margin-top:14px;font-size:20px;color:var(--copper2)}
+.price small{font-size:13px;color:#8a7663}
+.menu{background:#fff;border:1px solid var(--line);padding:10px 26px}
+.row{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px dotted var(--line)}
+.row:last-child{border-bottom:none}
+.row .dots{flex:1;border-bottom:2px dotted #cbb48f;transform:translateY(-4px)}
+.row b{font-size:17px}
+.row .amt{color:var(--copper2);font-size:17px;white-space:nowrap}
+.note{font-family:Arial,sans-serif;font-size:13px;color:#8a7663;margin-top:12px}
+.booking{background:var(--ink);color:#f5ead9;padding:44px 20px}
+.booking .inner{max-width:860px;margin:0 auto}
+.booking h2{font-size:32px}
+.booking h2 em{color:#e8b07d}
+.booking p{color:#d8c4a5;margin:8px 0 24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){form{grid-template-columns:1fr}}
+label{font-family:Arial,sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#cdb894;display:block;margin-bottom:6px}
+input,select{width:100%;padding:13px;border:1px solid #5a4636;background:#33261f;color:#fff;border-radius:6px;font-size:16px}
+.wabtn{grid-column:1/-1;background:var(--wa);color:#fff;border:none;padding:16px;font-size:17px;font-weight:bold;border-radius:8px;cursor:pointer;font-family:Arial,sans-serif}
+.direct{display:inline-block;margin-top:16px;border:1px solid #e8b07d;color:#e8b07d;padding:11px 22px;border-radius:30px;font-family:Arial,sans-serif;font-size:15px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+.box{background:var(--sand);padding:28px;border:1px solid var(--line)}
+.box h3{margin-bottom:10px;font-size:20px}
+.rating{text-align:center;padding:20px}
+.rating .star{font-size:54px;color:var(--copper)}
+.rating b{font-size:22px}
+footer{background:#180f0c;color:#a98f73;text-align:center;padding:30px 20px;font-family:Arial,sans-serif;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;background:var(--wa);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:60}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html"><span class="mono">I</span><span><b>Identity</b><small>Salon · Sakchi</small></span></a>
+  <div class="navlinks">
+    <a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a>
+    <a class="bookbtn" href="#booking">Book on WhatsApp</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div>
+    <div class="kicker">Unisex Salon · Sakchi, Jamshedpur</div>
+    <h1>Your look,<br><em>your identity.</em></h1>
+    <p>Hair styling, hair spa, skin care and bridal makeup — under one roof at Moonka Complex, New Kalimati Road. Home services available for bridal and party makeup.</p>
+    <div class="chips"><span>★ 4.9 rated</span><span>Open daily 10 AM – 9 PM</span><span>Home service available</span><span>Bridal specialist</span></div>
+  </div>
+  <div class="frame">
+    <div class="big">★ 4.9</div>
+    <h2>Loved in Sakchi</h2>
+    <p>422+ reviews from happy customers across Jamshedpur — hygienic salon, experienced team, honest prices.</p>
+  </div>
+</div>
+
+<section>
+  <h2 class="sec">Signature <em>Services</em></h2>
+  <p class="sub">Hair, skin, nails and makeup for him and her — kids haircuts too.</p>
+  <div class="cards">
+    <div class="card"><h3>Hair Styling &amp; Cut</h3><p>Precision cuts, creative styling, colour, rebonding and straightening by an experienced hair team.</p><div class="price">₹200 <small>se shuru*</small></div></div>
+    <div class="card"><h3>Bridal Makeup</h3><p>Complete bridal packages with airbrush options, plus engagement and party makeup for the family.</p><div class="price">₹8,500 <small>se shuru*</small></div></div>
+    <div class="card"><h3>Facial &amp; Skin Care</h3><p>Facials, clean-ups, de-tan and glow treatments matched to your skin type.</p><div class="price">₹1,300 <small>se shuru*</small></div></div>
+    <div class="card"><h3>Home Services</h3><p>Bridal and party makeup at your home — book on WhatsApp and we come to you.</p><div class="price">WhatsApp <small>par poochhein</small></div></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="sec">Price <em>List</em></h2>
+  <p class="sub">Poori list yahin hai — scroll karke dekho, kahin click karne ki zaroorat nahi.</p>
+  <div class="menu">
+    <div class="row"><b>Hair Cut</b><span class="dots"></span><span class="amt">₹200 se shuru*</span></div>
+    <div class="row"><b>Hair Spa</b><span class="dots"></span><span class="amt">₹999*</span></div>
+    <div class="row"><b>Hair Colour / Highlights</b><span class="dots"></span><span class="amt">₹1,499 se shuru*</span></div>
+    <div class="row"><b>Hair Straightening / Rebonding</b><span class="dots"></span><span class="amt">₹3,999 se shuru*</span></div>
+    <div class="row"><b>Facial</b><span class="dots"></span><span class="amt">₹1,300 se shuru*</span></div>
+    <div class="row"><b>Clean-Up &amp; De-Tan</b><span class="dots"></span><span class="amt">₹599*</span></div>
+    <div class="row"><b>Manicure &amp; Pedicure</b><span class="dots"></span><span class="amt">₹799*</span></div>
+    <div class="row"><b>Waxing (Full Arms + Legs)</b><span class="dots"></span><span class="amt">₹699*</span></div>
+    <div class="row"><b>Party Makeup</b><span class="dots"></span><span class="amt">₹2,500*</span></div>
+    <div class="row"><b>Engagement Makeup</b><span class="dots"></span><span class="amt">₹5,000*</span></div>
+    <div class="row"><b>Bridal Makeup</b><span class="dots"></span><span class="amt">₹8,500 se shuru*</span></div>
+    <div class="row"><b>Kids Hair Cut</b><span class="dots"></span><span class="amt">₹199*</span></div>
+  </div>
+  <p class="note">* Daam indicative hain — asal daam salon par service aur hair length ke hisaab se confirm hoga. Bridal package ki detail WhatsApp par milegi.</p>
+</section>
+
+<div class="booking" id="booking">
+  <div class="inner">
+    <h2>Book Your <em>Appointment</em></h2>
+    <p>Service, din aur time chuno — booking seedha hamare WhatsApp par chali jayegi. Koi advance nahi, pehle baat pakki karo.</p>
+    <form id="bookForm">
+      <div><label for="nm">Aapka naam</label><input id="nm" type="text" placeholder="Naam likho"></div>
+      <div><label for="sv">Service</label>
+        <select id="sv">
+          <option>Hair Cut</option><option>Hair Spa</option><option>Hair Colour</option>
+          <option>Hair Straightening / Rebonding</option><option>Facial</option>
+          <option>Clean-Up &amp; De-Tan</option><option>Manicure &amp; Pedicure</option>
+          <option>Waxing</option><option>Party Makeup</option><option>Engagement Makeup</option>
+          <option>Bridal Makeup</option><option>Home Service</option><option>Kids Hair Cut</option>
+        </select></div>
+      <div><label for="dt">Din / Date</label><input id="dt" type="date"></div>
+      <div><label for="tm">Time</label>
+        <select id="tm">
+          <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+          <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+          <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+          <option>7:00 PM</option><option>8:00 PM</option>
+        </select></div>
+      <button class="wabtn" type="submit">WhatsApp Par Booking Bhejo</button>
+    </form>
+    <a class="direct" href="https://wa.me/919835899312?text=Namaste%2C%20mujhe%20Identity%20Salon%20ki%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Seedha inquiry karo</a>
+  </div>
+</div>
+
+<section>
+  <h2 class="sec">Visit <em>Us</em></h2>
+  <p class="sub">Sakchi ke beech mein, Basant Takies ke paas.</p>
+  <div class="visit">
+    <div class="box"><h3>Address</h3><p>1st Floor, Moonka Complex, House No. 32–33,<br>New Kalimati Road, Sakchi,<br>Jamshedpur, Jharkhand 831001</p><p style="margin-top:10px">Phone / WhatsApp: <a href="tel:+919835899312"><b>+91 98358 99312</b></a></p></div>
+    <div class="box"><h3>Timing</h3><p>Monday – Sunday<br><b>10:00 AM – 9:00 PM</b></p><p style="margin-top:10px">Walk-in welcome hai, lekin weekend par booking pehle kar lena behtar hai.</p></div>
+  </div>
+  <div class="rating"><div class="star">★ 4.9</div><b>422+ customer reviews</b><p class="sub" style="margin:6px 0 0">Sakchi ke sabse zyada pasand kiye jaane wale unisex salons mein se ek.</p></div>
+</section>
+
+<footer>Identity Salon, Sakchi, Jamshedpur · Demo website — daam aur details salon se confirm karein.</footer>
+<a class="float" href="https://wa.me/919835899312?text=Namaste%2C%20mujhe%20appointment%20book%20karna%20hai." target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+<script>
+var dt=document.getElementById('dt');
+dt.min=new Date().toISOString().split('T')[0];
+document.getElementById('bookForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nm=document.getElementById('nm').value.trim()||'Customer';
+  var sv=document.getElementById('sv').value;
+  var d=dt.value?new Date(dt.value+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'jald se jald';
+  var tm=document.getElementById('tm').value;
+  var msg='Namaste, mera naam '+nm+' hai. Mujhe Identity Salon mein '+sv+' ki booking karni hai — '+d+', '+tm+' baje. Kripya confirm kar dijiye.';
+  window.open('https://wa.me/919835899312?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
