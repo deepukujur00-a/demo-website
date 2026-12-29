@@ -1,32 +1,332 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Star Mobile — Mobile shop, Hazaribagh</title><style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;background:#f0fdfa;color:#222;line-height:1.6}
-nav{background:#134e4a;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:10}
-nav .brand{font-weight:bold;font-size:1.05rem}nav a{color:#2dd4bf;text-decoration:none;margin-left:18px;font-family:Arial,sans-serif;font-size:.95rem}
-.hero{background:linear-gradient(135deg,#134e4a 0%,#134e4acc 60%,#2dd4bf 140%);color:#fff;text-align:center;padding:60px 20px 50px}
-.hero .kicker{font-family:Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:.78rem;color:#2dd4bf}
-.hero h1{font-size:clamp(1.9rem,6vw,3.2rem);margin:12px 0 8px;line-height:1.15}
-.badge{display:inline-block;background:#fff;color:#134e4a;border-radius:999px;padding:6px 16px;margin-top:18px;font-family:Arial,sans-serif;font-weight:bold}
-.wrap{max-width:980px;margin:0 auto;padding:36px 20px}h2{color:#134e4a;text-align:center;font-size:1.7rem;margin-bottom:8px}
-.sub{text-align:center;color:#666;margin-bottom:26px;font-family:Arial,sans-serif}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.08);border-top:4px solid #2dd4bf}
-.card h3{color:#134e4a;margin-bottom:6px;font-size:1.05rem}.price{font-weight:bold;color:#134e4a;font-family:Arial,sans-serif}
-.btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;margin-top:12px}
-.btn2{display:inline-block;background:#134e4a;color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;margin-top:12px}
-.info{background:#fff;border-radius:14px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center}
-footer{background:#134e4a;color:#fff;text-align:center;padding:26px 20px;font-family:Arial,sans-serif;font-size:.92rem}
-.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:20}
-.note{text-align:center;color:#888;font-size:.85rem;font-family:Arial,sans-serif;margin-top:18px}
-input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;margin:6px 0 12px;font-family:Arial,sans-serif}
-label{font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold;color:#134e4a}
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Star Mobile — Jhanda Chowk, Hazaribagh | Smartphones, Accessories, EMI</title>
+<meta name="description" content="Star Mobile, Jhanda Chowk, Hazaribagh — latest smartphones, accessories, aasan EMI finance. WhatsApp: 8540001583">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,'Segoe UI',Roboto,Arial,sans-serif;background:#f6f5fb;color:#0f1c33}
+a{text-decoration:none;color:inherit}img{max-width:100%}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e2e8f5;display:flex;align-items:center;justify-content:space-between;padding:8px 16px}
+.logo{display:flex;align-items:center;gap:10px}.logo img{width:46px;height:46px;object-fit:cover;border-radius:50%}
+.logo .name{font-weight:900;font-size:20px;color:#1e1b4b;line-height:1}.logo .name span{color:#d97706}
+.logo small{display:block;font-size:9px;letter-spacing:3px;color:#64748b;font-weight:700;margin-top:3px}
+.hright{display:flex;align-items:center;gap:14px}
+.call{font-weight:800;color:#6d28d9;font-size:14px}
+.burger{width:44px;height:44px;border:1px solid #dbe4f3;background:#fff;border-radius:12px;cursor:pointer;display:grid;place-content:center;gap:5px}
+.burger i{display:block;width:22px;height:3px;background:#1e1b4b;border-radius:3px}
+.drawer{position:fixed;top:0;right:-320px;width:300px;max-width:86vw;height:100%;background:#fff;z-index:80;transition:right .3s;box-shadow:-8px 0 30px rgba(11,31,74,.18);padding:20px}
+.drawer.open{right:0}.drawer h2{margin:0 0 6px;font-size:22px;color:#1e1b4b}
+.drawer a{display:flex;justify-content:space-between;padding:15px 4px;border-bottom:1px solid #eef2f8;font-weight:700}
+.drawer .x{position:absolute;top:14px;right:16px;border:0;background:none;font-size:26px;cursor:pointer;color:#1e1b4b}
+.scrim{position:fixed;inset:0;background:rgba(11,31,74,.45);z-index:70;opacity:0;pointer-events:none;transition:.3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.wrap{max-width:1120px;margin:auto;padding:0 16px}
+.hero{padding:26px 0 6px;text-align:center}
+.frame{border:3px solid #1e1b4b;outline:2px solid #d97706;outline-offset:5px;border-radius:18px;background:#fff;padding:20px 16px 18px;max-width:820px;margin:auto}
+.eyebrow{letter-spacing:3px;font-size:11px;font-weight:900;color:#6d28d9;text-transform:uppercase}
+.frame h1{margin:8px 0 4px;font-size:clamp(30px,6vw,44px);color:#d97706;line-height:1.05}
+.frame h1 span{color:#1e1b4b}.frame p{margin:6px auto 12px;color:#475569;max-width:560px}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pill{border:1px solid #dbe4f3;background:#eef4ff;border-radius:99px;padding:8px 14px;font-weight:800;font-size:14px;color:#1e1b4b}
+.shopphoto{max-width:820px;margin:22px auto 0;border-radius:18px;overflow:hidden;box-shadow:0 14px 34px rgba(11,31,74,.16)}
+.shopphoto img{display:block;width:100%;height:340px;object-fit:cover}
+section{padding:30px 0 4px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h2.sec{font-size:clamp(22px,4vw,30px);margin:0 0 14px;color:#1e1b4b}
+.viewall{font-weight:800;color:#6d28d9;white-space:nowrap}
+.catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{background:#fff;border:1px solid #e2e8f5;border-radius:16px;padding:14px 8px;text-align:center;font-weight:800;font-size:14px}
+.cat:hover{border-color:#d97706}
+.vis{position:relative;height:118px;display:grid;place-items:center;background:linear-gradient(180deg,#f8fafc,#eef2f8);border-radius:12px;overflow:hidden}
+.vis em{position:absolute;bottom:7px;right:9px;font-style:normal;font-size:10px;font-weight:900;letter-spacing:1px;color:#94a3b8;text-transform:uppercase}
+.ph{width:52px;height:104px;border-radius:12px;border:3px solid #0f172a;position:relative;box-shadow:0 10px 18px rgba(0,0,0,.18)}
+.ph span{position:absolute;top:7px;left:7px;width:15px;height:15px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 18px 0 rgba(255,255,255,.55)}
+.tab{width:104px;height:72px;border-radius:10px;border:3px solid #0f172a}
+.feat{width:46px;height:100px;border-radius:12px;border:3px solid #0f172a;padding:8px 6px}
+.feat span{display:block;height:34px;background:#bae6fd;border-radius:5px}.feat b{display:block;margin-top:8px;height:38px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.8) 0 5px,transparent 5px 11px);border-radius:4px}
+.buds{width:78px;height:62px;border-radius:20px 20px 26px 26px;position:relative;margin-top:22px}
+.buds i{position:absolute;top:-24px;width:20px;height:34px;border-radius:12px;background:inherit;filter:brightness(1.5)}
+.buds i:first-child{left:10px;transform:rotate(-14deg)}.buds i:last-child{right:10px;transform:rotate(14deg)}
+.headph{width:86px;height:86px;border:9px solid;border-bottom:0;border-radius:60px 60px 0 0;position:relative;margin-top:12px}
+.headph i{position:absolute;bottom:-8px;width:24px;height:44px;border-radius:12px}.headph i:first-child{left:-17px}.headph i:last-child{right:-17px}
+.neck{width:92px;height:78px;border:7px solid;border-top:0;border-radius:0 0 70px 70px;position:relative}
+.neck i{position:absolute;top:-12px;width:17px;height:17px;border-radius:50%}.neck i:first-child{left:-12px}.neck i:last-child{right:-12px}
+.earph{display:flex;gap:26px}.earph i{width:26px;height:26px;border-radius:50% 50% 50% 8px;position:relative}
+.earph i:after{content:"";position:absolute;top:22px;left:11px;width:3px;height:52px;background:#94a3b8}
+.adp{width:62px;height:78px;border-radius:16px;border:2px solid #cbd5e1;position:relative;box-shadow:0 10px 18px rgba(0,0,0,.14)}
+.adp span{position:absolute;top:-14px;left:14px;width:6px;height:14px;background:#94a3b8;box-shadow:24px 0 #94a3b8}
+.cable{width:86px;height:86px;border:6px solid;border-radius:50%;position:relative}
+.cable i{position:absolute;top:-12px;right:2px;width:16px;height:26px;border-radius:5px;transform:rotate(35deg)}
+.slide{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.slide::-webkit-scrollbar{height:6px}.slide::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:6px}
+.pcard{position:relative;flex:0 0 208px;scroll-snap-align:start;background:#fff;border:1px solid #e2e8f5;border-radius:16px;padding:12px}
+.pcard.big{flex-basis:262px}.pcard.big .vis{height:168px}.pcard.big .ph{width:70px;height:140px}
+.pcard h3{font-size:15px;margin:10px 0 4px;min-height:38px}
+.price{margin:0 0 10px;font-weight:900;color:#1e1b4b;font-size:17px}.price s{color:#94a3b8;font-weight:600;font-size:13px}
+.off{position:absolute;top:10px;left:10px;z-index:2;background:#6d28d9;color:#fff;font-size:11px;font-weight:900;padding:4px 8px;border-radius:6px}
+.inq{display:block;text-align:center;background:#25d366;color:#fff;font-weight:800;padding:10px;border-radius:10px;font-size:14px}
+.seeall{display:block;text-align:center;background:#eef4ff;color:#1e1b4b;font-weight:800;padding:14px;border-radius:12px;margin-top:4px}
+.brands{display:flex;gap:12px;overflow-x:auto;padding-bottom:12px}
+.brand{flex:0 0 auto;background:#1e1b4b;color:#fff;font-weight:900;padding:16px 26px;border-radius:14px;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.brand.on{outline:3px solid #f59e0b;outline-offset:2px}
+.brandhead{font-size:19px;color:#1e1b4b;margin:4px 0 12px}
+.brand:nth-child(even){background:#d97706}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabbtn{border:1px solid #dbe4f3;background:#fff;padding:11px 20px;border-radius:99px;font-weight:900;cursor:pointer;color:#1e1b4b;font-size:15px}
+.tabbtn.on{background:#1e1b4b;color:#fff;border-color:#1e1b4b}
+.dealgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.dealgrid .pcard{flex:none}
+.hidden{display:none}
+.finwrap{background:#fff;border:1px solid #e2e8f5;border-radius:18px;padding:20px}
+.finwrap p{color:#475569;margin:0 0 16px}
+.fingrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fincard{border:1px solid #e2e8f5;border-radius:14px;padding:12px;text-align:center;background:#fbfdff}
+.fincard img{height:64px;width:100%;object-fit:contain}
+.fincard span{display:block;margin-top:8px;font-weight:800;font-size:13px;color:#1e1b4b}
+.follow{text-align:center;background:linear-gradient(135deg,#1e1b4b,#6d28d9);color:#fff;border-radius:18px;padding:26px 18px;margin-top:30px}
+.follow h2{margin:0 0 8px}.follow p{color:#dbe7ff;margin:0 0 16px}
+.soc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.soc a{background:#fff;color:#1e1b4b;font-weight:900;padding:11px 20px;border-radius:99px}
+.note{color:#64748b;font-size:13px;text-align:center;padding:18px 10px 4px}
+footer{background:#1e1b4b;color:#dbe7ff;margin-top:34px;padding:34px 0 22px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+footer h4{color:#fff;margin:0 0 12px;font-size:15px;letter-spacing:1px;text-transform:uppercase}
+footer a{display:block;padding:6px 0;color:#dbe7ff}
+footer a:hover{color:#f59e0b}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:24px;padding-top:16px;font-size:13px;color:#a9bde0;text-align:center}
+.wafloat{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#fff;font-weight:900;padding:14px 20px;border-radius:99px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+@media(max-width:640px){.catgrid{grid-template-columns:repeat(3,1fr)}.fingrid{grid-template-columns:repeat(2,1fr)}.shopphoto img{height:250px}.call{display:none}}
 </style></head><body>
-<nav><div class="brand">Star Mobile</div><div><a href="index.html">Home</a><a href="menu.html">Products</a><a href="https://wa.me/918540001583?text=Namaste%2C%20Star%20Mobile%20se%20enquiry%20hai.">WhatsApp</a></div></nav>
-<div class="hero"><div class="kicker">Mobile shop &middot; Hazaribagh</div><h1>Star Mobile</h1><p>Latest phones, sahi daam, EMI ke saath</p><div class="badge">Rating 4.6 &middot; 307 reviews</div></div><div class="wrap"><h2>Products</h2><p class="sub">Kuch khaas options — poori jaankari ke liye WhatsApp karein</p><div class="grid"><div class="card"><h3>Apple iPhone</h3><div class="price">₹59,900 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Apple%20iPhone%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Sony / Samsung Phones</h3><div class="price">₹10,999 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Sony%20/%20Samsung%20Phones%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Vivo / Oppo Phones</h3><div class="price">₹9,499 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Vivo%20/%20Oppo%20Phones%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Realme / Redmi Phones</h3><div class="price">₹8,499 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Realme%20/%20Redmi%20Phones%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Earbuds &amp; Headphones</h3><div class="price">₹999 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Earbuds%20%26%20Headphones%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Chargers &amp; Cables</h3><div class="price">₹299 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Chargers%20%26%20Cables%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Mobile Accessories</h3><div class="price">₹199 se shuru*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20Mobile%20Accessories%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>EMI Available</h3><div class="price">WhatsApp par poochho*</div><a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20mujhe%20EMI%20Available%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div></div>
-<p class="note">* Daam indicative hain, asal daam shop par confirm karein.</p></div>
-<div class="wrap"><h2>Visit Karein</h2><div class="info"><p><b>Star Mobile</b><br>Jaffrey Complex, Azad Road, Sujait Chowk, Jhanda Chowk, Hazaribagh<br>Timing: 10:00 AM – 9:00 PM</p>
-<a class="btn2" href="https://www.google.com/maps/search/?api=1&query=Star%20Mobile%20Jaffrey%20Complex%2C%20Azad%20Road%2C%20Sujait%20Chowk%2C%20Jhanda%20Chowk%20Hazaribagh">Get Directions</a>
-<a class="btn" href="https://wa.me/918540001583?text=Namaste%2C%20Star%20Mobile%20se%20enquiry%20hai.">WhatsApp Karein</a></div></div>
-<footer>Star Mobile &middot; Jaffrey Complex, Azad Road, Sujait Chowk, Jhanda Chowk, Hazaribagh<br>Timing: 10:00 AM – 9:00 PM &middot; Rating 4.6 (307 reviews)</footer>
-<a class="float" href="https://wa.me/918540001583?text=Namaste%2C%20Star%20Mobile%20se%20enquiry%20hai." aria-label="WhatsApp">&#9990;</a>
+<header><a class="logo" href="index.html"><span style="width:46px;height:46px;border-radius:50%;background:linear-gradient(150deg,#6d28d9,#1e1b4b);color:#f59e0b;display:grid;place-items:center;font-size:24px;font-weight:900">★</span>
+<span><span class="name">STAR <span>MOBILE</span></span><small>HAZARIBAGH</small></span></a>
+<div class="hright"><a class="call" href="tel:+918540001583">85400 01583</a>
+<button class="burger" onclick="toggleMenu(true)" aria-label="Menu kholein"><i></i><i></i><i></i></button></div></header><div class="scrim" id="scrim" onclick="toggleMenu(false)"></div>
+<aside class="drawer" id="drawer"><button class="x" onclick="toggleMenu(false)" aria-label="Band karein">&times;</button>
+<h2>Menu</h2>
+<a href="index.html">Home <span>&rsaquo;</span></a>
+<a href="menu.html">Mobile Phone <span>&rsaquo;</span></a>
+<a href="menu.html#audio">Audio Devices <span>&rsaquo;</span></a>
+<a href="menu.html#gadgets">Smart Gadgets <span>&rsaquo;</span></a>
+<a href="menu.html#chargers">Chargers &amp; Power Accessories <span>&rsaquo;</span></a>
+<a href="menu.html#others">Others <span>&rsaquo;</span></a>
+<a href="#finance">EMI / Finance <span>&rsaquo;</span></a>
+<a href="#contact">Contact <span>&rsaquo;</span></a></aside>
+<main class="wrap">
+<div class="hero"><div class="frame">
+<div class="eyebrow">Mobile Store &middot; Jhanda Chowk, Hazaribagh</div>
+<h1>STAR <span>MOBILE</span></h1>
+<p>2010 se Jhanda Chowk ki bharosemand mobile dukaan — latest smartphone, sahi daam, EMI aur accessories, sab ek hi jagah.</p>
+<div class="pills"><span class="pill">Tue–Sun 10 AM – 9 PM · Monday Band</span><span class="pill">EMI Available</span>
+<a class="pill" href="tel:+918540001583">Call: 85400 01583</a>
+<a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;destination=Star+Mobile%2C+Jaffrey+Complex%2C+Azad+Road%2C+Sujait+Chowk%2C+Jhanda+Chowk%2C+Hazaribagh%2C+Jharkhand+825301" target="_blank" rel="noopener" style="background:#d97706;border-color:#d97706;color:#fff">Get Directions</a></div>
+</div>
+</div>
+
+<section><div class="sec-head"><h2 class="sec">Shop by Category</h2><a class="viewall" href="menu.html">View all</a></div>
+<div class="catgrid"><a class="cat" href="menu.html"><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#2563eb,#1e1b4b)"><span></span></div><em>5G Phones</em></div><span>Smart Phone</span></a><a class="cat" href="menu.html"><div class="vis"><div class="tab" style="background:linear-gradient(150deg,#7c3aed,#312e81)"></div><em>Tabs</em></div><span>Tablet</span></a><a class="cat" href="menu.html"><div class="vis"><div class="feat" style="background:linear-gradient(150deg,#0ea5e9,#0c4a6e)"><span></span><b></b></div><em>Keypad</em></div><span>Feature Phone</span></a><a class="cat" href="menu.html"><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#111827,#4b5563)"><i></i><i></i></div><em>TWS Buds</em></div><span>Audio Devices</span></a><a class="cat" href="menu.html"><div class="vis"><div class="neck" style="border-color:#065f46"><i style="background:#10b981"></i><i style="background:#10b981"></i></div><em>Neckband</em></div><span>Neckband</span></a><a class="cat" href="menu.html"><div class="vis"><div class="headph" style="border-color:#1e3a8a"><i style="background:#38bdf8"></i><i style="background:#38bdf8"></i></div><em>Headphone</em></div><span>Headphone</span></a><a class="cat" href="menu.html"><div class="vis"><div class="earph"><i style="background:#d97706"></i><i style="background:#9a3412"></i></div><em>Earphone</em></div><span>Earphone</span></a></div></section>
+
+<section><div class="sec-head"><h2 class="sec">New arrivals</h2><a class="viewall" href="menu.html">View all</a></div>
+<div class="slide"><article class="pcard"><span class="off">21% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#7c3aed,#2563eb)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo T5 128GB</h3><p class="price">₹14,999 <s>₹18,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20T5%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">23% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#0ea5e9,#1e3a8a)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy A35 5G 128GB</h3><p class="price">₹19,999 <s>₹25,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20A35%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">23% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f97316,#dc2626)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi Note 14 5G 128GB</h3><p class="price">₹16,999 <s>₹21,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%20Note%2014%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">22% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#10b981,#065f46)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo A5 Pro 128GB</h3><p class="price">₹13,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20A5%20Pro%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">24% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#f97316)"><span></span></div><em>Realme</em></div>
+<h3>Realme P3 5G 128GB</h3><p class="price">₹15,999 <s>₹20,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20P3%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">71% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#111827,#374151)"><i></i><i></i></div><em>boAt</em></div>
+<h3>boAt Airdopes 141</h3><p class="price">₹1,299 <s>₹4,490</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20Airdopes%20141%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">67% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#334155,#0f172a)"><i></i><i></i></div><em>Noise</em></div>
+<h3>Noise Buds VS104</h3><p class="price">₹999 <s>₹2,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Buds%20VS104%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">25% OFF</span><div class="vis"><div class="feat" style="background:linear-gradient(150deg,#2563eb,#1e1b4b)"><span></span><b></b></div><em>Feature</em></div>
+<h3>JioPhone / Feature Phone</h3><p class="price">₹1,499 <s>₹1,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20JioPhone%20/%20Feature%20Phone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div>
+<a class="seeall" href="menu.html">See all products</a></section>
+
+<section id="brands"><h2 class="sec">Shop by Brands</h2><p style="color:#475569;margin:-6px 0 14px">Brand par click karein, usi brand ke product neeche dikhenge.</p><div class="brands"><button type="button" class="brand on" onclick="showBrand('brand-apple',this)">Apple</button><button type="button" class="brand" onclick="showBrand('brand-samsung',this)">Samsung</button><button type="button" class="brand" onclick="showBrand('brand-vivo',this)">Vivo</button><button type="button" class="brand" onclick="showBrand('brand-oppo',this)">Oppo</button><button type="button" class="brand" onclick="showBrand('brand-realme',this)">Realme</button><button type="button" class="brand" onclick="showBrand('brand-redmi',this)">Redmi</button><button type="button" class="brand" onclick="showBrand('brand-poco',this)">Poco</button><button type="button" class="brand" onclick="showBrand('brand-oneplus',this)">OnePlus</button><button type="button" class="brand" onclick="showBrand('brand-boat',this)">boAt</button><button type="button" class="brand" onclick="showBrand('brand-noise',this)">Noise</button></div><div class="brandpane" id="brand-apple"><h3 class="brandhead">Apple Products</h3><div class="dealgrid"><article class="pcard"><span class="off">13% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f8fafc,#94a3b8)"><span></span></div><em>Apple</em></div>
+<h3>Apple iPhone 16 128GB</h3><p class="price">₹69,900 <s>₹79,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20iPhone%2016%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">19% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f8fafc,#94a3b8)"><span></span></div><em>Apple</em></div>
+<h3>Apple iPhone 15 128GB</h3><p class="price">₹56,900 <s>₹69,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20iPhone%2015%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">27% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f8fafc,#94a3b8)"><span></span></div><em>Apple</em></div>
+<h3>Apple iPhone 13 128GB</h3><p class="price">₹43,900 <s>₹59,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20iPhone%2013%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">30% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#f8fafc,#94a3b8)"><i></i><i></i></div><em>Apple</em></div>
+<h3>Apple AirPods Pro (2nd Gen)</h3><p class="price">₹18,900 <s>₹26,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20AirPods%20Pro%20%282nd%20Gen%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-samsung"><h3 class="brandhead">Samsung Products</h3><div class="dealgrid"><article class="pcard"><span class="off">33% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#38bdf8,#1d4ed8)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy S24 FE 128GB</h3><p class="price">₹39,999 <s>₹59,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20S24%20FE%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">35% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#38bdf8,#1d4ed8)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy A55 5G 256GB</h3><p class="price">₹27,999 <s>₹42,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20A55%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">23% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#38bdf8,#1d4ed8)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy A35 5G 128GB</h3><p class="price">₹19,999 <s>₹25,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20A35%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">43% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#38bdf8,#1d4ed8)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy M35 5G 128GB</h3><p class="price">₹13,999 <s>₹24,499</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20M35%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-vivo"><h3 class="brandhead">Vivo Products</h3><div class="dealgrid"><article class="pcard"><span class="off">18% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#67e8f9,#0369a1)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo V40 5G 256GB</h3><p class="price">₹32,999 <s>₹39,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20V40%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">21% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#67e8f9,#0369a1)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo T5 128GB</h3><p class="price">₹14,999 <s>₹18,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20T5%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">22% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#67e8f9,#0369a1)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo Y29 5G 128GB</h3><p class="price">₹13,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20Y29%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">23% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#67e8f9,#0369a1)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo V30e 5G 128GB</h3><p class="price">₹23,999 <s>₹30,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20V30e%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-oppo"><h3 class="brandhead">Oppo Products</h3><div class="dealgrid"><article class="pcard"><span class="off">25% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#34d399,#064e3b)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo Reno 12 5G 256GB</h3><p class="price">₹29,999 <s>₹39,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20Reno%2012%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">20% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#34d399,#064e3b)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo K13 5G 128GB</h3><p class="price">₹15,999 <s>₹19,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20K13%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">22% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#34d399,#064e3b)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo A5 Pro 128GB</h3><p class="price">₹13,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20A5%20Pro%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">19% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#34d399,#064e3b)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo F27 5G 128GB</h3><p class="price">₹20,999 <s>₹25,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20F27%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-realme"><h3 class="brandhead">Realme Products</h3><div class="dealgrid"><article class="pcard"><span class="off">31% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fde047,#a16207)"><span></span></div><em>Realme</em></div>
+<h3>Realme GT 6T 5G 256GB</h3><p class="price">₹24,999 <s>₹35,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20GT%206T%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">24% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fde047,#a16207)"><span></span></div><em>Realme</em></div>
+<h3>Realme P3 5G 128GB</h3><p class="price">₹15,999 <s>₹20,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20P3%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">29% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fde047,#a16207)"><span></span></div><em>Realme</em></div>
+<h3>Realme Narzo 80x 128GB</h3><p class="price">₹11,999 <s>₹16,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20Narzo%2080x%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">24% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fde047,#a16207)"><span></span></div><em>Realme</em></div>
+<h3>Realme C75 5G 128GB</h3><p class="price">₹12,999 <s>₹16,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20C75%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-redmi"><h3 class="brandhead">Redmi Products</h3><div class="dealgrid"><article class="pcard"><span class="off">21% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fb923c,#9a3412)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi Note 14 Pro 5G 256GB</h3><p class="price">₹21,999 <s>₹27,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%20Note%2014%20Pro%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">23% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fb923c,#9a3412)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi Note 14 5G 128GB</h3><p class="price">₹16,999 <s>₹21,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%20Note%2014%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">28% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fb923c,#9a3412)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi 13 5G 128GB</h3><p class="price">₹12,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%2013%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">31% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fb923c,#9a3412)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi 14C 128GB</h3><p class="price">₹8,999 <s>₹12,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%2014C%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-poco"><h3 class="brandhead">Poco Products</h3><div class="dealgrid"><article class="pcard"><span class="off">22% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#713f12)"><span></span></div><em>Poco</em></div>
+<h3>Poco X7 Pro 5G 256GB</h3><p class="price">₹24,999 <s>₹31,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Poco%20X7%20Pro%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">29% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#713f12)"><span></span></div><em>Poco</em></div>
+<h3>Poco F6 5G 256GB</h3><p class="price">₹23,999 <s>₹33,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Poco%20F6%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">28% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#713f12)"><span></span></div><em>Poco</em></div>
+<h3>Poco M7 Pro 5G 128GB</h3><p class="price">₹12,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Poco%20M7%20Pro%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">32% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#713f12)"><span></span></div><em>Poco</em></div>
+<h3>Poco C75 5G 128GB</h3><p class="price">₹9,499 <s>₹13,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Poco%20C75%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-oneplus"><h3 class="brandhead">OnePlus Products</h3><div class="dealgrid"><article class="pcard"><span class="off">14% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f87171,#7f1d1d)"><span></span></div><em>OnePlus</em></div>
+<h3>OnePlus 13R 5G 256GB</h3><p class="price">₹42,999 <s>₹49,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20OnePlus%2013R%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">15% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f87171,#7f1d1d)"><span></span></div><em>OnePlus</em></div>
+<h3>OnePlus Nord 4 5G 256GB</h3><p class="price">₹27,999 <s>₹32,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20OnePlus%20Nord%204%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">19% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f87171,#7f1d1d)"><span></span></div><em>OnePlus</em></div>
+<h3>OnePlus Nord CE4 5G 128GB</h3><p class="price">₹21,999 <s>₹26,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20OnePlus%20Nord%20CE4%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">30% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#f87171,#7f1d1d)"><i></i><i></i></div><em>OnePlus</em></div>
+<h3>OnePlus Nord Buds 3 Pro</h3><p class="price">₹2,999 <s>₹4,299</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20OnePlus%20Nord%20Buds%203%20Pro%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-boat"><h3 class="brandhead">boAt Products</h3><div class="dealgrid"><article class="pcard"><span class="off">71% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#111827,#374151)"><i></i><i></i></div><em>boAt</em></div>
+<h3>boAt Airdopes 141</h3><p class="price">₹1,299 <s>₹4,490</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20Airdopes%20141%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">62% OFF</span><div class="vis"><div class="headph" style="border-color:#111827"><i style="background:#374151"></i><i style="background:#374151"></i></div><em>boAt</em></div>
+<h3>boAt Rockerz 450 Bluetooth Headphone</h3><p class="price">₹1,499 <s>₹3,990</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20Rockerz%20450%20Bluetooth%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">78% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#111827,#374151)"><i></i><i></i></div><em>boAt</em></div>
+<h3>boAt Airdopes 311 Pro</h3><p class="price">₹1,099 <s>₹4,990</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20Airdopes%20311%20Pro%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">60% OFF</span><div class="vis"><div class="earph"><i style="background:#d97706"></i><i style="background:#9a3412"></i></div><em>boAt</em></div>
+<h3>boAt BassHeads 100 Earphone</h3><p class="price">₹399 <s>₹999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20BassHeads%20100%20Earphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="brandpane hidden" id="brand-noise"><h3 class="brandhead">Noise Products</h3><div class="dealgrid"><article class="pcard"><span class="off">67% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#334155,#0f172a)"><i></i><i></i></div><em>Noise</em></div>
+<h3>Noise Buds VS104</h3><p class="price">₹999 <s>₹2,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Buds%20VS104%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">60% OFF</span><div class="vis"><div class="headph" style="border-color:#111827"><i style="background:#374151"></i><i style="background:#374151"></i></div><em>Noise</em></div>
+<h3>Noise Two Wireless Headphone</h3><p class="price">₹1,999 <s>₹4,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Two%20Wireless%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">48% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#334155,#0f172a)"><i></i><i></i></div><em>Noise</em></div>
+<h3>Noise Buds N1</h3><p class="price">₹1,299 <s>₹2,499</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Buds%20N1%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">70% OFF</span><div class="vis"><div class="buds" style="background:linear-gradient(150deg,#334155,#0f172a)"><i></i><i></i></div><em>Noise</em></div>
+<h3>Noise Buds X Prime</h3><p class="price">₹1,499 <s>₹4,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Buds%20X%20Prime%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<p class="note" style="text-align:left;padding-left:0">* Brand product ke daam indicative hain, stock aur offer ke hisaab se badal sakte hain.</p></section>
+
+<section><div class="sec-head"><h2 class="sec">Best Selling Products</h2></div>
+<div class="slide"><article class="pcard big"><span class="off">13% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#f8fafc,#94a3b8)"><span></span></div><em>Apple</em></div>
+<h3>Apple iPhone 16 128GB</h3><p class="price">₹69,900 <s>₹79,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20iPhone%2016%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard big"><span class="off">33% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#38bdf8,#1d4ed8)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy S24 FE 128GB</h3><p class="price">₹39,999 <s>₹59,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20S24%20FE%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard big"><span class="off">19% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fda4af,#be185d)"><span></span></div><em>Apple</em></div>
+<h3>Apple iPhone 15 128GB</h3><p class="price">₹56,900 <s>₹69,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Apple%20iPhone%2015%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard big"><span class="off">35% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#a78bfa,#4c1d95)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy A55 5G 256GB</h3><p class="price">₹27,999 <s>₹42,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20A55%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard big"><span class="off">18% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#67e8f9,#0369a1)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo V40 5G 256GB</h3><p class="price">₹32,999 <s>₹39,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20V40%205G%20256GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></section>
+
+<section><h2 class="sec">Deal Zone</h2>
+<div class="tabs">
+<button class="tabbtn on" onclick="dealTab('deal-adapter',this)">Adapter</button>
+<button class="tabbtn" onclick="dealTab('deal-head',this)">Headphone</button>
+<button class="tabbtn" onclick="dealTab('deal-phone',this)">Smart Phone</button></div>
+<div class="dealpane" id="deal-adapter"><div class="dealgrid"><article class="pcard"><span class="off">55% OFF</span><div class="vis"><div class="adp" style="background:linear-gradient(150deg,#f8fafc,#cbd5e1)"><span></span></div><em>Adapter</em></div>
+<h3>25W Type-C Fast Adapter</h3><p class="price">₹449 <s>₹999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%2025W%20Type-C%20Fast%20Adapter%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">52% OFF</span><div class="vis"><div class="adp" style="background:linear-gradient(150deg,#1f2937,#000)"><span></span></div><em>Adapter</em></div>
+<h3>65W GaN Charger</h3><p class="price">₹1,199 <s>₹2,499</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%2065W%20GaN%20Charger%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">63% OFF</span><div class="vis"><div class="cable" style="border-color:#0f172a"><i style="background:#d97706"></i></div><em>Cable</em></div>
+<h3>Type-C to Type-C Cable 1m</h3><p class="price">₹299 <s>₹799</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Type-C%20to%20Type-C%20Cable%201m%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">60% OFF</span><div class="vis"><div class="cable" style="border-color:#334155"><i style="background:#6d28d9"></i></div><em>Cable</em></div>
+<h3>USB to Type-C Fast Cable</h3><p class="price">₹199 <s>₹499</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20USB%20to%20Type-C%20Fast%20Cable%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">55% OFF</span><div class="vis"><div class="adp" style="background:linear-gradient(150deg,#6d28d9,#1e1b4b)"><span></span></div><em>Power Bank</em></div>
+<h3>10000mAh Power Bank</h3><p class="price">₹899 <s>₹1,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%2010000mAh%20Power%20Bank%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">47% OFF</span><div class="vis"><div class="adp" style="background:linear-gradient(150deg,#fff,#e2e8f0)"><span></span></div><em>Adapter</em></div>
+<h3>20W Lightning Adapter (iPhone)</h3><p class="price">₹999 <s>₹1,900</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%2020W%20Lightning%20Adapter%20%28iPhone%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="dealpane hidden" id="deal-head"><div class="dealgrid"><article class="pcard"><span class="off">62% OFF</span><div class="vis"><div class="headph" style="border-color:#111827"><i style="background:#374151"></i><i style="background:#374151"></i></div><em>boAt</em></div>
+<h3>boAt Rockerz 450 Bluetooth Headphone</h3><p class="price">₹1,499 <s>₹3,990</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20boAt%20Rockerz%20450%20Bluetooth%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">25% OFF</span><div class="vis"><div class="headph" style="border-color:#1e3a8a"><i style="background:#1e1b4b"></i><i style="background:#1e1b4b"></i></div><em>Sony</em></div>
+<h3>Sony WH-CH520 Wireless Headphone</h3><p class="price">₹4,490 <s>₹5,990</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Sony%20WH-CH520%20Wireless%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">40% OFF</span><div class="vis"><div class="headph" style="border-color:#dc2626"><i style="background:#7f1d1d"></i><i style="background:#7f1d1d"></i></div><em>JBL</em></div>
+<h3>JBL Tune 510BT Headphone</h3><p class="price">₹2,999 <s>₹4,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20JBL%20Tune%20510BT%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">60% OFF</span><div class="vis"><div class="headph" style="border-color:#065f46"><i style="background:#022c22"></i><i style="background:#022c22"></i></div><em>Noise</em></div>
+<h3>Noise Two Wireless Headphone</h3><p class="price">₹1,999 <s>₹4,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Noise%20Two%20Wireless%20Headphone%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+<div class="dealpane hidden" id="deal-phone"><div class="dealgrid"><article class="pcard"><span class="off">21% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#7c3aed,#2563eb)"><span></span></div><em>Vivo</em></div>
+<h3>Vivo T5 128GB</h3><p class="price">₹14,999 <s>₹18,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Vivo%20T5%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">43% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#0ea5e9,#082f49)"><span></span></div><em>Samsung</em></div>
+<h3>Samsung Galaxy M35 5G 128GB</h3><p class="price">₹13,999 <s>₹24,499</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Samsung%20Galaxy%20M35%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">31% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fb923c,#9a3412)"><span></span></div><em>Redmi</em></div>
+<h3>Redmi 14C 128GB</h3><p class="price">₹8,999 <s>₹12,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Redmi%2014C%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">20% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#34d399,#064e3b)"><span></span></div><em>Oppo</em></div>
+<h3>Oppo K13 5G 128GB</h3><p class="price">₹15,999 <s>₹19,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Oppo%20K13%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">29% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#fde047,#a16207)"><span></span></div><em>Realme</em></div>
+<h3>Realme Narzo 80x 128GB</h3><p class="price">₹11,999 <s>₹16,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Realme%20Narzo%2080x%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article><article class="pcard"><span class="off">28% OFF</span><div class="vis"><div class="ph" style="background:linear-gradient(150deg,#facc15,#713f12)"><span></span></div><em>Poco</em></div>
+<h3>Poco M7 Pro 5G 128GB</h3><p class="price">₹12,999 <s>₹17,999</s></p>
+<a class="inq" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20Poco%20M7%20Pro%205G%20128GB%20ke%20baare%20mein%20jaankari%20chahiye.%20Kya%20ye%20shop%20par%20available%20hai%3F%20Daam%20bata%20dijiye.">WhatsApp par poochhen</a></article></div></div>
+</section>
+
+<section id="finance"><h2 class="sec">EMI / Finance Available</h2>
+<div class="finwrap"><p>Phone aasan monthly EMI par le jaiye. Star Mobile par in finance companies se EMI uplabdh hai — documents aur down payment ki jaankari ke liye dukaan par aaiye ya WhatsApp karein.</p>
+<p style="margin:0">Aasan EMI par phone uplabdh hai — finance company aur kist ki jaankari ke liye dukaan par sampark karein ya WhatsApp karein.</p></div>
+<a class="seeall" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20phone%20EMI%20par%20lena%20hai.%20Finance%20ki%20jaankari%20bata%20dijiye.">EMI ki jaankari WhatsApp par lein</a>
+</div></section>
+
+<p class="note">* Upar diye daam indicative hain, stock aur offer ke hisaab se badal sakte hain. Sahi daam ke liye WhatsApp par poochhen ya dukaan par aaiye.</p>
+</main>
+<footer id="contact"><div class="wrap"><div class="fgrid">
+<div><h4>Categories</h4>
+<a href="menu.html">Mobile Phone</a><a href="menu.html#audio">Audio Devices</a>
+<a href="menu.html#gadgets">Smart Gadgets</a><a href="menu.html#chargers">Chargers &amp; Power Accessories</a>
+<a href="menu.html#others">Others</a></div>
+<div><h4>Company</h4>
+<a href="index.html">Home</a><a href="about.html">About</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Star+Mobile+Jhanda+Chowk+Hazaribagh" target="_blank" rel="noopener">Store Locator</a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Star+Mobile%2C+Jaffrey+Complex%2C+Azad+Road%2C+Sujait+Chowk%2C+Jhanda+Chowk%2C+Hazaribagh%2C+Jharkhand+825301" target="_blank" rel="noopener">Get Directions</a>
+<a href="about.html#contact">Contact</a>
+<h4 style="margin-top:20px">Legal</h4>
+<a href="about.html#legal">Replacement Policy</a><a href="about.html#legal">Privacy Policy</a>
+<a href="about.html#legal">Terms &amp; Conditions</a>
+</div>
+</div>
+<p style="margin:22px 0 0"><b style="color:#fff">STAR MOBILE</b><br>
+Jaffrey Complex, Azad Road, Sujait Chowk, Jhanda Chowk,<br>Hazaribagh, Jharkhand — 825301<br>
+Phone &amp; WhatsApp: <a href="tel:+918540001583" style="display:inline;color:#f59e0b;font-weight:800">85400 01583</a> &middot; Tue–Sun 10:00 AM – 9:00 PM · Monday Band<br>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Star+Mobile%2C+Jaffrey+Complex%2C+Azad+Road%2C+Sujait+Chowk%2C+Jhanda+Chowk%2C+Hazaribagh%2C+Jharkhand+825301" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;background:#d97706;color:#fff;font-weight:900;padding:11px 20px;border-radius:99px">Get Directions</a></p>
+<div class="copy">&copy; 2026 Star Mobile, Hazaribagh — All rights reserved.</div></div></footer>
+<a class="wafloat" target="_blank" rel="noopener" href="https://wa.me/918540001583?text=Namaste%20Star%20Mobile%2C%20mujhe%20phone/accessory%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp</a>
+<script>
+function toggleMenu(o){document.getElementById('drawer').classList.toggle('open',o);document.getElementById('scrim').classList.toggle('on',o);}
+function showBrand(id,btn){document.querySelectorAll('.brandpane').forEach(p=>p.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.brand').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+function dealTab(id,btn){document.querySelectorAll('.dealpane').forEach(p=>p.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+</script>
 </body></html>
