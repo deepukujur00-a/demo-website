@@ -1,32 +1,256 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>B Brown Family Salon — Unisex salon / academy, Hazaribagh</title><style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;background:#fffbeb;color:#222;line-height:1.6}
-nav{background:#1f2937;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:10}
-nav .brand{font-weight:bold;font-size:1.05rem}nav a{color:#f59e0b;text-decoration:none;margin-left:18px;font-family:Arial,sans-serif;font-size:.95rem}
-.hero{background:linear-gradient(135deg,#1f2937 0%,#1f2937cc 60%,#f59e0b 140%);color:#fff;text-align:center;padding:60px 20px 50px}
-.hero .kicker{font-family:Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:.78rem;color:#f59e0b}
-.hero h1{font-size:clamp(1.9rem,6vw,3.2rem);margin:12px 0 8px;line-height:1.15}
-.badge{display:inline-block;background:#fff;color:#1f2937;border-radius:999px;padding:6px 16px;margin-top:18px;font-family:Arial,sans-serif;font-weight:bold}
-.wrap{max-width:980px;margin:0 auto;padding:36px 20px}h2{color:#1f2937;text-align:center;font-size:1.7rem;margin-bottom:8px}
-.sub{text-align:center;color:#666;margin-bottom:26px;font-family:Arial,sans-serif}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.08);border-top:4px solid #f59e0b}
-.card h3{color:#1f2937;margin-bottom:6px;font-size:1.05rem}.price{font-weight:bold;color:#1f2937;font-family:Arial,sans-serif}
-.btn{display:inline-block;background:#25d366;color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;margin-top:12px}
-.btn2{display:inline-block;background:#1f2937;color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;margin-top:12px}
-.info{background:#fff;border-radius:14px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center}
-footer{background:#1f2937;color:#fff;text-align:center;padding:26px 20px;font-family:Arial,sans-serif;font-size:.92rem}
-.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:20}
-.note{text-align:center;color:#888;font-size:.85rem;font-family:Arial,sans-serif;margin-top:18px}
-input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px;margin:6px 0 12px;font-family:Arial,sans-serif}
-label{font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold;color:#1f2937}
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — B Brown Family Salon, Hazaribagh</title>
+<meta name="description" content="B Brown Family Salon & Academy, Kutchery Chowk, Hazaribagh. Unisex salon — hair, skin, makeup, nails aur academy courses. WhatsApp par booking karein.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--choc:#3b2314;--deep:#241407;--copper:#b87333;--copper2:#d19a5b;--cream:#fdf8f1;--sand:#f4e7d7;--ink:#38251a;--muted:#8d7460;--line:#e7d5bf}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 5%;background:rgba(36,20,7,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(209,154,91,.45)}
+.logo{color:#fff;font-family:Georgia,serif;font-size:1.2rem;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo .mark{width:38px;height:38px;border:1.5px solid var(--copper2);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--copper2);font-size:1.1rem;flex:none}
+.logo span{color:var(--copper2)}
+.logo small{display:block;font-family:'Segoe UI',sans-serif;font-size:.58rem;letter-spacing:3px;color:#e2cdaa;text-transform:uppercase}
+.navlinks{display:flex;gap:22px;align-items:center}
+.navlinks a{color:#f0e2cc;font-size:.95rem}
+.navlinks a.active{color:var(--copper2);border-bottom:2px solid var(--copper2);padding-bottom:2px}
+.navlinks a.book{background:linear-gradient(135deg,var(--copper2),var(--copper));color:#241407;font-weight:700;padding:8px 16px;border-radius:999px}
+.hero{padding:56px 5% 42px;text-align:center;background:radial-gradient(ellipse at top,#f9ecda,var(--cream) 72%)}
+.frame{max-width:860px;margin:0 auto;border:2px solid var(--copper);outline:1px solid var(--copper2);outline-offset:7px;border-radius:18px;padding:44px 24px;background:rgba(255,255,255,.55)}
+.frame .kicker{letter-spacing:4px;font-size:.78rem;color:var(--copper);text-transform:uppercase}
+.frame h1{font-size:clamp(2.2rem,6vw,3.6rem);color:var(--choc);margin:10px 0 6px}
+.frame h1 span{color:var(--copper)}
+.frame .tag{color:var(--muted);font-size:1.02rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;box-shadow:0 2px 8px rgba(59,35,20,.06)}
+.pill b{color:var(--copper)}
+.pill a{color:var(--choc);font-weight:600}
+section{padding:52px 5%;max-width:1150px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:32px}
+.sec-head .kicker{letter-spacing:4px;font-size:.75rem;color:var(--copper);text-transform:uppercase}
+.sec-head h2{font-size:2rem;color:var(--choc);margin-top:6px}
+.sec-head p{color:var(--muted);max-width:640px;margin:8px auto 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;box-shadow:0 4px 16px rgba(59,35,20,.05)}
+.card .ic{font-size:1.7rem;color:var(--copper)}
+.card h3{color:var(--choc);margin:10px 0 6px;font-size:1.15rem}
+.card p{color:var(--muted);font-size:.93rem}
+.card a{display:inline-block;margin-top:14px;color:var(--copper);font-weight:700;font-size:.92rem}
+.cat{margin-bottom:38px}
+.cat h3{font-size:1.45rem;color:var(--choc);border-bottom:2px solid var(--copper2);padding-bottom:8px;margin-bottom:8px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px dashed var(--line)}
+.row .nm{font-weight:600}
+.row .nt{color:var(--muted);font-size:.86rem}
+.row .pr{color:var(--copper);font-weight:700;white-space:nowrap}
+.row a.wa{background:#25d366;color:#fff;font-weight:700;font-size:.82rem;padding:7px 13px;border-radius:999px;white-space:nowrap}
+.note{background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--muted);font-size:.9rem;text-align:center}
+.bookwrap{background:linear-gradient(150deg,var(--choc),var(--deep));border-radius:22px;padding:40px 6%;color:#f6ead6}
+.bookwrap h2{color:#fff;text-align:center;font-size:2rem}
+.bookwrap .sub{text-align:center;color:#dcc39e;margin:8px auto 28px;max-width:560px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:900px;margin:0 auto}
+label{font-size:.85rem;color:#e8d5b5;display:block;margin-bottom:6px}
+input,select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(209,154,91,.5);background:rgba(255,255,255,.96);color:var(--ink);font-size:1rem}
+.bookbtn{grid-column:1/-1;background:#25d366;color:#fff;border:none;font-size:1.05rem;font-weight:700;padding:15px;border-radius:12px;cursor:pointer}
+.direct{text-align:center;margin-top:20px}
+.direct a{color:var(--copper2);font-weight:700;text-decoration:underline}
+.loc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ratingband{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:44px 5%}
+.ratingband .big{font-family:Georgia,serif;font-size:3rem;color:var(--choc)}
+.ratingband .stars{color:var(--copper);font-size:1.4rem;letter-spacing:4px}
+footer{background:var(--deep);color:#d9c4a5;padding:44px 5% 90px;text-align:center}
+footer .flogo{font-family:Georgia,serif;color:#fff;font-size:1.4rem}
+footer .flogo span{color:var(--copper2)}
+footer a{color:var(--copper2)}
+.floatwa{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#fff;font-weight:700;padding:13px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.tabs button{border:1px solid var(--copper);background:#fff;color:var(--choc);padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.92rem}
+.tabs button.on{background:var(--copper);color:#fff}
+@media(max-width:640px){.navlinks{gap:14px}.navlinks a{font-size:.88rem}.logo{font-size:1rem}}
 </style></head><body>
-<nav><div class="brand">B Brown Family Salon</div><div><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="https://wa.me/919060914493?text=Namaste%2C%20B%20Brown%20Family%20Salon%20se%20enquiry%20hai.">WhatsApp</a></div></nav>
-<div class="hero"><div class="kicker">Unisex salon / academy &middot; Hazaribagh</div><h1>B Brown Family Salon</h1><p>Style aur care, ek hi jagah</p><div class="badge">Rating 4.6 &middot; 257 reviews</div></div><div class="wrap"><h2>Services</h2><p class="sub">Kuch khaas options — poori jaankari ke liye WhatsApp karein</p><div class="grid"><div class="card"><h3>Men Haircut Package</h3><div class="price">₹499*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Men%20Haircut%20Package%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Haircut &amp; Styling</h3><div class="price">₹299*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Haircut%20%26%20Styling%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Beard Styling</h3><div class="price">₹149*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Beard%20Styling%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Facial</h3><div class="price">₹799*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Facial%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Hair Colour</h3><div class="price">₹999*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Hair%20Colour%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Bridal Makeup</h3><div class="price">₹6,999*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Bridal%20Makeup%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Nail Academy Course</h3><div class="price">WhatsApp par poochho*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Nail%20Academy%20Course%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div><div class="card"><h3>Premium Package</h3><div class="price">₹1,999*</div><a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Premium%20Package%20ke%20baare%20mein%20jaankari%20chahiye.">WhatsApp par poochho</a></div></div>
-<p class="note">* Daam indicative hain, asal daam shop par confirm karein.</p></div>
-<div class="wrap"><h2>Visit Karein</h2><div class="info"><p><b>B Brown Family Salon</b><br>Jain Petrol Pump, opposite Hotel Mayuri, Kutchery Chowk, Hazaribagh<br>Timing: 9:30 AM – 10:00 PM</p>
-<a class="btn2" href="https://www.google.com/maps/search/?api=1&query=B%20Brown%20Family%20Salon%20Jain%20Petrol%20Pump%2C%20opposite%20Hotel%20Mayuri%2C%20Kutchery%20Chowk%20Hazaribagh">Get Directions</a>
-<a class="btn" href="https://wa.me/919060914493?text=Namaste%2C%20B%20Brown%20Family%20Salon%20se%20enquiry%20hai.">WhatsApp Karein</a></div></div>
-<footer>B Brown Family Salon &middot; Jain Petrol Pump, opposite Hotel Mayuri, Kutchery Chowk, Hazaribagh<br>Timing: 9:30 AM – 10:00 PM &middot; Rating 4.6 (257 reviews)</footer>
-<a class="float" href="https://wa.me/919060914493?text=Namaste%2C%20B%20Brown%20Family%20Salon%20se%20enquiry%20hai." aria-label="WhatsApp">&#9990;</a>
+<nav>
+<a class="logo" href="index.html"><span class="mark">B</span><span style="color:#fff">B <span>Brown</span><small>Family Salon &amp; Academy</small></span></a>
+<div class="navlinks"><a href="index.html" class="active">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a class="book" href="index.html#booking">Book Now</a></div>
+</nav>
+<div class="hero"><div class="frame">
+<div class="kicker">Unisex Salon &amp; Academy · Hazaribagh</div>
+<h1>B <span>Brown</span> Family Salon</h1>
+<p class="tag">Hair | Skin | Makeup | Nail Academy<br>Your Hair, Your Style, Your BBrown!</p>
+<div class="pills">
+<span class="pill">★ <b>4.6</b> · 257 reviews</span>
+<span class="pill">◷ Roz 9:30 AM – 10:00 PM</span>
+<span class="pill"><a href="tel:+919060914493">Call: +91 90609 14493</a></span>
+<span class="pill"><a href="https://www.google.com/maps/search/?api=1&query=B%20Brown%20Family%20Salon%20Jain%20Petrol%20Pump%20Kutchery%20Chowk%20Hazaribagh" target="_blank" rel="noopener">Get Directions</a></span>
+</div></div></div>
+
+<section><div class="sec-head"><div class="kicker">Khaas Services</div><h2>Humari Speciality</h2>
+<p>Men aur women dono ke liye — hair, skin, makeup aur nails, sab ek hi jagah.</p></div>
+<div class="cards">
+<div class="card"><div class="ic">✂</div><h3>Hair Cut &amp; Colour</h3><p>Stylish haircut, global colour, highlights aur keratin/smoothening treatments.</p><a href="services.html">Daam dekhein →</a></div>
+<div class="card"><div class="ic">✦</div><h3>Bridal &amp; Makeup</h3><p>HD aur airbrush bridal makeup, party makeup aur poore wedding packages.</p><a href="https://wa.me/919060914493?text=Namaste%2C%20bridal%20makeup%20package%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp par poochhein →</a></div>
+<div class="card"><div class="ic">❀</div><h3>Skin &amp; Facial</h3><p>O3+ glow facial, fruit facial, clean-up aur D-tan — fresh, glowing skin ke liye.</p><a href="services.html">Daam dekhein →</a></div>
+<div class="card"><div class="ic">✎</div><h3>Academy Courses</h3><p>Hair, makeup, skin aur nail art ke professional courses — seekhein aur career banayein.</p><a href="#academy">Courses dekhein →</a></div>
+</div></section>
+
+<section><div class="sec-head"><div class="kicker">Price List</div><h2>Services Aur Daam</h2>
+<p>Poori list yahi hai — scroll karke dekhein, pasand aaye toh seedha WhatsApp par book karein.</p></div>
+<div class="cat" data-cat="Men's Grooming"><h3>Men's Grooming</h3><div class="row"><div><div class="nm">Haircut (Men)</div><div class="nt">Wash ke saath option uplabdh</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹199 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Haircut%20%28Men%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Beard Trim / Shave</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹99 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Beard%20Trim%20/%20Shave%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Haircut + Beard Combo</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹299 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Haircut%20%2B%20Beard%20Combo%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Head Massage</div><div class="nt">Relaxing oil massage</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹299 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Head%20Massage%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Hair Colour (Men)</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Hair%20Colour%20%28Men%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">D-Tan (Men)</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20D-Tan%20%28Men%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Clean-Up (Men)</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Clean-Up%20%28Men%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="cat" data-cat="Women's Hair"><h3>Women's Hair</h3><div class="row"><div><div class="nm">Haircut (Ladies)</div><div class="nt">Wash + blow-dry ke saath</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹399 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Haircut%20%28Ladies%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Hair Spa</div><div class="nt">Keratin spa option bhi uplabdh</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹999 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Hair%20Spa%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Global Hair Colour</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹2,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Global%20Hair%20Colour%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Highlights / Balayage</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹3,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Highlights%20/%20Balayage%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Keratin Treatment</div><div class="nt">Frizz-free, smooth aur shiny baal</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹3,999 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Keratin%20Treatment%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Smoothening / Rebonding</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹3,999 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Smoothening%20/%20Rebonding%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Hair Styling / Blowout</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹599 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Hair%20Styling%20/%20Blowout%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="cat" data-cat="Skin & Facial"><h3>Skin & Facial</h3><div class="row"><div><div class="nm">Clean-Up</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹699 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Clean-Up%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Fruit Facial</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹1,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Fruit%20Facial%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">O3+ Shine & Glow Facial</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹2,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20O3%2B%20Shine%20%26%20Glow%20Facial%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">D-Tan</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹599 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20D-Tan%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Hydra Facial</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹2,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Hydra%20Facial%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Bleach (Face)</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹399 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Bleach%20%28Face%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="cat" data-cat="Bridal & Makeup"><h3>Bridal & Makeup</h3><div class="row"><div><div class="nm">Bridal Makeup (HD)</div><div class="nt">Haldi, mehndi, shaadi — poora package bhi uplabdh</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹11,000 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Bridal%20Makeup%20%28HD%29%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Airbrush Bridal Makeup</div><div class="nt">Long-lasting, flawless finish</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹15,000 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Airbrush%20Bridal%20Makeup%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Party / Engagement Makeup</div><div class="nt">Hairstyle ke saath</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹2,500 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Party%20/%20Engagement%20Makeup%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Basic Makeup</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹1,500 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Basic%20Makeup%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Saree Draping + Hairstyle</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹999 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Saree%20Draping%20%2B%20Hairstyle%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="cat" data-cat="Waxing & Threading"><h3>Waxing & Threading</h3><div class="row"><div><div class="nm">Eyebrow Threading</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹50</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Eyebrow%20Threading%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Upper Lip Threading</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹30</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Upper%20Lip%20Threading%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Full Face Threading</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹299</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Full%20Face%20Threading%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Full Arms Wax</div><div class="nt">Rica wax uplabdh</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹399 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Full%20Arms%20Wax%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Full Legs Wax</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹599 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Full%20Legs%20Wax%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Full Body Wax</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹1,499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Full%20Body%20Wax%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="cat" data-cat="Manicure, Pedicure & Nails"><h3>Manicure, Pedicure & Nails</h3><div class="row"><div><div class="nm">Manicure</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹499 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Manicure%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Pedicure</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹699 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Pedicure%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Mani-Pedi Combo</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹999 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Mani-Pedi%20Combo%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Nail Art / Extension</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹799 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Nail%20Art%20/%20Extension%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div>
+<div class="row"><div><div class="nm">Gel Nail Polish</div></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="pr">₹599 onwards</span>
+<a class="wa" href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20Gel%20Nail%20Polish%20ke%20baare%20mein%20jaankari%20chahiye.%20Booking%20kaise%20hogi%3F" target="_blank" rel="noopener">Book</a></div></div></div>
+<div class="note">Note: Upar diye gaye daam indicative hain. Asli price list salon se confirm karein — hair ki lambai aur service ke hisaab se daam badal sakta hai.</div></section>
+
+<section id="academy"><div class="sec-head"><div class="kicker">B Brown Academy</div><h2>Academy Courses</h2>
+<p>Salon ke saath academy bhi — professional training ke saath apna career shuru karein.</p></div>
+<div class="cards">
+<div class="card"><h3>Hair Cutting & Styling Course</h3><p>Basic se advanced cutting, styling aur colour techniques</p><a href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20academy%20ke%20Hair%20Cutting%20%26%20Styling%20Course%20ke%20baare%20mein%20jaankari%20chahiye%20%E2%80%94%20fees%20aur%20duration%20bata%20dijiye." target="_blank" rel="noopener">Fees poochhein →</a></div><div class="card"><h3>Makeup Artist Course</h3><p>Bridal, party aur HD/airbrush makeup ki training</p><a href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20academy%20ke%20Makeup%20Artist%20Course%20ke%20baare%20mein%20jaankari%20chahiye%20%E2%80%94%20fees%20aur%20duration%20bata%20dijiye." target="_blank" rel="noopener">Fees poochhein →</a></div><div class="card"><h3>Skin & Beauty Course</h3><p>Facial, waxing, threading aur skin treatments</p><a href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20academy%20ke%20Skin%20%26%20Beauty%20Course%20ke%20baare%20mein%20jaankari%20chahiye%20%E2%80%94%20fees%20aur%20duration%20bata%20dijiye." target="_blank" rel="noopener">Fees poochhein →</a></div><div class="card"><h3>Nail Art Course</h3><p>Nail extension, gel polish aur nail art designs</p><a href="https://wa.me/919060914493?text=Namaste%2C%20mujhe%20academy%20ke%20Nail%20Art%20Course%20ke%20baare%20mein%20jaankari%20chahiye%20%E2%80%94%20fees%20aur%20duration%20bata%20dijiye." target="_blank" rel="noopener">Fees poochhein →</a></div>
+</div></section>
+
+<section id="booking"><div class="bookwrap">
+<h2>WhatsApp Par Booking Karein</h2>
+<p class="sub">Service, date aur time chunein — booking seedha salon ke WhatsApp par jayegi. Koi advance nahi, bas confirm ho jayega.</p>
+<form onsubmit="return bookNow(event)">
+<div><label>Aapka Naam</label><input id="bname" type="text" placeholder="Naam likhein" required></div>
+<div><label>Service Chunein</label><select id="bservice"><option>Haircut (Men)</option><option>Beard Trim / Shave</option><option>Haircut + Beard Combo</option><option>Head Massage</option><option>Hair Colour (Men)</option><option>D-Tan (Men)</option><option>Clean-Up (Men)</option><option>Haircut (Ladies)</option><option>Hair Spa</option><option>Global Hair Colour</option><option>Highlights / Balayage</option><option>Keratin Treatment</option><option>Smoothening / Rebonding</option><option>Hair Styling / Blowout</option><option>Clean-Up</option><option>Fruit Facial</option><option>O3+ Shine & Glow Facial</option><option>D-Tan</option><option>Hydra Facial</option><option>Bleach (Face)</option><option>Bridal Makeup (HD)</option><option>Airbrush Bridal Makeup</option><option>Party / Engagement Makeup</option><option>Basic Makeup</option><option>Saree Draping + Hairstyle</option><option>Eyebrow Threading</option><option>Upper Lip Threading</option><option>Full Face Threading</option><option>Full Arms Wax</option><option>Full Legs Wax</option><option>Full Body Wax</option><option>Manicure</option><option>Pedicure</option><option>Mani-Pedi Combo</option><option>Nail Art / Extension</option><option>Gel Nail Polish</option><option>Academy — Hair Cutting & Styling Course</option><option>Academy — Makeup Artist Course</option><option>Academy — Skin & Beauty Course</option><option>Academy — Nail Art Course</option></select></div>
+<div><label>Date</label><input id="bdate" type="date" required></div>
+<div><label>Time</label><select id="btime">
+<option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option>
+<option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option>
+<option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option></select></div>
+<button class="bookbtn" type="submit">WhatsApp Par Booking Bhejein</button>
+</form>
+<p class="direct">Ya seedha poochhein: <a href="https://wa.me/919060914493?text=Namaste%2C%20B%20Brown%20Family%20Salon%20ki%20services%20aur%20daam%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp par inquiry karein</a> · <a href="tel:+919060914493">Call karein</a></p>
+</div></section>
+<script>
+function bookNow(e){e.preventDefault();
+var n=document.getElementById('bname').value,s=document.getElementById('bservice').value,
+d=document.getElementById('bdate').value,t=document.getElementById('btime').value;
+var msg='Namaste, main '+n+'. Mujhe B Brown Family Salon mein booking karni hai.\nService: '+s+'\nDate: '+d+'\nTime: '+t;
+window.open('https://wa.me/919060914493?text='+encodeURIComponent(msg),'_blank');return false;}
+</script>
+<section><div class="sec-head"><div class="kicker">Visit Us</div><h2>Salon Kahan Hai</h2></div>
+<div class="loc">
+<div class="card"><div class="ic">⌖</div><h3>Main Branch</h3><p>Jain Petrol Pump, Kutchery Chowk, Opposite Hotel Mayuri, Hazaribagh, Jharkhand 825301</p>
+<a href="https://www.google.com/maps/search/?api=1&query=B%20Brown%20Family%20Salon%20Jain%20Petrol%20Pump%20Kutchery%20Chowk%20Hazaribagh" target="_blank" rel="noopener">Get Directions →</a></div>
+<div class="card"><div class="ic">⌖</div><h3>Dusri Branch</h3><p>Bara Akhara, Opposite Thakur Badi, Hazaribagh</p>
+<a href="https://wa.me/919060914493?text=Namaste%2C%20dusri%20branch%20%28Bara%20Akhara%29%20ka%20address%20aur%20timing%20bata%20dijiye." target="_blank" rel="noopener">WhatsApp par poochhein →</a></div>
+<div class="card"><div class="ic">◷</div><h3>Timing</h3><p>Roz 9:30 AM – 10:00 PM<br>Har din khula hai</p>
+<a href="tel:+919060914493">Call: +91 90609 14493</a></div>
+</div></section>
+<div class="ratingband"><div class="stars">★★★★★</div>
+<div class="big">4.6 / 5</div><p>257 customers ki rating — Hazaribagh ke bharosemand unisex salon mein se ek</p></div>
+<footer>
+<div class="flogo">B <span>Brown</span> Family Salon</div>
+<p style="margin:10px 0">Hair | Skin | Makeup | Nail Academy</p>
+<p>Jain Petrol Pump, Kutchery Chowk, Opposite Hotel Mayuri, Hazaribagh, Jharkhand 825301<br>Dusri Branch: Bara Akhara, Opposite Thakur Badi, Hazaribagh</p>
+<p style="margin-top:10px">Roz 9:30 AM – 10:00 PM &nbsp;·&nbsp; <a href="tel:+919060914493">+91 90609 14493</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/bbrownfamilysalon.hzb" target="_blank" rel="noopener">Instagram</a></p>
+<p style="margin-top:16px;font-size:.85rem;color:#a98f6f">Look Good, Feel Great — Your Hair, Your Style, Your BBrown!</p>
+</footer>
+<a class="floatwa" href="https://wa.me/919060914493?text=Namaste%2C%20B%20Brown%20Family%20Salon%20mein%20booking%20karni%20hai." target="_blank" rel="noopener">WhatsApp Booking</a>
 </body></html>
