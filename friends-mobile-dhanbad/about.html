@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About | Friends Mobile, Dhanbad</title><meta name="description" content="Friends Mobile, Hirapur Dhanbad — second-hand phones, exchange, new mobiles aur accessories. Rating 4.5, 141 reviews."><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#fff;color:#14213d}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:50;background:#0b1e3a;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 5%;gap:12px}
+.logo{display:flex;align-items:center;gap:10px}.badge{width:42px;height:42px;border-radius:10px;background:#ff7a00;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:#fff}
+.logo b{font-size:21px;letter-spacing:.3px}.logo b span{color:#ff7a00}.logo small{display:block;font-size:10px;letter-spacing:2px;color:#9db4d6;font-weight:700}
+nav.links{display:flex;align-items:center;gap:18px;font-weight:700;font-size:15px}nav.links a:hover{color:#ff7a00}
+.catbtn{background:#ff7a00;color:#fff;border:0;padding:10px 16px;border-radius:9px;font-weight:800;cursor:pointer;font-size:15px}
+.catmenu{display:none;position:absolute;right:5%;top:64px;background:#fff;color:#14213d;border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.25);min-width:260px;overflow:hidden}
+.catmenu.open{display:block}.catmenu a{display:block;padding:13px 18px;font-weight:700;border-bottom:1px solid #eef2f8}.catmenu a:hover{background:#fff3e6;color:#e06600}
+.hero{background:linear-gradient(120deg,#0b1e3a,#12315e);color:#fff;padding:56px 5%}
+.hero h1{font-size:clamp(30px,5.5vw,50px);line-height:1.15}.hero h1 span{color:#ff7a00}
+.hero p{max-width:620px;line-height:1.7;color:#c7d6ee;margin:16px 0 24px}
+.pills{display:flex;gap:10px;flex-wrap:wrap}.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 15px;border-radius:30px;font-weight:700;font-size:14px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}.btn{background:#ff7a00;color:#fff;font-weight:800;padding:14px 26px;border-radius:11px;display:inline-block}
+.btn.wa{background:#1faa55}.btn.ghost{background:transparent;border:2px solid #fff}
+section{padding:48px 5%}h2{font-size:clamp(24px,4vw,34px);font-weight:900;color:#0b1e3a}h2 span{color:#ff7a00}
+.sub{color:#5a6b87;line-height:1.7;margin:8px 0 26px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{border:1px solid #e3eaf4;border-radius:14px;padding:18px;background:#fff;box-shadow:0 3px 12px rgba(11,30,58,.05)}
+.card .tag{display:inline-block;background:#fff3e6;color:#e06600;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;margin-bottom:10px}
+.card .tag.used{background:#e8f7ee;color:#14803c}
+.card h3{font-size:16px;line-height:1.4;min-height:44px}.card .brand{color:#7c8dab;font-size:13px;font-weight:700;margin:4px 0 10px}
+.price{font-size:20px;font-weight:900;color:#0b1e3a}.mrp{text-decoration:line-through;color:#93a5c0;font-size:14px;margin-left:8px}.off{color:#14803c;font-weight:800;font-size:13px;margin-left:6px}
+.card a.order{display:block;text-align:center;margin-top:14px;background:#1faa55;color:#fff;font-weight:800;padding:11px;border-radius:9px}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.catcard{background:linear-gradient(135deg,#0b1e3a,#173d73);color:#fff;border-radius:14px;padding:26px 20px;font-weight:800;font-size:17px}
+.catcard small{display:block;color:#9db4d6;font-weight:600;margin-top:6px;font-size:13px}
+.slide{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}.slide .card{min-width:250px;scroll-snap-align:start}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{border:2px solid #d7e2f0;background:#fff;padding:9px 18px;border-radius:30px;font-weight:800;cursor:pointer;color:#0b1e3a}
+.chip.on{background:#0b1e3a;color:#fff;border-color:#0b1e3a}
+.exchange{background:#fff7ee;border-top:4px solid #ff7a00;border-bottom:4px solid #ff7a00}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:28px}
+.step{background:#fff;border-radius:14px;padding:22px;border:1px solid #ffe1c2}.step b{color:#e06600;font-size:15px}.step h3{margin:8px 0}.step p{color:#5a6b87;line-height:1.65;font-size:15px}
+form.exform{background:#fff;border:1px solid #ffe1c2;border-radius:14px;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:end}
+label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+input,select{width:100%;padding:12px;border:1.5px solid #d7e2f0;border-radius:9px;font-size:15px}
+.exform button{background:#1faa55;color:#fff;border:0;padding:14px;border-radius:9px;font-weight:800;font-size:15px;cursor:pointer}
+.loc{background:#0b1e3a;color:#fff}.loc h2{color:#fff}.loc p{color:#c7d6ee;line-height:1.8}
+.ratingband{text-align:center;background:#fff3e6}.ratingband .big{font-size:52px;font-weight:900;color:#0b1e3a}.stars{color:#ff7a00;font-size:26px;letter-spacing:4px}
+footer{background:#071426;color:#9db4d6;padding:44px 5%;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;line-height:1.9}
+footer h4{color:#fff;margin-bottom:10px}footer a{display:block}footer a:hover{color:#ff7a00}
+.note{font-size:13px;color:#7c8dab;padding:0 5% 30px;line-height:1.7}
+.floatwa{position:fixed;right:18px;bottom:18px;background:#1faa55;color:#fff;font-weight:800;padding:14px 20px;border-radius:40px;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:60}
+@media(max-width:700px){nav.links a{display:none}.logo b{font-size:18px}}
+</style></head><body><header><a class="logo" href="index.html"><span class="badge">F</span><span><b>Friends <span>Mobile</span></b><small>DHANBAD · SECOND HAND &amp; EXCHANGE</small></span></a>
+<nav class="links"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a>
+<button class="catbtn" onclick="document.getElementById('cm').classList.toggle('open')">☰ Categories</button></nav>
+<div class="catmenu" id="cm"><a href="products.html#Mobile-Phone">Mobile Phone</a><a href="products.html#Audio-Devices">Audio Devices</a><a href="products.html#Smart-Gadgets">Smart Gadgets</a><a href="products.html#Chargers--Power-Accessories">Chargers & Power Accessories</a><a href="products.html#Others">Others</a><a href="index.html">Home</a></div></header>
+<div class="hero"><h1>Friends Mobile <span>ke baare mein</span></h1><p>Hirapur, Dhanbad ki apni mobile dukaan — jahan naya phone bhi milta hai aur purana phone exchange bhi hota hai.</p>
+<div class="pills"><span class="pill">⭐ 4.5 Rating</span><span class="pill">141 Reviews</span><span class="pill">🕙 Roz 10:30 AM – 9:00 PM</span></div></div>
+<section><h2>Hum kya <span>karte hain</span></h2><p class="sub">Friends Mobile second-hand mobile aur exchange ke liye Dhanbad mein jaani jaati hai. Saath mein multi-brand naye phone aur saare mobile accessories bhi milte hain.</p>
+<div class="steps">
+<div class="step"><b>🔁</b><h3>Exchange</h3><p>Purana phone dekar naya ya second-hand phone le jao, sirf beech ka paisa do.</p></div>
+<div class="step"><b>📱</b><h3>Second-Hand Phones</h3><p>Achhi condition ke check kiye hue second-hand phone sahi daam par.</p></div>
+<div class="step"><b>🆕</b><h3>Naye Multi-Brand Phone</h3><p>Apple, Samsung, Vivo, Oppo, Realme, Xiaomi, OnePlus, Motorola — sab brand ke naye phone.</p></div>
+<div class="step"><b>🎧</b><h3>Accessories</h3><p>Earbuds, headphone, charger, cover, tempered glass — sab kuch ek hi dukaan par.</p></div></div></section>
+<section class="loc"><h2>Dukaan ka <span style="color:#ff7a00">pata</span></h2>
+<p><b>Friends Mobile</b><br>Shop No. 50, Zila Parishad Market, near Panitanki, Hirapur, Dhanbad, Jharkhand<br>Roz subah 10:30 se raat 9:00 baje tak<br>Call / WhatsApp: +91 82102 21862</p>
+<div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Friends+Mobile+Zila+Parishad+Market+Hirapur+Dhanbad" target="_blank">Get Directions</a>
+<a class="btn wa" href="https://wa.me/918210221862?text=Namaste%2C%20mujhe%20mobile%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">WhatsApp karo</a></div></section>
+<section class="ratingband"><div class="big">4.5</div><div class="stars">★★★★★</div><p style="margin-top:10px;color:#5a6b87;font-weight:700">141 customer reviews ke aadhaar par Google rating</p></section>
+<footer><div><h4>Friends Mobile</h4>Shop No. 50, Zila Parishad Market,<br>near Panitanki, Hirapur,<br>Dhanbad, Jharkhand<br>Roz 10:30 AM – 9:00 PM</div>
+<div><h4>Categories</h4><a href="products.html#Mobile-Phone">Mobile Phone</a><a href="products.html#Audio-Devices">Audio Devices</a><a href="products.html#Smart-Gadgets">Smart Gadgets</a><a href="products.html#Chargers--Power-Accessories">Chargers & Power Accessories</a><a href="products.html#Others">Others</a></div>
+<div><h4>Company</h4><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About Us</a><a href="index.html#exchange">Exchange Offer</a></div>
+<div><h4>Sampark</h4><a href="tel:+918210221862">Call: +91 82102 21862</a><a href="https://wa.me/918210221862?text=Namaste%2C%20mujhe%20mobile%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">WhatsApp karo</a><a href="https://www.google.com/maps/search/?api=1&query=Friends+Mobile+Zila+Parishad+Market+Hirapur+Dhanbad" target="_blank">Get Directions</a></div></footer>
+<a class="floatwa" href="https://wa.me/918210221862?text=Namaste%2C%20mujhe%20mobile%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">WhatsApp</a></body></html>
