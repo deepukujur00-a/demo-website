@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book Appointment — Backstaze Salon, Asansol</title>
+<meta name="description" content="Book your Backstaze Salon Asansol appointment on WhatsApp — choose service, date and time.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--plum:#2a1030;--rose:#e8b4a0;--gold:#c99a5c;--cream:#fdf7f2;--ink:#2b1a2e}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+header{position:sticky;top:0;z-index:50;background:var(--plum);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.logo .mark{width:40px;height:40px;flex:0 0 40px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--gold));display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;font-weight:bold;color:var(--plum)}
+.logo .name{font-family:Georgia,serif;font-size:21px;letter-spacing:2px;white-space:nowrap}
+.logo .name small{display:block;font-family:'Segoe UI',sans-serif;font-size:9px;letter-spacing:4px;color:var(--rose)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#f3e2ea;text-decoration:none;font-size:14px;padding:7px 11px;border-radius:20px;white-space:nowrap}
+nav a.active,nav a:hover{background:rgba(232,180,160,.22);color:#fff}
+.hero{background:linear-gradient(150deg,var(--plum),#5b2450);color:#fff;padding:44px 20px;text-align:center}
+.hero .kicker{letter-spacing:5px;font-size:12px;color:var(--rose);text-transform:uppercase}
+.hero h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(30px,7vw,46px);margin-top:10px}
+.hero p{color:#ecd9e4;max-width:520px;margin:10px auto 0}
+main{max-width:620px;margin:0 auto;padding:36px 18px 56px}
+.card{background:#fff;border-radius:20px;box-shadow:0 10px 34px rgba(42,16,48,.11);padding:30px 26px}
+label{display:block;font-weight:600;font-size:14px;color:var(--plum);margin:18px 0 7px}
+label:first-child{margin-top:0}
+input,select{width:100%;padding:13px 14px;border:1.5px solid #e6cfdc;border-radius:12px;font-size:16px;font-family:inherit;background:#fffdfb;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button{width:100%;margin-top:26px;padding:15px;border:none;border-radius:30px;background:#25d366;color:#08351a;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+button:active{transform:scale(.99)}
+.hint{text-align:center;font-size:13px;color:#96788e;margin-top:14px}
+.direct{text-align:center;margin-top:26px;font-size:15px}
+.direct a{color:var(--plum);font-weight:700}
+.info{margin-top:26px;background:#fff;border-radius:20px;box-shadow:0 10px 34px rgba(42,16,48,.08);padding:24px 26px;font-size:15px}
+.info h3{font-family:Georgia,serif;font-weight:normal;color:var(--plum);margin-bottom:6px}
+.info a{color:var(--plum);font-weight:600}
+footer{background:#1c0a20;color:#cdb2c6;text-align:center;padding:30px 18px;font-size:14px}
+footer .fname{font-family:Georgia,serif;letter-spacing:3px;color:#fff;font-size:18px}
+footer a{color:var(--rose);text-decoration:none}
+@media(max-width:560px){.logo .name{font-size:17px}nav a{padding:6px 8px;font-size:13px}.two{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+<a class="logo" href="index.html"><span class="mark">B</span><span class="name">BACKSTAZE<small>SALON · ASANSOL</small></span></a>
+<nav><a href="index.html">Home</a><a href="services.html">Services &amp; Prices</a><a class="active" href="book.html">Book Appointment</a></nav>
+</header>
+
+<div class="hero">
+<div class="kicker">Reserve Your Chair</div>
+<h1>Book an Appointment</h1>
+<p>Pick your service, date and time — we'll confirm on WhatsApp within salon hours (10 AM – 9 PM).</p>
+</div>
+
+<main>
+<div class="card">
+<label for="name">Your Name</label>
+<input id="name" type="text" placeholder="e.g. Priya Sharma" autocomplete="name">
+<label for="service">Choose a Service</label>
+<select id="service">
+<option>Haircut &amp; Styling</option>
+<option>Brazilian Botox Treatment</option>
+<option>Nanoplastia Treatment</option>
+<option>Hair Smoothening / Straightening</option>
+<option>Global Colour</option>
+<option>Highlights</option>
+<option>Hair Spa</option>
+<option>Facial / Clean-Up</option>
+<option>Threading &amp; Waxing</option>
+<option>Manicure &amp; Pedicure</option>
+<option>Bridal Makeup</option>
+<option>Party / Wedding-Guest Makeup</option>
+<option>Other / Not Sure</option>
+</select>
+<div class="two">
+<div><label for="date">Preferred Date</label><input id="date" type="date"></div>
+<div><label for="time">Preferred Time</label>
+<select id="time">
+<option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+<option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+<option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+<option>7:00 PM</option><option>8:00 PM</option>
+</select></div>
+</div>
+<button onclick="book()">💬 Confirm on WhatsApp</button>
+<p class="hint">Tapping the button opens WhatsApp with your booking details ready to send. No advance payment needed.</p>
+</div>
+
+<p class="direct">Prefer to just ask a question?<br><a href="https://wa.me/918617660249?text=Hey%20Backstaze%20Salon%2C%20I%20have%20a%20question%20about%20your%20services." target="_blank" rel="noopener">Chat with us directly on WhatsApp →</a></p>
+
+<div class="info">
+<h3>📍 Find Us</h3>
+<p>Ground Floor, Jyoti Apartment, Kali Bari, Hutton Road, Islampur, Pathak Bari, Asansol, West Bengal 713301</p>
+<p style="margin-top:8px">🕙 Open every day: <strong>10:00 AM – 9:00 PM</strong><br>📞 <a href="tel:+918617660249">+91 86176 60249</a><br>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Backstaze+Salon+Jyoti+Apartment+Hutton+Road+Asansol+713301" target="_blank" rel="noopener">Get Directions →</a></p>
+</div>
+</main>
+
+<footer>
+<div class="fname">BACKSTAZE SALON</div>
+<p>Hutton Road, Asansol · <a href="tel:+918617660249">+91 86176 60249</a> · Open Daily 10 AM – 9 PM</p>
+<p style="margin-top:8px;font-size:12px;opacity:.75">Demo website — prices indicative, please confirm with the salon.</p>
+</footer>
+<script>
+function book(){
+  var name=document.getElementById('name').value.trim();
+  var service=document.getElementById('service').value;
+  var date=document.getElementById('date').value;
+  var time=document.getElementById('time').value;
+  var dateTxt=date?new Date(date+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'(date to confirm)';
+  var msg='Hey Backstaze Salon, I would like to book an appointment.\n'
+    +'Name: '+(name||'(not given)')+'\n'
+    +'Service: '+service+'\n'
+    +'Date: '+dateTxt+'\n'
+    +'Time: '+time+'\n'
+    +'Please confirm. Thank you!';
+  window.open('https://wa.me/918617660249?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body></html>
